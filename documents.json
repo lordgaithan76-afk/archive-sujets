@@ -706,7 +706,35 @@
  "fiches": [],
  "rejets": [
   {
+   "f": "Epreuve-Chimie-Tle-C-D-Lycee-de-Bahouan-Mai-2023 (1) (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes (1) (1).pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
@@ -718,7 +746,39 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 1)"
   },
   {
+   "f": "TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf",
+   "raison": "série inconnue : TIGp s"
+  },
+  {
+   "f": "TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf",
+   "raison": "série inconnue : TIGp s"
+  },
+  {
+   "f": "anglais-1ere-cd-devoir-1-2026-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "chimie-1ere-c-d-devoir-1-2022-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "chimie-1ere-cd-td-01.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "chimie-tle-c-d-e-blanc-2023-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "chimie-tle-cd-fascicule.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "chimie-tle-cd-gado-td-01.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
@@ -766,6 +826,14 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "ecm-1ere-a4-c-d-sequence-5-2025-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "ecm-bac-blanc-2025-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "exercices-lecture-plan-correction.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
@@ -786,6 +854,14 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "geo-bac-c-d-ti-2025-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "histoire-1ere-c-d-sequence-4-2025-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "histoire-geo-tle-cours-exercices.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
@@ -802,6 +878,18 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "info-bac-c-d-2021-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "info-probatoire-c-d-2023-2024-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "litterature-1ere-a4-c-d-sequence-2025-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "maths-178-exercices-corriges.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
@@ -815,6 +903,10 @@
   },
   {
    "f": "maths-1ere-cd-controle-1.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "maths-1ere-d-devoir-1-2025-sujet.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
@@ -842,6 +934,10 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "pct-1ere-c-d-devoir-1-2026-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "philosophie-citations-a-connaitre.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
@@ -854,7 +950,23 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "physique-1ere-c-d-td-01.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "physique-1ere-c-d-td-02.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "physique-probatoire-d-ti-zero-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "physique-tle-c-d-mesures-incertitudes.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "physique-tle-d-compo-trim-1-2023-sujet.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
@@ -863,6 +975,14 @@
   },
   {
    "f": "qcm-batiments-terrassement.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "svt-probatoire-c-ti-blanc-sujet (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "svt-probatoire-c-ti-blanc-sujet.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
@@ -875,6 +995,10 @@
   },
   {
    "f": "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
+   "f": "tous les sujet INFO probat CD  LEADER  (1) (1).pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   }
  ]
