@@ -866,6 +866,10 @@
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
   {
+   "f": "svt-1ere-c-sequence-4-2025-2034-sujet.pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "svt-tle-d-cours.pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
