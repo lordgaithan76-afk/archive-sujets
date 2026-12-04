@@ -706,6 +706,10 @@
  "fiches": [],
  "rejets": [
   {
+   "f": "Epreuve-SVTEHB-1ere-C-COllege-La-Prevoyance-Sequence-4-Mars-2025 (1).pdf",
+   "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
+  },
+  {
    "f": "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
    "raison": "le nom ne suit pas SERIE_EXAMEN_MATIERE_Titre (il faut au moins 3 signes _ ; il y en a 0)"
   },
