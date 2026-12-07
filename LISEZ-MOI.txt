@@ -1,0 +1,33 @@
+INSTALLATION (une seule fois, ~10 minutes, faisable depuis GitHub dans le navigateur)
+
+1. À la RACINE du dépôt, ajoute ou remplace ces fichiers (Add file > Upload files) :
+     generer_sujets.py   depot_lib.py   verifier_depot.py
+     index.html   examen-blanc.html   sw.js
+     filieres.html   filieres.csv   filieres-data.js
+
+2. Remplace le contenu de  .github/workflows/liste.yml  par celui de ce paquet
+   (ouvre le fichier sur GitHub > crayon > colle > Commit).
+
+3. SUPPRIME ce qui fait doublon :
+     - sujets.yml (à la racine : il n'est dans aucun dossier de workflows, donc inactif)
+     - .github/workflows/generer-sujets.yml et le dossier scripts/ si tu as appliqué ma version précédente
+
+4. Settings > Actions > General > Workflow permissions > « Read and write permissions » > Save.
+
+5. Onglet Actions > « Mettre à jour la liste des documents » > Run workflow.
+   Une minute plus tard, ouvre rapport-depot.md : il doit afficher
+   « 0 fichier invisible, 0 lien cassé ».
+
+6. Sur le site, recharge la page deux fois (le site garde l'ancienne liste en cache une fois).
+
+UTILISATION AU QUOTIDIEN
+- Ajoute un PDF ou une fiche (jpg, png, webp) n'importe où dans le dépôt, avec le nom que tu veux.
+  Une minute plus tard : il est sur le site (rangé par série) et, si c'est une épreuve, dans l'examen blanc.
+- Pour un classement parfait, mets série, examen et matière dans le nom, par exemple :
+     C-D_BAC_chimie_Evaluation-1-Mongo-Beti.pdf      ou      tle_C-D_chimie_2025_sequence-4.pdf
+  Sans ces indices, le fichier reste visible : série « Non précisée » (affiché dans toutes les séries).
+- Corrigé : même nom que le sujet avec _corrige avant .pdf  (ex. Devoir-01-sujet.pdf et Devoir-01-corrige.pdf).
+  À la fin du chrono, l'examen propose « Voir le corrigé » s'il existe, sinon « Voir le corrigé sur WhatsApp ».
+- Sujets payants des filières (CMA, MVPL, F3, F1, ACA, ACC, CG) : une ligne par sujet dans filieres.csv.
+  Ne mets JAMAIS les PDF payants dans le dépôt (il est public).
+- En cas de doute : rapport-depot.md liste tout ce qu'il faut corriger.

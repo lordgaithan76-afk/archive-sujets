@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sujets par filière : CMA, MVPL, F3, F1, ACA, ACC, CG | Archive.Sujets</title>
+<meta name="description" content="Sujets de Probatoire et de BAC des filières CMA, MVPL, F3, F1, ACA, ACC et CG, matière par matière, de 2026 à 2012. 200 FCFA le sujet.">
+<link rel="canonical" href="https://lordgaithan76-afk.github.io/archive-sujets/filieres.html">
+<meta name="theme-color" content="#1B2559">
+<style>
+:root{--navy:#1B2559;--jaune:#FFD84D;--fond:#F2F5FB;--ligne:#D5DCEB;--muted:#4A5580}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:var(--navy)}
+header{background:var(--navy);color:#fff;padding:14px 18px}
+header a{color:#fff;text-decoration:none;font-family:Georgia,serif;font-weight:700;font-size:1.25rem}
+header span{color:var(--jaune)}
+main{max-width:52rem;margin:0 auto;padding:18px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+h2{margin:26px 0 4px}
+h3{margin:0 0 2px;font-size:1.1rem}
+a{color:var(--navy)}
+.note{color:var(--muted);margin:4px 0}
+.carte{background:#fff;border:1px solid var(--ligne);border-radius:10px;padding:14px 16px;margin:12px 0}
+.btn{display:inline-block;background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;margin:10px 8px 0 0}
+.btn.alt{background:#fff;color:var(--navy)}
+.onglets{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin:14px 0 0;-webkit-overflow-scrolling:touch}
+.onglets button{flex:0 0 auto;font:inherit;font-weight:700;padding:9px 16px;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);cursor:pointer}
+.onglets button[aria-selected=true]{background:var(--navy);color:#fff}
+.onglets small{display:inline-block;margin-left:6px;background:var(--jaune);color:var(--navy);border-radius:999px;padding:0 7px;font-size:.75rem;font-weight:700}
+.annees{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.4rem,1fr));gap:8px;margin-top:10px}
+.an{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:3.5rem;padding:6px;border-radius:8px;text-decoration:none;font-weight:700;border:2px solid var(--navy);text-align:center;line-height:1.2}
+.an small{font-weight:600;font-size:.72rem}
+.an.ok{background:var(--navy);color:#fff}
+.an.non{background:#fff;color:var(--muted);border:2px dashed var(--ligne)}
+.onglets button:focus-visible,.an:focus-visible,.btn:focus-visible,#panneau:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><a href="./">Archive<span>.</span>Sujets</a></header>
+<main>
+<p><a href="./">← Retour au site</a></p>
+<h1>Sujets par filière</h1>
+<p class="note">Choisis ta filière : tu ne vois que ses sujets de <b>Probatoire</b> et de <b>BAC</b>, matière par matière, de <span id="an-h">2026</span> à <span id="an-b">2012</span>. <b id="prix">200 FCFA</b> le sujet. Touche une année : ta demande s'ouvre dans WhatsApp.</p>
+<noscript><p class="carte">Ce catalogue a besoin de JavaScript. Écris-nous sur WhatsApp au 680 49 83 79.</p></noscript>
+<div class="onglets" id="onglets" role="tablist" aria-label="Filières"></div>
+<section id="panneau" role="tabpanel" tabindex="0" aria-live="polite"></section>
+<p class="note" style="margin-top:22px">Tu veux plusieurs sujets ? Les <a href="index.html#packs">packs de sujets</a> sont moins chers à l'unité.</p>
+</main>
+<script src="filieres-data.js"></script>
+<script>
+const WA="237680498379";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const F=typeof FILIERES!=="undefined"?FILIERES:[];
+const CAT=typeof FIL_CATALOGUE!=="undefined"?FIL_CATALOGUE:[];
+const AN=typeof FIL_ANNEES!=="undefined"?FIL_ANNEES:[2026,2012];
+const PRIX=typeof FIL_PRIX!=="undefined"?FIL_PRIX:200;
+const fcfa=n=>Number(n).toLocaleString("fr-FR")+" FCFA";
+const EXAMENS=["Probatoire","BAC"];
+document.getElementById("an-h").textContent=AN[0];document.getElementById("an-b").textContent=AN[1];
+document.getElementById("prix").textContent=fcfa(PRIX);
+const nbDispo=k=>CAT.filter(e=>e.filiere===k&&e.annee).length;
+const bar=document.getElementById("onglets"),pan=document.getElementById("panneau");
+let courant=null;
+
+function carteMatiere(k,ex,m){
+  const L=CAT.filter(e=>e.filiere===k&&e.examen===ex&&e.matiere===m);
+  const n=L.filter(e=>e.annee).length;
+  let h='<div class="carte"><h3>'+esc(m)+'</h3><p class="note">'+(n?n+" sujet"+(n>1?"s":"")+" disponible"+(n>1?"s":""):"Aucun sujet en ligne pour l'instant")+'</p><div class="annees">';
+  for(let y=AN[0];y>=AN[1];y--){
+    const A=L.filter(e=>e.annee===y);
+    if(A.length){
+      A.forEach(e=>{
+        const t=m+" "+y+(e.detail?" ("+e.detail+")":"")+", "+ex+" "+k;
+        h+='<a class="an ok" target="_blank" rel="noopener" href="'+wa("Bonjour, je veux le sujet : "+t)+'" aria-label="'+esc(t+" : obtenir pour "+fcfa(PRIX))+'">'+y+'<small>'+(e.detail?esc(e.detail)+" · ":"")+PRIX+' F</small></a>';
+      });
+    }else{
+      const t=m+" "+y+", "+ex+" "+k;
+      h+='<a class="an non" target="_blank" rel="noopener" href="'+wa("Bonjour, je cherche le sujet : "+t+". Est-il disponible et à quel prix ?")+'" aria-label="'+esc(t+" : demander la disponibilité")+'">'+y+'<small>Demander</small></a>';
+    }
+  }
+  return h+'</div></div>';
+}
+
+function dessiner(k){
+  courant=k;
+  bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.k===k));
+  pan.setAttribute("aria-labelledby","t-"+k);
+  const E=CAT.filter(e=>e.filiere===k);
+  if(!E.length){
+    pan.innerHTML='<div class="carte"><h2 style="margin-top:0">Filière '+esc(k)+' : bientôt disponible</h2><p class="note">Les sujets de Probatoire et de BAC de cette filière arrivent. Demande à être prévenu dès leur mise en ligne.</p><a class="btn" target="_blank" rel="noopener" href="'+wa("Bonjour, prévenez-moi dès que les sujets de la filière "+k+" sont disponibles.")+'">Préviens-moi (WhatsApp)</a></div>';
+    return;
+  }
+  let h="";
+  EXAMENS.forEach(ex=>{
+    const M=[...new Set(E.filter(e=>e.examen===ex).map(e=>e.matiere))];
+    const n=E.filter(e=>e.examen===ex&&e.annee).length;
+    h+='<h2>'+ex+(n?' <span class="note" style="font-size:1rem;font-family:system-ui">('+n+' sujet'+(n>1?'s':'')+')</span>':'')+'</h2>';
+    if(!M.length){
+      h+='<div class="carte"><p class="note">Pas encore de sujet de '+ex+' pour cette filière.</p><a class="btn alt" target="_blank" rel="noopener" href="'+wa("Bonjour, prévenez-moi dès que les sujets de "+ex+" de la filière "+k+" sont disponibles.")+'">Préviens-moi (WhatsApp)</a></div>';
+    }else h+=M.map(m=>carteMatiere(k,ex,m)).join("");
+  });
+  pan.innerHTML=h;
+}
+
+function choisir(k,maj){
+  dessiner(k);
+  if(maj!==false){try{history.replaceState(null,"","#"+encodeURIComponent(k))}catch(e){}}
+}
+
+if(!F.length){
+  pan.innerHTML='<div class="carte"><p class="note">Le catalogue des filières n\'a pas pu se charger. Écris-nous sur WhatsApp.</p><a class="btn" target="_blank" rel="noopener" href="'+wa("Bonjour, je cherche des sujets pour ma filière.")+'">WhatsApp</a></div>';
+}else{
+  F.forEach(k=>{
+    const b=document.createElement("button");b.type="button";b.id="t-"+k;b.dataset.k=k;b.setAttribute("role","tab");b.setAttribute("aria-controls","panneau");
+    const n=nbDispo(k);b.innerHTML=esc(k)+(n?' <small aria-label="'+n+' sujet'+(n>1?"s":"")+'">'+n+"</small>":"");
+    b.onclick=()=>choisir(k);bar.appendChild(b);
+  });
+  bar.addEventListener("keydown",e=>{
+    if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+    const i=F.indexOf(courant),j=(i+(e.key==="ArrowRight"?1:F.length-1))%F.length;
+    choisir(F[j]);document.getElementById("t-"+F[j]).focus();e.preventDefault();
+  });
+  const dem=decodeURIComponent((location.hash||"").slice(1)).toUpperCase();
+  const dep=F.includes(dem)?dem:(F.find(k=>nbDispo(k))||F[0]);
+  dessiner(dep);
+  window.addEventListener("hashchange",()=>{const h=decodeURIComponent((location.hash||"").slice(1)).toUpperCase();if(F.includes(h)&&h!==courant)dessiner(h)});
+}
+</script>
+</body>
+</html>

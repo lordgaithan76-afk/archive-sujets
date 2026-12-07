@@ -1,0 +1,23 @@
+# CATALOGUE DES FILIÈRES (sujets payants, 200 FCFA)
+# Une ligne = un sujet en vente, ou une matière à afficher.
+# Format :  filiere;examen;matiere;annee;detail
+#   filiere : CMA, MVPL, F3, F1, ACA, ACC ou CG
+#   examen  : Probatoire ou BAC
+#   matiere : le nom tel qu'il doit s'afficher (ex. Dessin technique)
+#   annee   : 2012 à 2026. LAISSE VIDE pour seulement afficher la matière
+#             (toutes les années apparaissent alors avec « Demander »)
+#   detail  : facultatif (ex. Session normale)
+#
+# Exemples (retire le # devant une ligne pour l'activer) :
+# CMA;Probatoire;Dessin technique;;
+# CMA;Probatoire;Dessin technique;2025;
+# CMA;BAC;Dessin technique;2024;Session normale
+#
+# Réglages facultatifs :
+# @filieres;CMA;MVPL;F3;F1;ACA;ACC;CG
+# @annees;2026;2012
+# @prix;200
+#
+# IMPORTANT : ne mets PAS les PDF payants dans le dépôt GitHub (il est public :
+# tout le monde pourrait les télécharger gratuitement). Garde-les sur ton
+# téléphone ou ton Drive et envoie-les par WhatsApp après paiement.
