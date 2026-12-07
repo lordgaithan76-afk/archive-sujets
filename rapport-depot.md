@@ -6,11 +6,11 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 276 |
+| Fichiers dans le dépôt (hors .git / .github) | 275 |
 | Documents PDF publiés | 121 |
 | Fiches (images) publiées | 103 |
 | Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
-| Fichiers techniques du site (html, js, json…) | 40 |
+| Fichiers techniques du site (html, js, json…) | 39 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
 | Épreuves disponibles dans l'examen blanc | 66 |
