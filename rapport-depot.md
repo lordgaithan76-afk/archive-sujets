@@ -6,10 +6,10 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 284 |
+| Fichiers dans le dépôt (hors .git / .github) | 283 |
 | Documents PDF publiés | 121 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, icônes, archives…) | 13 |
+| Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
 | Fichiers techniques du site (html, js, json…) | 47 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 97 |
@@ -172,7 +172,6 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | pas d'extension : impossible à afficher |
-| `archive-sujets-v2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `archive-sujets-v3 (1).zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `sujets.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
