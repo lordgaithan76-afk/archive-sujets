@@ -2,7 +2,7 @@
 
 ## Verdict
 
-**100 problème(s) : 0 fichier(s) invisible(s), 100 lien(s) cassé(s).**
+**97 problème(s) : 0 fichier(s) invisible(s), 97 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
@@ -12,11 +12,11 @@
 | Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 100 |
+| Liens cassés | 97 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
 | Pages et scripts contrôlés | 22 |
-| URL dans le sitemap | 232 |
+| URL dans le sitemap | 233 |
 
 ## Problèmes à corriger
 
@@ -114,10 +114,7 @@
 - LIEN CASSÉ dans fiches.html : « fiche_F4_topo_nivellement-methodes.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_TS_physique_lois-de-newton.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans filieres.html : « index.html » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans moteur-demande.html : « index.html » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans pdf.min.js : « document.pdf » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans sw.js : « index.html » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
