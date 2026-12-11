@@ -2,20 +2,20 @@
 
 ## Verdict
 
-**96 problème(s) : 0 fichier(s) invisible(s), 96 lien(s) cassé(s).**
+**97 problème(s) : 0 fichier(s) invisible(s), 97 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 275 |
+| Fichiers dans le dépôt (hors .git / .github) | 284 |
 | Documents PDF publiés | 121 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
-| Fichiers techniques du site (html, js, json…) | 39 |
+| Fichiers écartés avec raison (doublons, icônes, archives…) | 13 |
+| Fichiers techniques du site (html, js, json…) | 47 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 96 |
+| Liens cassés | 97 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
-| Pages et scripts contrôlés | 19 |
+| Pages et scripts contrôlés | 24 |
 | URL dans le sitemap | 233 |
 
 ## Problèmes à corriger
@@ -114,6 +114,7 @@
 - LIEN CASSÉ dans fiches.html : « fiche_F4_topo_nivellement-methodes.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_TS_physique_lois-de-newton.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans pdf.min.js : « document.pdf » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
@@ -172,6 +173,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | pas d'extension : impossible à afficher |
 | `archive-sujets-v2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
+| `archive-sujets-v3 (1).zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `sujets.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `icon-192.png` | icône / image du site, pas un document |
