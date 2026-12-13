@@ -2,21 +2,21 @@
 
 ## Verdict
 
-**179 problème(s) : 8 fichier(s) invisible(s), 96 lien(s) cassé(s).**
+**182 problème(s) : 8 fichier(s) invisible(s), 99 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 281 |
+| Fichiers dans le dépôt (hors .git / .github) | 280 |
 | Documents PDF publiés | 121 |
 | Fiches (images) publiées | 103 |
 | Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
-| Fichiers techniques du site (html, js, json…) | 45 |
+| Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 8 |
-| Liens cassés | 96 |
+| Liens cassés | 99 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
-| Pages et scripts contrôlés | 20 |
-| URL dans le sitemap | 225 |
+| Pages et scripts contrôlés | 19 |
+| URL dans le sitemap | 224 |
 
 ## Problèmes à corriger
 
@@ -197,6 +197,9 @@
 - LIEN CASSÉ dans fiches.html : « fiche_F4_topo_nivellement-methodes.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_TS_physique_lois-de-newton.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans filieres.html : « index.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans moteur-demande.html : « index.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans sw.js : « index.html » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
