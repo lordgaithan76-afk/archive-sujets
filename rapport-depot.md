@@ -2,16 +2,17 @@
 
 ## Verdict
 
-**179 problème(s) : 8 fichier(s) invisible(s), 96 lien(s) cassé(s).**
+**96 problème(s) : 0 fichier(s) invisible(s), 96 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 280 |
-| Documents PDF publiés | 121 |
+| Fichiers dans le dépôt (hors .git / .github) | 279 |
+| Documents PDF gratuits publiés | 113 |
+| Documents payants (catalogue 200 F, sans lien) | 8 |
 | Fiches (images) publiées | 103 |
 | Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
-| Fichiers techniques du site (html, js, json…) | 44 |
-| Fichiers invisibles sur le site | 8 |
+| Fichiers techniques du site (html, js, json…) | 43 |
+| Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
@@ -20,89 +21,6 @@
 
 ## Problèmes à corriger
 
-- INVISIBLE : « D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « francais-sujets-bac-senegal.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « maths-tle-c-e-sujets-corriges.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « philosophie-tle-a-annales.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « philosophie-tle-sujets-corriges.pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- INVISIBLE : « tous les sujet INFO probat CD  LEADER  (1) (1).pdf » n'est pas dans documents.json (liste obsolète : relance generer_sujets.py)
-- sujets-ajouts.js illisible ou absent : Extra data: line 68 column 2 (char 21840)
-- ABSENT DE L'EXAMEN BLANC : « A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_BAC_langues-nationales_Epreuve-BAC-2023-langues-nationales.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_BAC_svt_Sequence-3-Terminale-D.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_physique_Sequence-1-Intelexi-octobre-2026.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_physique_Sequence-5-African-Intelligentsia-Institute-2022-2023.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_svt_Evaluation-4-College-Shakespeare-2024-2025.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_svt_Evaluation-4-Montesquieu-2020-2021.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « D_PROBATOIRE_svt_Sequence-4-proposition-de-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « Epreuve-Chimie-Tle-C-D-Lycee-de-Bahouan-Mai-2023 (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « anglais-1ere-cd-devoir-1-2026-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « chimie-1ere-c-d-devoir-1-2022-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « chimie-tle-c-d-e-blanc-2023-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « ecm-1ere-a4-c-d-sequence-5-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « ecm-bac-blanc-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « geo-bac-c-d-ti-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « histoire-1ere-c-d-sequence-4-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « info-bac-c-d-2021-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « info-probatoire-c-d-2023-2024-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « litterature-1ere-a4-c-d-sequence-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-c-evaluation-1.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-c-evaluation-2.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-cd-controle-1.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-d-devoir-1-2025-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-d-devoir-3.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « maths-1ere-d-evaluation-2.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « pct-1ere-c-d-devoir-1-2026-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « physique-probatoire-d-ti-zero-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « physique-tle-d-compo-trim-1-2023-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « svt-probatoire-c-ti-blanc-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DE L'EXAMEN BLANC : « svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf » est une épreuve mais n'est pas dans sujets-ajouts.js
-- ABSENT DU SITEMAP : « D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf »
-- ABSENT DU SITEMAP : « D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf »
-- ABSENT DU SITEMAP : « Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf »
-- ABSENT DU SITEMAP : « francais-sujets-bac-senegal.pdf »
-- ABSENT DU SITEMAP : « maths-tle-c-e-sujets-corriges.pdf »
-- ABSENT DU SITEMAP : « philosophie-tle-a-annales.pdf »
-- ABSENT DU SITEMAP : « philosophie-tle-sujets-corriges.pdf »
-- ABSENT DU SITEMAP : « tous les sujet INFO probat CD  LEADER  (1) (1).pdf »
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p3.jpg » : fichier introuvable dans le dépôt
@@ -200,6 +118,10 @@
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
+## Avertissements
+
+- ⚠ 8 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour vraiment les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente même une fois le PDF retiré du dépôt.
+
 ## Types de documents
 
 | Type | Nombre |
@@ -262,6 +184,19 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `icon-512.png` | icône / image du site, pas un document |
 | `og-image.png` | icône / image du site, pas un document |
 | `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
+
+## Documents payants (vendus via WhatsApp)
+
+Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant, sans aperçu ni téléchargement.
+
+- `D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
+- `D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
+- `Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf` (sujet-corrige)
+- `francais-sujets-bac-senegal.pdf` (recueil)
+- `maths-tle-c-e-sujets-corriges.pdf` (recueil)
+- `philosophie-tle-a-annales.pdf` (recueil)
+- `philosophie-tle-sujets-corriges.pdf` (recueil)
+- `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
 <details><summary>Épreuves sans corrigé en ligne (65) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
