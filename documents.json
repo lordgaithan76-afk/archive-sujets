@@ -20,7 +20,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Evaluation 2 Bamenyam 2021 2022"
+   "detail": "Evaluation 2 Bamenyam 2021 2022",
+   "acces": "gratuit"
   },
   {
    "f": "A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf",
@@ -42,7 +43,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2025,
-   "detail": "Sequence 2 Log Mbei novembre 2025"
+   "detail": "Sequence 2 Log Mbei novembre 2025",
+   "acces": "gratuit"
   },
   {
    "f": "A_BAC_francais_Litterature-culture-generale-BAC-A.pdf",
@@ -61,7 +63,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Litterature culture generale BAC A"
+   "detail": "Litterature culture generale BAC A",
+   "acces": "gratuit"
   },
   {
    "f": "A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf",
@@ -81,7 +84,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Sequence 1 Litterature Mongo Beti 2026"
+   "detail": "Sequence 1 Litterature Mongo Beti 2026",
+   "acces": "gratuit"
   },
   {
    "f": "A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf",
@@ -101,7 +105,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2020,
-   "detail": "Sequence 2 Langue francaise Mongo Beti 2020 2021"
+   "detail": "Sequence 2 Langue francaise Mongo Beti 2020 2021",
+   "acces": "gratuit"
   },
   {
    "f": "A_BAC_langues-nationales_Epreuve-BAC-2023-langues-nationales.pdf",
@@ -121,7 +126,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2023,
-   "detail": "Epreuve BAC 2023 langues nationales"
+   "detail": "Epreuve BAC 2023 langues nationales",
+   "acces": "gratuit"
   },
   {
    "f": "A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf",
@@ -141,7 +147,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Epreuve BAC 2021 sciences series litteraires"
+   "detail": "Epreuve BAC 2021 sciences series litteraires",
+   "acces": "gratuit"
   },
   {
    "f": "A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf",
@@ -161,7 +168,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2023,
-   "detail": "Sequence 3 Montesquieu 2023 2024"
+   "detail": "Sequence 3 Montesquieu 2023 2024",
+   "acces": "gratuit"
   },
   {
    "f": "A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf",
@@ -180,7 +188,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Evaluation harmonisee 1 Archidiocese Yaounde"
+   "detail": "Evaluation harmonisee 1 Archidiocese Yaounde",
+   "acces": "gratuit"
   },
   {
    "f": "A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf",
@@ -200,7 +209,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Sequence 1 Log Mbei octobre 2026"
+   "detail": "Sequence 1 Log Mbei octobre 2026",
+   "acces": "gratuit"
   },
   {
    "f": "A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf",
@@ -220,7 +230,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2020,
-   "detail": "Evaluation 1 Galop d essai Retraite 2020 2021"
+   "detail": "Evaluation 1 Galop d essai Retraite 2020 2021",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
@@ -241,7 +252,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Corrige harmonise national BAC 2021 chimie theorique"
+   "detail": "Corrige harmonise national BAC 2021 chimie theorique",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf",
@@ -262,7 +274,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2023,
-   "detail": "Evaluation 1 Mongo Beti 2023 2024"
+   "detail": "Evaluation 1 Mongo Beti 2023 2024",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf",
@@ -283,7 +296,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2022,
-   "detail": "Bac blanc Nkolmesseng 2022 2023"
+   "detail": "Bac blanc Nkolmesseng 2022 2023",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf",
@@ -304,7 +318,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2025,
-   "detail": "Bac blanc 1 Lycee bilingue Ngong mars 2025"
+   "detail": "Bac blanc 1 Lycee bilingue Ngong mars 2025",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Correction-DS-01-modele-5-limites-et-derivabilite.pdf",
@@ -324,7 +339,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Correction DS 01 modele 5 limites et derivabilite"
+   "detail": "Correction DS 01 modele 5 limites et derivabilite",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Derivabilite-cours.pdf",
@@ -344,7 +360,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Derivabilite cours"
+   "detail": "Derivabilite cours",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf",
@@ -365,7 +382,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Devoir 01 modele 10 corrige",
-   "corrige_de": "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf"
+   "corrige_de": "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
@@ -386,7 +404,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Devoir 01 modele 10 sujet",
-   "corrige": "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf"
+   "corrige": "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-corrige.pdf",
@@ -407,7 +426,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Etude de fonctions exercices 18 et 19 corrige",
-   "corrige_de": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-sujet.pdf"
+   "corrige_de": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-sujet.pdf",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-sujet.pdf",
@@ -428,7 +448,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Etude de fonctions exercices 18 et 19 sujet",
-   "corrige": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-corrige.pdf"
+   "corrige": "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-corrige.pdf",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf",
@@ -449,7 +470,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Bac France 2026 Metropole J2 sujet original"
+   "detail": "Bac France 2026 Metropole J2 sujet original",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf",
@@ -469,7 +491,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Bac blanc 8 Groupe Le Quantique"
+   "detail": "Bac blanc 8 Groupe Le Quantique",
+   "acces": "gratuit"
   },
   {
    "f": "C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf",
@@ -490,7 +513,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Examen blanc 2 Toumpe Intellectual Groups mars 2021"
+   "detail": "Examen blanc 2 Toumpe Intellectual Groups mars 2021",
+   "acces": "gratuit"
   },
   {
    "f": "C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf",
@@ -509,7 +533,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Devoir de controle 01 continuite et limites"
+   "detail": "Devoir de controle 01 continuite et limites",
+   "acces": "gratuit"
   },
   {
    "f": "C_BAC_mathematiques_Nombres-complexes-serie-3.pdf",
@@ -528,7 +553,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Nombres complexes serie 3"
+   "detail": "Nombres complexes serie 3",
+   "acces": "gratuit"
   },
   {
    "f": "C_BAC_mathematiques_Proposition-de-corrige-BAC-2021-C-E.pdf",
@@ -548,7 +574,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Proposition de corrige BAC 2021 C E"
+   "detail": "Proposition de corrige BAC 2021 C E",
+   "acces": "gratuit"
   },
   {
    "f": "C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf",
@@ -567,7 +594,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Evaluation 2 Lycee bilingue Dschang"
+   "detail": "Evaluation 2 Lycee bilingue Dschang",
+   "acces": "gratuit"
   },
   {
    "f": "C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf",
@@ -587,7 +615,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2024,
-   "detail": "Sequence 2 Larousse novembre 2024 2025"
+   "detail": "Sequence 2 Larousse novembre 2024 2025",
+   "acces": "gratuit"
   },
   {
    "f": "C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf",
@@ -607,7 +636,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2018,
-   "detail": "Epreuve Vogt Premiere C mai 2018"
+   "detail": "Epreuve Vogt Premiere C mai 2018",
+   "acces": "gratuit"
   },
   {
    "f": "C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf",
@@ -627,7 +657,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Seconde C Sequence 1 Emergence Ngong octobre 2026"
+   "detail": "Seconde C Sequence 1 Emergence Ngong octobre 2026",
+   "acces": "gratuit"
   },
   {
    "f": "C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf",
@@ -647,7 +678,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2021,
-   "detail": "Sequence 5 Mongo Beti 2021 2022"
+   "detail": "Sequence 5 Mongo Beti 2021 2022",
+   "acces": "gratuit"
   },
   {
    "f": "C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf",
@@ -667,7 +699,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2022,
-   "detail": "Sequence 1 Pharaons 2022 2023"
+   "detail": "Sequence 1 Pharaons 2022 2023",
+   "acces": "gratuit"
   },
   {
    "f": "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
@@ -687,7 +720,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Bac blanc 2026 Series D TI"
+   "detail": "Bac blanc 2026 Series D TI",
+   "acces": "gratuit"
   },
   {
    "f": "D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf",
@@ -707,26 +741,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Controle 1 Tle D College Vogt sept 2026"
-  },
-  {
-   "f": "D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf",
-   "t": "Livret 54 sujets corriges Collection Robotisateur",
-   "m": "Sciences de la vie et de la Terre",
-   "sr": [
-    "D"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 5560747,
-   "date": 1793255279,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "detail": "Livret 54 sujets corriges Collection Robotisateur"
+   "detail": "Controle 1 Tle D College Vogt sept 2026",
+   "acces": "gratuit"
   },
   {
    "f": "D_BAC_svt_Sequence-3-Terminale-D.pdf",
@@ -745,7 +761,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Sequence 3 Terminale D"
+   "detail": "Sequence 3 Terminale D",
+   "acces": "gratuit"
   },
   {
    "f": "D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf",
@@ -765,7 +782,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2022,
-   "detail": "TP mini session Vogt fevrier 2022"
+   "detail": "TP mini session Vogt fevrier 2022",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf",
@@ -785,7 +803,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Epreuve zero regionale Sequence 4 Ouest fevrier 2026"
+   "detail": "Epreuve zero regionale Sequence 4 Ouest fevrier 2026",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf",
@@ -804,7 +823,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Trigonometrie cours et exercices corriges Premiere D"
+   "detail": "Trigonometrie cours et exercices corriges Premiere D",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_physique_Sequence-1-Intelexi-octobre-2026.pdf",
@@ -824,7 +844,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Sequence 1 Intelexi octobre 2026"
+   "detail": "Sequence 1 Intelexi octobre 2026",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_physique_Sequence-5-African-Intelligentsia-Institute-2022-2023.pdf",
@@ -844,7 +865,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2022,
-   "detail": "Sequence 5 African Intelligentsia Institute 2022 2023"
+   "detail": "Sequence 5 African Intelligentsia Institute 2022 2023",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_svt_Evaluation-4-College-Shakespeare-2024-2025.pdf",
@@ -864,7 +886,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2024,
-   "detail": "Evaluation 4 College Shakespeare 2024 2025"
+   "detail": "Evaluation 4 College Shakespeare 2024 2025",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_svt_Evaluation-4-Montesquieu-2020-2021.pdf",
@@ -884,26 +907,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2020,
-   "detail": "Evaluation 4 Montesquieu 2020 2021"
-  },
-  {
-   "f": "D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf",
-   "t": "Livret 45 sujets corriges Collection Robotisateur",
-   "m": "Sciences de la vie et de la Terre",
-   "sr": [
-    "D"
-   ],
-   "ex": [
-    "Probatoire"
-   ],
-   "size": 5404845,
-   "date": 1793255279,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "detail": "Livret 45 sujets corriges Collection Robotisateur"
+   "detail": "Evaluation 4 Montesquieu 2020 2021",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf",
@@ -923,7 +928,8 @@
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2026,
-   "detail": "Sequence 1 Collection Robotisateur 2026 2027"
+   "detail": "Sequence 1 Collection Robotisateur 2026 2027",
+   "acces": "gratuit"
   },
   {
    "f": "D_PROBATOIRE_svt_Sequence-4-proposition-de-sujet.pdf",
@@ -942,7 +948,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Sequence 4 proposition de sujet"
+   "detail": "Sequence 4 proposition de sujet",
+   "acces": "gratuit"
   },
   {
    "f": "Epreuve-Chimie-Tle-C-D-Lycee-de-Bahouan-Mai-2023 (1) (1).pdf",
@@ -963,7 +970,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2023,
-   "detail": "Epreuve Lycee de Bahouan Mai"
+   "detail": "Epreuve Lycee de Bahouan Mai",
+   "acces": "gratuit"
   },
   {
    "f": "Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf",
@@ -984,7 +992,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Epreuve Lycee de Nkolmesseng Sequence 4 fevrier"
+   "detail": "Epreuve Lycee de Nkolmesseng Sequence 4 fevrier",
+   "acces": "gratuit"
   },
   {
    "f": "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
@@ -1006,7 +1015,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Epreuve COllege La prévoyance Sequence Mars"
+   "detail": "Epreuve COllege La prévoyance Sequence Mars",
+   "acces": "gratuit"
   },
   {
    "f": "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
@@ -1026,7 +1036,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2023,
-   "detail": "Epreuve Zero de N2 Session"
+   "detail": "Epreuve Zero de N2 Session",
+   "acces": "gratuit"
   },
   {
    "f": "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
@@ -1046,7 +1057,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Epreuve F4 Travaux publics"
+   "detail": "Epreuve F4 Travaux publics",
+   "acces": "gratuit"
   },
   {
    "f": "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
@@ -1067,16 +1079,19 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2026,
-   "detail": "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026"
+   "detail": "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026",
+   "acces": "gratuit"
   },
   {
    "f": "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
    "t": "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026",
    "m": "Philosophie",
    "sr": [
+    "E",
     "A"
    ],
    "ex": [
+    "Seconde",
     "BAC"
    ],
    "size": 809169,
@@ -1090,7 +1105,8 @@
    "detail": "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026",
    "notes": [
     "série « AB » lue comme A : à vérifier"
-   ]
+   ],
+   "acces": "gratuit"
   },
   {
    "f": "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes (1) (1).pdf",
@@ -1098,7 +1114,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1111,28 +1128,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes"
-  },
-  {
-   "f": "Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf",
-   "t": "Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023)",
-   "m": "Informatique",
-   "sr": [
-    "C",
-    "D"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 224498,
-   "date": 1794861310,
-   "kind": "sujet-corrige",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "libre",
-   "annee": 2022,
-   "detail": "Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023)"
+   "detail": "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes",
+   "acces": "gratuit"
   },
   {
    "f": "TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf",
@@ -1152,7 +1149,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2022,
-   "detail": "TIGp s – EB2 – SVTEEHB – T A – Avril2022"
+   "detail": "TIGp s – EB2 – SVTEEHB – T A – Avril2022",
+   "acces": "gratuit"
   },
   {
    "f": "TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf",
@@ -1172,7 +1170,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2022,
-   "detail": "TIGp s – EB2 – SVTEEHB – T A – Avril2022"
+   "detail": "TIGp s – EB2 – SVTEEHB – T A – Avril2022",
+   "acces": "gratuit"
   },
   {
    "f": "TOUTES_BEPC_mathematiques_Racines-carrees-corrige-exercices-1-et-2.pdf",
@@ -1183,7 +1182,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "BEPC"
@@ -1195,7 +1195,8 @@
    "sr_src": "nom (TOUTES)",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Racines carrees corrige exercices 1 et 2"
+   "detail": "Racines carrees corrige exercices 1 et 2",
+   "acces": "gratuit"
   },
   {
    "f": "TOUTES_BEPC_mathematiques_Racines-carrees-exercices.pdf",
@@ -1206,7 +1207,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "BEPC"
@@ -1218,7 +1220,8 @@
    "sr_src": "nom (TOUTES)",
    "ex_src": "nom",
    "src": "convention A",
-   "detail": "Racines carrees exercices"
+   "detail": "Racines carrees exercices",
+   "acces": "gratuit"
   },
   {
    "f": "anglais-1ere-cd-devoir-1-2026-sujet.pdf",
@@ -1239,7 +1242,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2026,
-   "detail": "Devoir 1 sujet"
+   "detail": "Devoir 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-1ere-c-d-devoir-1-2022-sujet.pdf",
@@ -1260,7 +1264,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2022,
-   "detail": "Devoir 1 sujet"
+   "detail": "Devoir 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf",
@@ -1282,7 +1287,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2022,
-   "detail": "Séquence 1 sujet"
+   "detail": "Séquence 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-1ere-cd-td-01.pdf",
@@ -1302,7 +1308,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 01"
+   "detail": "TD 01",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-tle-c-d-e-blanc-2023-sujet.pdf",
@@ -1324,7 +1331,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2023,
-   "detail": "Blanc sujet"
+   "detail": "Blanc sujet",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-tle-cd-fascicule.pdf",
@@ -1344,7 +1352,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Fascicule"
+   "detail": "Fascicule",
+   "acces": "gratuit"
   },
   {
    "f": "chimie-tle-cd-gado-td-01.pdf",
@@ -1364,7 +1373,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Gado TD 01"
+   "detail": "Gado TD 01",
+   "acces": "gratuit"
   },
   {
    "f": "conventions-dessin-architecture.pdf",
@@ -1372,7 +1382,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1385,7 +1396,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Conventions architecture"
+   "detail": "Conventions architecture",
+   "acces": "gratuit"
   },
   {
    "f": "cours-beton-arme-1.pdf",
@@ -1393,7 +1405,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1406,7 +1419,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours armé 1"
+   "detail": "Cours armé 1",
+   "acces": "gratuit"
   },
   {
    "f": "cours-conception-calcul-structures-batiment.pdf",
@@ -1414,7 +1428,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1427,7 +1442,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours conception calcul batiment"
+   "detail": "Cours conception calcul batiment",
+   "acces": "gratuit"
   },
   {
    "f": "cours-controle-qualite-construction-routiere.pdf",
@@ -1435,7 +1451,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1448,7 +1465,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours contrôle qualite routiere"
+   "detail": "Cours contrôle qualite routiere",
+   "acces": "gratuit"
   },
   {
    "f": "cours-essais-geotechnique (1).pdf",
@@ -1456,7 +1474,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1469,7 +1488,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours essais"
+   "detail": "Cours essais",
+   "acces": "gratuit"
   },
   {
    "f": "cours-lecture-plan-batiment.pdf",
@@ -1477,7 +1497,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1490,7 +1511,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours lecture batiment"
+   "detail": "Cours lecture batiment",
+   "acces": "gratuit"
   },
   {
    "f": "cours-metre-etude-des-prix.pdf",
@@ -1498,7 +1520,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1511,7 +1534,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours étude des prix"
+   "detail": "Cours étude des prix",
+   "acces": "gratuit"
   },
   {
    "f": "cours-organisation-chantiers-2ie.pdf",
@@ -1519,7 +1543,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1532,7 +1557,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours organisation 2ie"
+   "detail": "Cours organisation 2ie",
+   "acces": "gratuit"
   },
   {
    "f": "cours-ouvrages-d-art-dimensionnement.pdf",
@@ -1540,7 +1566,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1553,7 +1580,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours d art dimensionnement"
+   "detail": "Cours d art dimensionnement",
+   "acces": "gratuit"
   },
   {
    "f": "cours-resistance-des-materiaux.pdf",
@@ -1561,7 +1589,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1574,7 +1603,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours résistance des"
+   "detail": "Cours résistance des",
+   "acces": "gratuit"
   },
   {
    "f": "cours-topographie-topometrie-geodesie.pdf",
@@ -1582,7 +1612,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1595,7 +1626,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Cours topometrie geodesie"
+   "detail": "Cours topometrie geodesie",
+   "acces": "gratuit"
   },
   {
    "f": "ecm-1ere-a4-c-d-sequence-5-2025-sujet.pdf",
@@ -1617,7 +1649,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Séquence 5 sujet"
+   "detail": "Séquence 5 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "ecm-bac-blanc-2025-sujet.pdf",
@@ -1629,6 +1662,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1642,7 +1676,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Blanc sujet"
+   "detail": "Blanc sujet",
+   "acces": "gratuit"
   },
   {
    "f": "exercices-lecture-plan-correction.pdf",
@@ -1650,7 +1685,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1663,7 +1699,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Exercices lecture correction"
+   "detail": "Exercices lecture correction",
+   "acces": "gratuit"
   },
   {
    "f": "exercices-metre-corriges.pdf",
@@ -1671,7 +1708,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1684,31 +1722,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Exercices corrigés"
-  },
-  {
-   "f": "francais-sujets-bac-senegal.pdf",
-   "t": "Français sujets bac senegal",
-   "m": "Français",
-   "sr": [
-    "A",
-    "C",
-    "D",
-    "F4BE",
-    "F4BA",
-    "Non précisée"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 2816155,
-   "date": 1792639059,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "aucune",
-   "ex_src": "nom",
-   "src": "libre",
-   "detail": "Sujets senegal"
+   "detail": "Exercices corrigés",
+   "acces": "gratuit"
   },
   {
    "f": "francais-tle-fascicule-cours-exercices.pdf",
@@ -1720,6 +1735,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1732,7 +1748,8 @@
    "sr_src": "aucune",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Fascicule cours exercices"
+   "detail": "Fascicule cours exercices",
+   "acces": "gratuit"
   },
   {
    "f": "francais-tle-support-complet.pdf",
@@ -1744,6 +1761,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1756,7 +1774,8 @@
    "sr_src": "aucune",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Support complet"
+   "detail": "Support complet",
+   "acces": "gratuit"
   },
   {
    "f": "geo-bac-c-d-ti-2025-sujet.pdf",
@@ -1778,7 +1797,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Sujet"
+   "detail": "Sujet",
+   "acces": "gratuit"
   },
   {
    "f": "histoire-1ere-c-d-sequence-4-2025-sujet.pdf",
@@ -1799,7 +1819,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Séquence 4 sujet"
+   "detail": "Séquence 4 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "histoire-geo-tle-cours-exercices.pdf",
@@ -1811,6 +1832,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1823,7 +1845,8 @@
    "sr_src": "aucune",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Geo cours exercices"
+   "detail": "Geo cours exercices",
+   "acces": "gratuit"
   },
   {
    "f": "histoire-tle-cours-1939-a-nos-jours.pdf",
@@ -1835,6 +1858,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1848,7 +1872,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 1939,
-   "detail": "Cours a nos jours"
+   "detail": "Cours a nos jours",
+   "acces": "gratuit"
   },
   {
    "f": "histoire-tle-monde-contemporain.pdf",
@@ -1860,6 +1885,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1872,7 +1898,8 @@
    "sr_src": "aucune",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Monde contemporain"
+   "detail": "Monde contemporain",
+   "acces": "gratuit"
   },
   {
    "f": "implantation-des-ouvrages.pdf",
@@ -1880,7 +1907,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -1893,7 +1921,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Des ouvrages"
+   "detail": "Des ouvrages",
+   "acces": "gratuit"
   },
   {
    "f": "info-bac-c-d-2021-sujet.pdf",
@@ -1914,7 +1943,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2021,
-   "detail": "Sujet"
+   "detail": "Sujet",
+   "acces": "gratuit"
   },
   {
    "f": "info-probatoire-c-d-2023-2024-sujet.pdf",
@@ -1935,7 +1965,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2023,
-   "detail": "2024 sujet"
+   "detail": "2024 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "litterature-1ere-a4-c-d-sequence-2025-sujet.pdf",
@@ -1957,7 +1988,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Séquence sujet"
+   "detail": "Séquence sujet",
+   "acces": "gratuit"
   },
   {
    "f": "maths-178-exercices-corriges.pdf",
@@ -1969,6 +2001,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -1982,7 +2015,8 @@
    "sr_src": "aucune",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "178 exercices corrigés"
+   "detail": "178 exercices corrigés",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-c-evaluation-1.pdf",
@@ -2001,7 +2035,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Évaluation 1"
+   "detail": "Évaluation 1",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-c-evaluation-2.pdf",
@@ -2020,7 +2055,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Évaluation 2"
+   "detail": "Évaluation 2",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-cd-controle-1.pdf",
@@ -2040,7 +2076,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Contrôle 1"
+   "detail": "Contrôle 1",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-d-devoir-1-2025-sujet.pdf",
@@ -2060,7 +2097,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Devoir 1 sujet"
+   "detail": "Devoir 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-d-devoir-3.pdf",
@@ -2079,7 +2117,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Devoir 3"
+   "detail": "Devoir 3",
+   "acces": "gratuit"
   },
   {
    "f": "maths-1ere-d-evaluation-2.pdf",
@@ -2098,27 +2137,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Évaluation 2"
-  },
-  {
-   "f": "maths-tle-c-e-sujets-corriges.pdf",
-   "t": "Maths Tle C-E sujets corrigés",
-   "m": "Mathématiques",
-   "sr": [
-    "C",
-    "E"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 1432941,
-   "date": 1792639059,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "libre",
-   "detail": "Sujets corrigés"
+   "detail": "Évaluation 2",
+   "acces": "gratuit"
   },
   {
    "f": "maths-tle-d-cahier-td.pdf",
@@ -2137,7 +2157,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Cahier TD"
+   "detail": "Cahier TD",
+   "acces": "gratuit"
   },
   {
    "f": "maths-tle-d-exercices.pdf",
@@ -2156,7 +2177,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Exercices"
+   "detail": "Exercices",
+   "acces": "gratuit"
   },
   {
    "f": "maths-tle-se-cours.pdf",
@@ -2168,6 +2190,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -2180,7 +2203,8 @@
    "sr_src": "aucune",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Se cours"
+   "detail": "Se cours",
+   "acces": "gratuit"
   },
   {
    "f": "pct-1ere-c-d-devoir-1-2026-sujet.pdf",
@@ -2201,7 +2225,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2026,
-   "detail": "Devoir 1 sujet"
+   "detail": "Devoir 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "philosophie-citations-a-connaitre.pdf",
@@ -2213,6 +2238,7 @@
     "D",
     "F4BE",
     "F4BA",
+    "TP",
     "Non précisée"
    ],
    "ex": [
@@ -2226,50 +2252,8 @@
    "sr_src": "aucune",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "Citations a connaitre"
-  },
-  {
-   "f": "philosophie-tle-a-annales.pdf",
-   "t": "Philosophie Tle A annales",
-   "m": "Philosophie",
-   "sr": [
-    "A"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 3110539,
-   "date": 1792894643,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "libre",
-   "detail": "Annales"
-  },
-  {
-   "f": "philosophie-tle-sujets-corriges.pdf",
-   "t": "Philosophie Tle sujets corrigés",
-   "m": "Philosophie",
-   "sr": [
-    "A",
-    "C",
-    "D",
-    "F4BE",
-    "F4BA",
-    "Non précisée"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 514807,
-   "date": 1792894643,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "aucune",
-   "ex_src": "nom",
-   "src": "libre",
-   "detail": "Sujets corrigés"
+   "detail": "Citations a connaitre",
+   "acces": "gratuit"
   },
   {
    "f": "physique-1ere-c-d-td-01.pdf",
@@ -2289,7 +2273,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 01"
+   "detail": "TD 01",
+   "acces": "gratuit"
   },
   {
    "f": "physique-1ere-c-d-td-02.pdf",
@@ -2309,7 +2294,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 02"
+   "detail": "TD 02",
+   "acces": "gratuit"
   },
   {
    "f": "physique-probatoire-d-ti-zero-sujet.pdf",
@@ -2329,7 +2315,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Zero sujet"
+   "detail": "Zero sujet",
+   "acces": "gratuit"
   },
   {
    "f": "physique-tle-c-d-mesures-incertitudes.pdf",
@@ -2349,7 +2336,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Mesures incertitudes"
+   "detail": "Mesures incertitudes",
+   "acces": "gratuit"
   },
   {
    "f": "physique-tle-d-compo-trim-1-2023-sujet.pdf",
@@ -2369,7 +2357,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2023,
-   "detail": "Compo trim 1 sujet"
+   "detail": "Compo trim 1 sujet",
+   "acces": "gratuit"
   },
   {
    "f": "plans-de-maison-60.pdf",
@@ -2377,7 +2366,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -2390,7 +2380,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "De maison 60"
+   "detail": "De maison 60",
+   "acces": "gratuit"
   },
   {
    "f": "qcm-batiments-terrassement.pdf",
@@ -2398,7 +2389,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "ex": [
     "Probatoire",
@@ -2411,7 +2403,8 @@
    "sr_src": "matière (Génie civil)",
    "ex_src": "defaut",
    "src": "libre",
-   "detail": "QCM terrassement"
+   "detail": "QCM terrassement",
+   "acces": "gratuit"
   },
   {
    "f": "svt-probatoire-c-ti-blanc-sujet.pdf",
@@ -2431,7 +2424,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Blanc sujet"
+   "detail": "Blanc sujet",
+   "acces": "gratuit"
   },
   {
    "f": "svt-tle-d-cours.pdf",
@@ -2450,7 +2444,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Cours"
+   "detail": "Cours",
+   "acces": "gratuit"
   },
   {
    "f": "svt-tle-d-cycles-sexuels-resume.pdf",
@@ -2469,7 +2464,8 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "Cycles sexuels résumé"
+   "detail": "Cycles sexuels résumé",
+   "acces": "gratuit"
   },
   {
    "f": "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf",
@@ -2489,27 +2485,8 @@
    "ex_src": "nom",
    "src": "libre",
    "annee": 2025,
-   "detail": "Séquence 4 2034 sujet"
-  },
-  {
-   "f": "tous les sujet INFO probat CD  LEADER  (1) (1).pdf",
-   "t": "Tous les sujet INFO probat CD LEADER",
-   "m": "Informatique",
-   "sr": [
-    "C",
-    "D"
-   ],
-   "ex": [
-    "Probatoire"
-   ],
-   "size": 1759125,
-   "date": 1796410230,
-   "kind": "recueil",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "libre",
-   "detail": "Tous les sujet INFO probat CD LEADER"
+   "detail": "Séquence 4 2034 sujet",
+   "acces": "gratuit"
   }
  ],
  "fiches": [
@@ -2519,7 +2496,8 @@
    "m": "Autres matières",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 84059,
    "date": 1792559007,
@@ -2531,7 +2509,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 107468,
    "date": 1792559007,
@@ -2543,7 +2522,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 127520,
    "date": 1792559007,
@@ -2555,7 +2535,8 @@
    "m": "Autres matières",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 130607,
    "date": 1792559624,
@@ -2567,7 +2548,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 130104,
    "date": 1792559007,
@@ -2579,7 +2561,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 83865,
    "date": 1792559007,
@@ -2591,7 +2574,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 89838,
    "date": 1792559007,
@@ -2603,7 +2587,8 @@
    "m": "Autres matières",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 58796,
    "date": 1792559007,
@@ -2615,7 +2600,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 97985,
    "date": 1792559007,
@@ -2627,7 +2613,8 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 131221,
    "date": 1792559007,
@@ -2639,7 +2626,8 @@
    "m": "Autres matières",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 74783,
    "date": 1792559007,
@@ -2654,7 +2642,7 @@
    ],
    "size": 304904,
    "date": 1795383012,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/a/anglais/epreuve_1A_anglais_vogt-mini-session-2022_p2.jpg",
@@ -2665,7 +2653,7 @@
    ],
    "size": 348622,
    "date": 1795383012,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/a/anglais/epreuve_1A_anglais_vogt-mini-session-2022_p3.jpg",
@@ -2676,7 +2664,7 @@
    ],
    "size": 359179,
    "date": 1795383012,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/a/francais/corrige_T_francais_dissertation-roman.jpg",
@@ -2716,22 +2704,22 @@
    "t": "Épreuve 1ACA histoire jean tabi 2020 p1",
    "m": "Histoire et géographie",
    "sr": [
-    "A"
+    "ACA"
    ],
    "size": 300853,
    "date": 1795383220,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/a/histoire/epreuve_1ACA_histoire_jean-tabi-2020_p2.jpg",
    "t": "Épreuve 1ACA histoire jean tabi 2020 p2",
    "m": "Histoire et géographie",
    "sr": [
-    "A"
+    "ACA"
    ],
    "size": 337497,
    "date": 1795383220,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/autres-pays/epreuve_2ndeS_maths_niger-niamey.jpg",
@@ -2742,7 +2730,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 242684,
    "date": 1795383349,
@@ -2757,7 +2746,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 189010,
    "date": 1795383349,
@@ -2772,7 +2762,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 203426,
    "date": 1795383349,
@@ -2787,7 +2778,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 174042,
    "date": 1795383349,
@@ -2802,7 +2794,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 234906,
    "date": 1795383349,
@@ -2817,7 +2810,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 312867,
    "date": 1795383349,
@@ -2832,7 +2826,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 313400,
    "date": 1795383349,
@@ -2847,7 +2842,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 325692,
    "date": 1795383349,
@@ -2862,7 +2858,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 297302,
    "date": 1795383349,
@@ -2877,7 +2874,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 315046,
    "date": 1795383349,
@@ -2892,7 +2890,8 @@
     "C",
     "D",
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 284014,
    "date": 1795383349,
@@ -3203,84 +3202,77 @@
    "t": "Épreuve 1C maths vogt mini session nov2026 p1",
    "m": "Mathématiques",
    "sr": [
-    "C",
-    "D"
+    "C"
    ],
    "size": 404799,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1C_maths_vogt-mini-session-nov2026_p2.jpg",
    "t": "Épreuve 1C maths vogt mini session nov2026 p2",
    "m": "Mathématiques",
    "sr": [
-    "C",
-    "D"
+    "C"
    ],
    "size": 387031,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1D_maths_bayouni-seq2-2023-24.jpg",
    "t": "Épreuve 1D maths bayouni seq2 2023 24",
    "m": "Mathématiques",
    "sr": [
-    "C",
     "D"
    ],
    "size": 370896,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1D_maths_evaluation-harmonisee-T1_p1.jpg",
    "t": "Épreuve 1D maths évaluation harmonisee T1 p1",
    "m": "Mathématiques",
    "sr": [
-    "C",
     "D"
    ],
    "size": 503381,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1D_maths_evaluation-harmonisee-T1_p2.jpg",
    "t": "Épreuve 1D maths évaluation harmonisee T1 p2",
    "m": "Mathématiques",
    "sr": [
-    "C",
     "D"
    ],
    "size": 541335,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1D_maths_yassa-eval2_p1.jpg",
    "t": "Épreuve 1D maths yassa eval2 p1",
    "m": "Mathématiques",
    "sr": [
-    "C",
     "D"
    ],
    "size": 325437,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_1D_maths_yassa-eval2_p2.jpg",
    "t": "Épreuve 1D maths yassa eval2 p2",
    "m": "Mathématiques",
    "sr": [
-    "C",
     "D"
    ],
    "size": 366397,
    "date": 1795382839,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/cd/maths/epreuve_2ndeC_maths_polynome-second-degre_p1.jpg",
@@ -3612,11 +3604,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 159583,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/corrige_F4_rdm_exercice2_p2.jpg",
@@ -3624,11 +3617,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 158491,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/corrige_F4_rdm_exercice2_p3.jpg",
@@ -3636,11 +3630,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 113430,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/corrige_F4_rdm_exercice2_p4.jpg",
@@ -3648,11 +3643,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 104730,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p2.jpg",
@@ -3660,11 +3656,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 173462,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p3.jpg",
@@ -3672,11 +3669,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 149059,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p4.jpg",
@@ -3684,11 +3682,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 147355,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p5.jpg",
@@ -3696,11 +3695,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 154946,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p6.jpg",
@@ -3708,11 +3708,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 161074,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p7.jpg",
@@ -3720,11 +3721,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 158939,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p8.jpg",
@@ -3732,11 +3734,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 137952,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p9.jpg",
@@ -3744,11 +3747,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 122289,
    "date": 1795382334,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/topographie/fiche_F4_topo_courbes-de-niveau.jpg",
@@ -3756,11 +3760,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 262455,
    "date": 1795370002,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   },
   {
    "f": "fiches/f4/topographie/fiche_F4_topo_nivellement-methodes.jpg",
@@ -3768,11 +3773,12 @@
    "m": "Génie civil",
    "sr": [
     "F4BE",
-    "F4BA"
+    "F4BA",
+    "TP"
    ],
    "size": 396556,
    "date": 1795370002,
-   "sr_src": "dossier"
+   "sr_src": "nom"
   }
  ],
  "rejets": [
@@ -3792,7 +3798,7 @@
    "cat": "vide"
   },
   {
-   "f": "archive-sujets-v3 (1).zip",
+   "f": "archive-sujets-v4.zip",
    "raison": "archive : non affichable sur le site (à décompresser dans le dépôt)",
    "cat": "non pris en charge"
   },
@@ -3873,7 +3879,6 @@
   "C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf",
   "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
   "D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf",
-  "D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf",
   "D_BAC_svt_Sequence-3-Terminale-D.pdf",
   "D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf",
   "D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf",
@@ -3883,7 +3888,6 @@
   "D_PROBATOIRE_physique_Sequence-5-African-Intelligentsia-Institute-2022-2023.pdf",
   "D_PROBATOIRE_svt_Evaluation-4-College-Shakespeare-2024-2025.pdf",
   "D_PROBATOIRE_svt_Evaluation-4-Montesquieu-2020-2021.pdf",
-  "D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf",
   "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf",
   "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf",
   "D_PROBATOIRE_svt_Sequence-4-proposition-de-sujet.pdf",
@@ -3896,7 +3900,6 @@
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
   "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
   "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes (1) (1).pdf",
-  "Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf",
   "TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf",
   "TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-corrige-exercices-1-et-2.pdf",
@@ -4026,7 +4029,6 @@
   "fiches/f4/rdm-structures/exercice_F4_structures_treillis_p9.jpg",
   "fiches/f4/topographie/fiche_F4_topo_courbes-de-niveau.jpg",
   "fiches/f4/topographie/fiche_F4_topo_nivellement-methodes.jpg",
-  "francais-sujets-bac-senegal.pdf",
   "francais-tle-fascicule-cours-exercices.pdf",
   "francais-tle-support-complet.pdf",
   "geo-bac-c-d-ti-2025-sujet.pdf",
@@ -4045,14 +4047,11 @@
   "maths-1ere-d-devoir-1-2025-sujet.pdf",
   "maths-1ere-d-devoir-3.pdf",
   "maths-1ere-d-evaluation-2.pdf",
-  "maths-tle-c-e-sujets-corriges.pdf",
   "maths-tle-d-cahier-td.pdf",
   "maths-tle-d-exercices.pdf",
   "maths-tle-se-cours.pdf",
   "pct-1ere-c-d-devoir-1-2026-sujet.pdf",
   "philosophie-citations-a-connaitre.pdf",
-  "philosophie-tle-a-annales.pdf",
-  "philosophie-tle-sujets-corriges.pdf",
   "physique-1ere-c-d-td-01.pdf",
   "physique-1ere-c-d-td-02.pdf",
   "physique-probatoire-d-ti-zero-sujet.pdf",
@@ -4063,7 +4062,7 @@
   "svt-probatoire-c-ti-blanc-sujet.pdf",
   "svt-tle-d-cours.pdf",
   "svt-tle-d-cycles-sexuels-resume.pdf",
-  "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf",
-  "tous les sujet INFO probat CD  LEADER  (1) (1).pdf"
- ]
+  "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf"
+ ],
+ "nb_payants": 8
 }

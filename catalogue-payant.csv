@@ -1,0 +1,14 @@
+# CATALOGUE DES DOCUMENTS PAYANTS (200 FCFA, vendus via WhatsApp)
+# Une ligne par document. Les lignes sont AJOUTÉES TOUTES SEULES quand un recueil ou un sujet corrigé
+# est trouvé dans le dépôt. Tu peux ensuite SUPPRIMER le PDF du dépôt (pour qu'il ne soit plus
+# téléchargeable gratuitement) : la ligne reste, donc le produit reste en vente.
+# Pour retirer un produit de la vente : supprime sa ligne ET son PDF.
+# Colonnes : id;titre;matiere;classe;series;examens;annee;type
+pac68e4068d;Sciences de la vie et de la Terre · Livret 54 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Terminale;D;BAC;;recueil
+p071d85a7c1;Sciences de la vie et de la Terre · Livret 45 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Première;D;Probatoire;;recueil
+p91e94df292;Informatique · Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023);Informatique;Terminale;C-D;BAC;2022;sujet-corrige
+pa416a72820;Français sujets bac senegal;Français;Terminale;A-C-D-F4BE-F4BA-TP-Non précisée;BAC;;recueil
+pa8760e39fb;Mathématiques · Maths Tle C-E sujets corrigés;Mathématiques;Terminale;C-E;BAC;;recueil
+p96560f9464;Philosophie Tle A annales;Philosophie;Terminale;A;BAC;;recueil
+p15c44fe689;Philosophie Tle sujets corrigés;Philosophie;Terminale;A-C-D-F4BE-F4BA-TP-Non précisée;BAC;;recueil
+pa302969007;Informatique · Tous les sujet INFO probat CD LEADER;Informatique;Première;C-D;Probatoire;;recueil
