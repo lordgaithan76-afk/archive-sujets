@@ -1,0 +1,51 @@
+INSTALLATION (une seule fois, ~10 minutes, faisable depuis GitHub dans le navigateur)
+
+1. À la RACINE du dépôt, ajoute ou remplace ces fichiers (Add file > Upload files) :
+     generer_sujets.py   depot_lib.py   verifier_depot.py
+     index.html   examen-blanc.html   sw.js
+     filieres.html   filieres.csv   filieres-data.js
+     pdf.min.js   pdf.worker.min.js   pdfjs-LICENSE.txt
+   (pdf.min.js et pdf.worker.min.js = bibliothèque d'aperçu des PDF hébergée sur ton site :
+    l'aperçu marche même si le site externe cdnjs est bloqué, et hors connexion pour les documents déjà ouverts.)
+
+2. Remplace le contenu de  .github/workflows/liste.yml  par celui de ce paquet.
+
+3. SUPPRIME ce qui fait doublon : sujets.yml (racine), .github/workflows/generer-sujets.yml, dossier scripts/.
+
+4. Settings (Paramètres) > Actions > Général > Autorisations de flux de travail > Lecture et écriture > Enregistrer.
+
+5. Onglet Actions > « Mettre à jour la liste des documents » > Run workflow. Une minute plus tard,
+   ouvre rapport-depot.md : « 0 fichier invisible, 0 lien cassé ».
+
+6. Recharge le site deux fois.
+
+CE QUI EST GRATUIT, CE QUI EST PAYANT
+- GRATUIT : tout (épreuves, cours, exercices, fiches, corrigés isolés) pour toutes les séries.
+- PAYANT (200 F via WhatsApp) : les RECUEILS (livrets, annales, « sujets corrigés ») et les SUJETS CORRIGÉS
+  (« Sujet et Corrigé… »). Le site les montre dans le catalogue avec le bouton « Obtenir », SANS aperçu ni
+  téléchargement, et le workflow écrit leurs lignes dans catalogue-payant.csv.
+- ATTENTION : un PDF resté dans le dépôt public reste téléchargeable par son adresse GitHub.
+  Pour vraiment vendre : après le premier passage du workflow, SUPPRIME les PDF payants du dépôt
+  (garde-les sur ton téléphone ou ton Drive et envoie-les par WhatsApp après paiement).
+  Leur ligne dans catalogue-payant.csv les garde en vente. Pour retirer un produit : supprime sa ligne ET son PDF.
+- Pour changer ce qui est payant : liste KINDS_PAYANTS en haut de depot_lib.py
+  (ex. ajoute "corrige" pour vendre aussi les corrigés isolés).
+
+SÉRIES
+- Reconnues : A, C, D, E, TI, F4BE, F4BA, TP, GT, MHB, F1, F3, F8, ACA, ACC, CG, CMA, MVPL, ESF, IH.
+  « F4 » seul = F4BE + F4BA + TP. CH-TI n'est pas encore reconnue (dis-moi si c'est une ou deux séries).
+- Classe collée acceptée : 1F4BE, 1F4BA, 1TP = Première (Probatoire) ; TF4BE, TF4BA, TTP = Terminale (BAC).
+- F4BE, F4BA et TP sont trois séries distinctes sur le site. Un document commun aux trois porte les trois
+  (ex. F4BE-F4BA-TP_BAC_topographie_Titre.pdf).
+- Liste « Bientôt disponibles » de l'accueil : ligne @bientot dans filieres.csv. Une série en sort toute seule
+  dès qu'un document lui est rattaché.
+
+UTILISATION AU QUOTIDIEN
+- Ajoute un PDF ou une fiche (jpg, png, webp) n'importe où dans le dépôt, avec le nom que tu veux.
+  Une minute plus tard : il est sur le site rangé par série et, si c'est une épreuve, dans l'examen blanc.
+- Pour un classement parfait, mets série, examen et matière dans le nom :
+     C-D_BAC_chimie_Evaluation-1-Mongo-Beti.pdf   ou   1F4BE_PROBATOIRE_dessin_Sequence-1-Lycee-X.pdf
+  Sans ces indices, le fichier reste visible : série « Non précisée » (affiché dans toutes les séries).
+- Corrigé : même nom que le sujet avec _corrige avant .pdf. À la fin du chrono, l'examen propose
+  « Voir le corrigé » s'il existe, sinon « Voir le corrigé sur WhatsApp ».
+- En cas de doute : rapport-depot.md liste tout ce qu'il faut corriger.
