@@ -2,21 +2,21 @@
 
 ## Verdict
 
-**98 problème(s) : 0 fichier(s) invisible(s), 98 lien(s) cassé(s).**
+**100 problème(s) : 0 fichier(s) invisible(s), 100 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 277 |
+| Fichiers dans le dépôt (hors .git / .github) | 276 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 8 |
 | Fiches (images) publiées | 103 |
 | Fichiers écartés avec raison (doublons, icônes, archives…) | 11 |
-| Fichiers techniques du site (html, js, json…) | 42 |
+| Fichiers techniques du site (html, js, json…) | 41 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 98 |
+| Liens cassés | 100 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
-| Pages et scripts contrôlés | 18 |
+| Pages et scripts contrôlés | 17 |
 | URL dans le sitemap | 224 |
 
 ## Problèmes à corriger
@@ -116,7 +116,9 @@
 - LIEN CASSÉ dans fiches.html : « fiche_TS_physique_lois-de-newton.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans index.html : « bientot.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans index.html : « bientot.js » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans sw.js : « bientot.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans sw.js : « bientot.js » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
