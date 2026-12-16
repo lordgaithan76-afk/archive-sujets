@@ -2,25 +2,26 @@
 
 ## Verdict
 
-**100 problème(s) : 0 fichier(s) invisible(s), 100 lien(s) cassé(s).**
+**101 problème(s) : 0 fichier(s) invisible(s), 101 lien(s) cassé(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 276 |
+| Fichiers dans le dépôt (hors .git / .github) | 279 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 8 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, icônes, archives…) | 11 |
-| Fichiers techniques du site (html, js, json…) | 41 |
+| Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
+| Fichiers techniques du site (html, js, json…) | 43 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 100 |
+| Liens cassés | 101 |
 | Épreuves disponibles dans l'examen blanc | 66 |
 | Épreuves avec corrigé en ligne | 1 |
-| Pages et scripts contrôlés | 17 |
+| Pages et scripts contrôlés | 19 |
 | URL dans le sitemap | 224 |
 
 ## Problèmes à corriger
 
+- LIEN CASSÉ dans bientot (2).html : « bientot.js » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p3.jpg » : fichier introuvable dans le dépôt
@@ -181,6 +182,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | pas d'extension : impossible à afficher |
+| `archive-sujets-v6.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `sujets.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `icon-192.png` | icône / image du site, pas un document |

@@ -3798,6 +3798,11 @@
    "cat": "vide"
   },
   {
+   "f": "archive-sujets-v6.zip",
+   "raison": "archive : non affichable sur le site (à décompresser dans le dépôt)",
+   "cat": "non pris en charge"
+  },
+  {
    "f": "icon-192.png",
    "raison": "icône / image du site, pas un document",
    "cat": "ressource du site"
