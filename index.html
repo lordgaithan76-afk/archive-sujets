@@ -390,6 +390,8 @@ section{padding:30px 0 8px}
 <script src="bientot.js"></script>
 <script src="sujets.js"></script><script src="sujets-ajouts.js"></script>
 <script src="filieres-data.js"></script>
+<script src="matieres-bientot.js"></script>
+<script src="apercus-payants.js"></script>
 <script>
 /* Pour ajouter un lien de paiement à un produit, remplis son champ pay avec l'adresse de paiement. */
 const WA="237680498379";
@@ -931,5 +933,21 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
   verifier();addEventListener("online",verifier);
   document.addEventListener("visibilitychange",function(){if(!document.hidden)verifier()});
 })()</script>
+<script>
+/* Enrichissement additif des fiches produits : vignettes, promo et rappel « pages à vérifier ».
+   Aucune règle de style, aucune balise meta ni aucune animation existante n'est modifiée. */
+window.addEventListener("DOMContentLoaded",function(){
+  if(typeof APERCU_PAYANTS!=="undefined"&&Array.isArray(APERCU_PAYANTS)&&APERCU_PAYANTS.length){
+    var par={};APERCU_PAYANTS.forEach(function(p){par[p.titre]=p});
+    document.querySelectorAll("#vgrid article.fiche").forEach(function(art){
+      var h=art.querySelector("h3"),p=h&&par[h.textContent.trim()];if(!p)return;
+      if(p.vignette){var im=document.createElement("img");im.src="apercus-payants/"+encodeURI(p.vignette);im.alt="Aperçu : "+p.titre;im.loading="lazy";im.style.cssText="max-width:100%;height:auto;border-radius:8px;margin-bottom:6px";art.insertBefore(im,art.firstChild)}
+      if(p.pages_a_verifier){var n=document.createElement("p");n.className="mini";n.textContent="Pages à vérifier sur la couverture";art.appendChild(n)}
+    });
+  }
+  var v=document.getElementById("vgrid");
+  if(v&&v.parentNode){var a=document.createElement("a");a.href="admin-produits.html";a.textContent="Gérer les produits payants (sans code)";a.className="btn alt";a.style.cssText="margin:10px 0;display:inline-block";v.parentNode.insertBefore(a,v.nextSibling)}
+});
+</script>
 </body>
 </html>
