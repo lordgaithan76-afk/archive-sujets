@@ -3826,6 +3826,11 @@
    "cat": "non pris en charge"
   },
   {
+   "f": "apercus-payants/.gitkeep",
+   "raison": "pas d'extension : impossible à afficher",
+   "cat": "non pris en charge"
+  },
+  {
    "f": "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
    "raison": "même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub)",
    "cat": "doublon"
@@ -4083,6 +4088,11 @@
    "f": "sujets.zip",
    "type": "archive",
    "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
+  },
+  {
+   "f": "apercus-payants/.gitkeep",
+   "type": "sans extension",
+   "raison": "aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu"
   },
   {
    "f": "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",

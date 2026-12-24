@@ -6,12 +6,12 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 281 |
+| Fichiers dans le dépôt (hors .git / .github) | 282 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 9 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, captures, archives…) | 12 |
-| Anomalies de nommage / rangement signalées | 7 |
+| Fichiers écartés avec raison (doublons, captures, archives…) | 13 |
+| Anomalies de nommage / rangement signalées | 8 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 95 |
@@ -134,6 +134,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | doublon de contenu | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
+| `apercus-payants/.gitkeep` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
 
 ## Doublons (même contenu exact)
 
@@ -200,6 +201,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Screenshot_20261115-174914.png` | capture d'écran : à supprimer ou à renommer si c'est une fiche |
 | `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
+| `apercus-payants/.gitkeep` | pas d'extension : impossible à afficher |
 | `archive-sujets-v6.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `icon-192.png` | icône / image du site, pas un document |
 | `icon-512.png` | icône / image du site, pas un document |
