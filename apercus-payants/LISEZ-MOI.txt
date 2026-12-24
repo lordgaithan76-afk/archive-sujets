@@ -1,1 +1,18 @@
+APERÇUS DES DOCUMENTS PAYANTS (dossier apercus-payants/)
+========================================================
+
+Dépose ici les images de couverture des recueils / annales payantes (JPG ou PNG,
+1200 px de large maximum, poids léger). Le nom du fichier doit être court, sans
+accents ni espaces (ex. robotisateur-svt-f4.jpg).
+
+Ensuite, dans catalogue-payant.csv (ou depuis admin-produits.html), indique ce nom
+dans la colonne « vignette ». Le site affiche la vignette dans la section produits.
+
+Règles :
+- Ne dépose JAMAIS le PDF d'un document payant dans le dépôt public.
+- Seules les images d'aperçu sont publiées ; le PDF part par WhatsApp après paiement.
+- Le nombre de pages se note dans la colonne « pages ». Vide = « pages à vérifier ».
+- Volumes Smart Corporation : filtres F4BE, F4BA et TP.
+
+Le fichier .gitkeep garde le dossier présent même quand il est encore vide.
 
