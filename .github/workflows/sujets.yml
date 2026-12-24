@@ -1,19 +1,83 @@
-name: Classer les sujets
+# Archive.Sujets — génération automatique (déterministe, sans boucle de commits).
+#
+# Rôle du propriétaire (téléphone Android) : déposer des PDF/images et saisir des
+# produits payants via admin-produits.html. Ce workflow régénère toutes les données
+# et le rapport, puis ne commite que si des fichiers ont réellement changé.
+#
+# Anti-boucle :
+#   * le message de commit contient [skip ci] : GitHub ne relance pas le workflow ;
+#   * paths-ignore exclut les fichiers générés d'une nouvelle mise à jour push ;
+#   * git diff --cached --quiet : aucun commit quand rien n'a changé ;
+#   * pas de pull_request trigger, pas de schedule répété, checkout figé (depth 0
+#     pour les dates de commit, mais aucune écriture de référence).
+
+name: Génération Archive.Sujets
+
 on:
   push:
-    paths: ['sujets/**', 'scripts/generer_sujets.py']
+    branches: [main]
+    paths-ignore:
+      - documents.json
+      - sujets-ajouts.js
+      - apercus-payants.js
+      - matieres-bientot.js
+      - filieres-data.js
+      - catalogue-payant.csv
+      - sitemap.xml
+      - rapport-depot.md
+      - sw.js
+      - version.json
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: archive-generation
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONHASHSEED: "0"
+
 jobs:
-  classer:
+  generer:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 scripts/generer_sujets.py
-      - run: python3 scripts/verifier_depot.py
-      - run: |
-          git config user.name "github-actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add sujets-ajouts.js sitemap.xml rapport-depot.md
-          git diff --cached --quiet || (git commit -m "Mise à jour du catalogue des sujets" && git push)
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python sans dépendances
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Régénérer les données et le catalogue
+        run: python3 scripts/generer_sujets.py
+
+      - name: Contrôle qualité (le rapport est écrit même en cas d'erreur)
+        id: audit
+        continue-on-error: true
+        run: python3 scripts/verifier_depot.py
+
+      - name: Préparer le commit automatique
+        run: |
+          git config user.name "archive-sujets-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -- documents.json sujets-ajouts.js apercus-payants.js matieres-bientot.js \
+                     filieres-data.js catalogue-payant.csv sitemap.xml rapport-depot.md \
+                     sw.js version.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement : rien à commiter."
+          else
+            git commit -m "Mise à jour automatique Archive.Sujets [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Résultat du contrôle qualité
+        if: steps.audit.outcome == 'failure'
+        run: |
+          echo "::error::Le contrôle qualité a relevé des problèmes (voir rapport-depot.md)."
+          exit 1
