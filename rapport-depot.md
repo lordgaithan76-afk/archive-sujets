@@ -6,13 +6,13 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 280 |
+| Fichiers dans le dépôt (hors .git / .github) | 281 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 9 |
 | Fiches (images) publiées | 103 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 12 |
 | Anomalies de nommage / rangement signalées | 7 |
-| Fichiers techniques du site (html, js, json…) | 43 |
+| Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 95 |
 | Épreuves gratuites dans l'examen blanc | 68 |
