@@ -21,32 +21,36 @@
   },
   "produits": [
     {
-      "id": "smart-f4-structures-tp",
-      "titre": "Volumes Smart Corporation — Structures et travaux publics (F4BE / F4BA / TP)",
-      "matiere": "Mécanique appliquée",
-      "classe": "Techniques",
+      "id": "smart-f4-probatoire",
+      "titre": "Réussir le Probatoire F4 — Condensés de cours (Smart Corporation)",
+      "matiere": "Génie civil — toutes spécialités F4",
+      "classe": "Première",
       "serie": ["F4BE", "F4BA", "TP"],
-      "ex": ["Probatoire", "BAC"],
+      "ex": ["Probatoire"],
       "type": "recueil",
-      "prix": 200,
-      "ancien_prix": 250,
-      "pages_a_verifier": true,
-      "vignette": "",
-      "note": "Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"
+      "prix": 5500,
+      "ancien_prix": 12000,
+      "vignette": "smart-f4-probatoire.jpg",
+      "pages": 220,
+      "promo_fin": "2027-02-28T23:59:59+01:00",
+      "pages_a_verifier": false,
+      "note": "Promotion Probatoire F4 · condensés de cours + sujets d'examen (sans corrigé inclus) · 220 pages · les corrigés détaillés sont disponibles sur commande dès 2 mois avant l'examen, idéal pour s'entraîner tôt sans panique"
     },
     {
-      "id": "smart-f4-topographie",
-      "titre": "Volumes Smart Corporation — Topographie et nivellement (F4BE / F4BA / TP)",
-      "matiere": "Génie civil",
-      "classe": "Techniques",
+      "id": "smart-f4-bac",
+      "titre": "Réussir le Baccalauréat F4 — Condensés de cours (Smart Corporation)",
+      "matiere": "Génie civil — toutes spécialités F4",
+      "classe": "Terminale",
       "serie": ["F4BE", "F4BA", "TP"],
-      "ex": ["Probatoire", "BAC"],
+      "ex": ["BAC"],
       "type": "recueil",
-      "prix": 200,
-      "ancien_prix": 250,
-      "pages_a_verifier": true,
-      "vignette": "",
-      "note": "Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"
+      "prix": 6500,
+      "ancien_prix": 15000,
+      "vignette": "smart-f4-bac.jpg",
+      "pages": 210,
+      "promo_fin": "2027-02-28T23:59:59+01:00",
+      "pages_a_verifier": false,
+      "note": "Promotion BAC F4 · condensés de cours + sujets d'examen (sans corrigé inclus) · 210 pages · sept spécialités dont Réglementation · les corrigés détaillés sont disponibles sur commande dès 2 mois avant l'examen, idéal pour boucler les révisions avant le jour J"
     }
   ]
 }

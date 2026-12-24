@@ -934,14 +934,54 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
   document.addEventListener("visibilitychange",function(){if(!document.hidden)verifier()});
 })()</script>
 <script>
-/* Enrichissement additif des fiches produits : vignettes, promo et rappel « pages à vérifier ».
-   Aucune règle de style, aucune balise meta ni aucune animation existante n'est modifiée. */
+/* Enrichissement additif des fiches produits : vignettes, promo, compte à rebours
+   et rappel « pages à vérifier ». Aucune règle de style, aucune balise meta ni
+   aucune animation existante n'est modifiée. */
 window.addEventListener("DOMContentLoaded",function(){
-  if(typeof APERCU_PAYANTS!=="undefined"&&Array.isArray(APERCU_PAYANTS)&&APERCU_PAYANTS.length){
+  function waTexte(t){return "https://wa.me/237680498379?text="+encodeURIComponent(t)}
+  function duree(ms){
+    if(ms<=0)return "Promo terminée le 28/02/2027";
+    var j=Math.floor(ms/86400000),h=Math.floor(ms%86400000/3600000),
+        m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000);
+    return "Offre expire dans : "+j+" j "+h+" h "+m+" min "+s+" s";
+  }
+  if(typeof APERCU_PAYANTS!=="undefined"&&Array.isArray(APERCU_PAYANTS)){
+    var grille=document.getElementById("vgrid");
+    if(grille){
+      APERCU_PAYANTS.filter(function(p){return p&&p.promo_fin}).forEach(function(p){
+        var art=document.createElement("article");art.className="fiche";
+        if(p.vignette){var im=document.createElement("img");im.src="apercus-payants/"+encodeURI(p.vignette);im.alt="Aperçu : "+p.titre;im.loading="lazy";im.style.cssText="max-width:100%;height:auto;border-radius:8px;margin-bottom:6px";art.appendChild(im)}
+        var h3=document.createElement("h3");h3.textContent=p.titre;art.appendChild(h3);
+        var sub=document.createElement("p");sub.className="sub";
+        sub.textContent=[p.matiere,p.classe,(p.ex||[]).join(", "),p.pages?p.pages+" pages":""]
+          .filter(Boolean).join(" · ")+(p.note?" — "+p.note:"");art.appendChild(sub);
+        var prix=document.createElement("p");prix.className="prix";
+        if(p.ancien_prix)prix.innerHTML='<s class="ancien">'+Number(p.ancien_prix).toLocaleString("fr-FR")+'</s> ';
+        prix.appendChild(document.createTextNode(Number(p.prix).toLocaleString("fr-FR")+" FCFA "));
+        var badge=document.createElement("span");badge.className="promo";badge.textContent="PROMO jusqu'au 28 février 2027";prix.appendChild(badge);
+        art.appendChild(prix);
+        var compte=document.createElement("p");compte.className="mini";
+        compte.style.cssText="font-weight:700;color:var(--red);margin:2px 0";
+        art.appendChild(compte);
+        var msg="Bonjour, je commande : "+p.titre+". Promo "+Number(p.prix).toLocaleString("fr-FR")+" FCFA";
+        if(p.ancien_prix)msg+=" au lieu de "+Number(p.ancien_prix).toLocaleString("fr-FR")+" FCFA";
+        if(p.pages)msg+=", "+p.pages+" pages";
+        msg+=". Les corrigés détaillés sont disponibles sur commande dès 2 mois avant l'examen.";
+        var cmd=document.createElement("a");cmd.className="btn alt";cmd.href=waTexte(msg);
+        cmd.target="_blank";cmd.rel="noopener";cmd.textContent="Commander sur WhatsApp";art.appendChild(cmd);
+        grille.insertBefore(art,grille.firstChild);
+        function tick(){
+          var rest=new Date(p.promo_fin).getTime()-Date.now();
+          compte.textContent=duree(rest);
+          if(rest<=0){badge.hidden=true;cmd.textContent="Demander le prix actuel";cmd.style.opacity=".65"}
+        }
+        tick();setInterval(tick,1000);
+      });
+    }
     var par={};APERCU_PAYANTS.forEach(function(p){par[p.titre]=p});
     document.querySelectorAll("#vgrid article.fiche").forEach(function(art){
       var h=art.querySelector("h3"),p=h&&par[h.textContent.trim()];if(!p)return;
-      if(p.vignette){var im=document.createElement("img");im.src="apercus-payants/"+encodeURI(p.vignette);im.alt="Aperçu : "+p.titre;im.loading="lazy";im.style.cssText="max-width:100%;height:auto;border-radius:8px;margin-bottom:6px";art.insertBefore(im,art.firstChild)}
+      if(p.vignette&&!art.querySelector("img")){var im=document.createElement("img");im.src="apercus-payants/"+encodeURI(p.vignette);im.alt="Aperçu : "+p.titre;im.loading="lazy";im.style.cssText="max-width:100%;height:auto;border-radius:8px;margin-bottom:6px";art.insertBefore(im,art.firstChild)}
       if(p.pages_a_verifier){var n=document.createElement("p");n.className="mini";n.textContent="Pages à vérifier sur la couverture";art.appendChild(n)}
     });
   }
