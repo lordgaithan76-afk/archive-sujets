@@ -5,14 +5,16 @@ Dépose ici les images de couverture des recueils / annales payantes (JPG ou PNG
 1200 px de large maximum, poids léger). Le nom du fichier doit être court, sans
 accents ni espaces (ex. robotisateur-svt-f4.jpg).
 
-Ensuite, dans catalogue-payant.csv (ou depuis admin-produits.html), indique ce nom
-dans la colonne « vignette ». Le site affiche la vignette dans la section produits.
+Ensuite, dans catalogue-payant.csv (ou directement depuis admin-produits.html),
+indique ce nom dans la colonne « vignette » de la ligne correspondante. Le site
+affiche automatiquement la vignette dans la section « Recueils et annales ».
 
 Règles :
 - Ne dépose JAMAIS le PDF d'un document payant dans le dépôt public.
-- Seules les images d'aperçu sont publiées ; le PDF part par WhatsApp après paiement.
-- Le nombre de pages se note dans la colonne « pages ». Vide = « pages à vérifier ».
-- Volumes Smart Corporation : filtres F4BE, F4BA et TP.
+- Les images d'aperçu sont seules publiées ; le PDF est envoyé par WhatsApp après
+  paiement (200 FCFA).
+- Le nombre de pages se note dans la colonne « pages » du CSV. S'il est absent ou
+  incertain, laisse vide : le site affiche « pages à vérifier ».
+- Les volumes Smart Corporation sont filtrés par les boutons F4BE, F4BA et TP.
 
-Le fichier .gitkeep garde le dossier présent même quand il est encore vide.
-
+Fichier .gitkeep : présent pour que GitHub conserve le dossier même vide.
