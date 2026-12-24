@@ -3806,19 +3806,9 @@
    "cat": "ressource du site"
   },
   {
-   "f": "lot2.zip",
-   "raison": "archive : non affichable sur le site (à décompresser dans le dépôt)",
-   "cat": "non pris en charge"
-  },
-  {
    "f": "og-image.png",
    "raison": "icône / image du site, pas un document",
    "cat": "ressource du site"
-  },
-  {
-   "f": "sujets.zip",
-   "raison": "archive : non affichable sur le site (à décompresser dans le dépôt)",
-   "cat": "non pris en charge"
   },
   {
    "f": "apercus-payants/.gitkeep",
@@ -4068,16 +4058,6 @@
    "f": "Exercices — Maths, Physique, Chimie _ Skill Nova",
    "type": "sans extension",
    "raison": "aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu"
-  },
-  {
-   "f": "lot2.zip",
-   "type": "archive",
-   "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
-  },
-  {
-   "f": "sujets.zip",
-   "type": "archive",
-   "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
   },
   {
    "f": "apercus-payants/.gitkeep",
