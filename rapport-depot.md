@@ -2,7 +2,7 @@
 
 ## Verdict
 
-**94 problème(s) : 0 fichier(s) invisible(s), 94 lien(s) cassé(s), 0 fuite(s) payante(s).**
+**95 problème(s) : 0 fichier(s) invisible(s), 95 lien(s) cassé(s), 0 fuite(s) payante(s).**
 
 | Contrôle | Résultat |
 |---|---|
@@ -14,7 +14,7 @@
 | Anomalies de nommage / rangement signalées | 7 |
 | Fichiers techniques du site (html, js, json…) | 43 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 94 |
+| Liens cassés | 95 |
 | Épreuves gratuites dans l'examen blanc | 68 |
 | Pages et scripts contrôlés | 11 |
 | URL dans le sitemap | 226 |
@@ -113,6 +113,7 @@
 - LIEN CASSÉ dans fiches.html : « fiche_F4_topo_nivellement-methodes.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_TS_physique_lois-de-newton.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans index.html : « apercus-payants/ » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 
