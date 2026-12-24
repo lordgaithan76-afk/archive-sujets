@@ -6,10 +6,10 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 279 |
+| Fichiers dans le dépôt (hors .git / .github) | 281 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 9 |
-| Fiches (images) publiées | 103 |
+| Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
 | Anomalies de nommage / rangement signalées | 5 |
 | Fichiers techniques du site (html, js, json…) | 44 |
@@ -17,7 +17,7 @@
 | Liens cassés | 95 |
 | Épreuves gratuites dans l'examen blanc | 68 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 226 |
+| URL dans le sitemap | 228 |
 
 ## Problèmes à corriger
 

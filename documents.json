@@ -2489,6 +2489,32 @@
  ],
  "fiches": [
   {
+   "f": "apercus-payants/smart-f4-bac.jpg",
+   "t": "Smart F4 bac",
+   "m": "Autres matières",
+   "sr": [
+    "F4BE",
+    "F4BA",
+    "TP"
+   ],
+   "size": 114424,
+   "date": 1798152610,
+   "sr_src": "nom"
+  },
+  {
+   "f": "apercus-payants/smart-f4-probatoire.jpg",
+   "t": "Smart F4 probatoire",
+   "m": "Autres matières",
+   "sr": [
+    "F4BE",
+    "F4BA",
+    "TP"
+   ],
+   "size": 111430,
+   "date": 1798152610,
+   "sr_src": "nom"
+  },
+  {
    "f": "fiche-aires-volumes.jpg",
    "t": "Fiche aires volumes",
    "m": "Autres matières",
@@ -3893,6 +3919,8 @@
   "TOUTES_BEPC_mathematiques_Racines-carrees-corrige-exercices-1-et-2.pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-exercices.pdf",
   "anglais-1ere-cd-devoir-1-2026-sujet.pdf",
+  "apercus-payants/smart-f4-bac.jpg",
+  "apercus-payants/smart-f4-probatoire.jpg",
   "chimie-1ere-c-d-devoir-1-2022-sujet.pdf",
   "chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf",
   "chimie-1ere-cd-td-01.pdf",
