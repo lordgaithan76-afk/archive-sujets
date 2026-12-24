@@ -6,12 +6,12 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 283 |
+| Fichiers dans le dépôt (hors .git / .github) | 282 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 9 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, captures, archives…) | 13 |
-| Anomalies de nommage / rangement signalées | 8 |
+| Fichiers écartés avec raison (doublons, captures, archives…) | 12 |
+| Anomalies de nommage / rangement signalées | 7 |
 | Fichiers techniques du site (html, js, json…) | 45 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 95 |
@@ -127,7 +127,6 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Fichier | Type | Constat |
 |---|---|---|
-| `archive-sujets-v6.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
 | `lot2.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
 | `sujets.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
 | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub) |
@@ -202,7 +201,6 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `Screenshot_20261115-174914.png` | capture d'écran : à supprimer ou à renommer si c'est une fiche |
 | `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
 | `apercus-payants/.gitkeep` | pas d'extension : impossible à afficher |
-| `archive-sujets-v6.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `icon-192.png` | icône / image du site, pas un document |
 | `icon-512.png` | icône / image du site, pas un document |
 | `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
