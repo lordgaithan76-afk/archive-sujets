@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr-CM">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produits payants — Archive.Sujets (saisie sans code)</title>
+<meta name="description" content="Ajouter sans coder un recueil, une anale ou un sujet corrigé payant : ligne CSV et bloc JSON générés automatiquement.">
+<link rel="icon" href="icon-192.png">
+<style>
+/* Feuille propre à cette page d'administration ; les autres pages ne sont pas modifiées. */
+:root{--fond:#f2f1ee;--encre:#23231f;--rouge:#7a1f1a;--rouge2:#a8322b;--carte:#fff;--bord:#ddd7cf;--ok:#1f6b3a;--warn:#8a5a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+.en-tete{background:var(--rouge);color:#fff;padding:18px 16px}
+.en-tete h1{margin:0 0 4px;font-size:1.25rem}
+.en-tete p{margin:0;opacity:.9;font-size:.9rem}
+.condenseur{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:12px;padding:16px;margin:14px 0}
+.carte h2{font-size:1.05rem;margin:0 0 10px;color:var(--rouge)}
+.carte h3{font-size:.95rem;margin:14px 0 6px}
+.champ{margin:10px 0}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:4px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--bord);border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:70px;resize:vertical}
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cases{display:flex;flex-wrap:wrap;gap:8px}
+.cases label{display:inline-flex;align-items:center;gap:5px;font-weight:400;font-size:.85rem;border:1px solid var(--bord);padding:5px 9px;border-radius:999px;background:#fff}
+.boutons{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+button,.btn{display:inline-block;border:0;border-radius:8px;background:var(--rouge);color:#fff;padding:10px 14px;font:inherit;cursor:pointer;text-decoration:none}
+button.alt{background:#333}
+button.ghost{background:#fff;color:var(--rouge);border:1px solid var(--rouge)}
+pre{background:#1f1f1c;color:#e8e3d8;padding:12px;border-radius:8px;overflow:auto;font-size:.8rem;white-space:pre-wrap;word-break:break-word}
+.alerte{border-left:4px solid var(--warn);background:#fff7e8;padding:10px 12px;border-radius:8px;font-size:.88rem;margin:10px 0}
+.ok{border-left-color:var(--ok);background:#eef8f0}
+.tableau{width:100%;border-collapse:collapse;font-size:.85rem}
+.tableau th,.tableau td{border-bottom:1px solid var(--bord);padding:8px;text-align:left;vertical-align:top}
+.tableau img{max-width:90px;border-radius:6px}
+.ancien{text-decoration:line-through;opacity:.6}
+.puce{font-size:.75rem;background:#f0e6e3;color:var(--rouge2);border-radius:999px;padding:2px 8px;display:inline-block;margin:2px 2px 0 0}
+.retour{display:inline-block;color:#fff;opacity:.85;font-size:.85rem;margin-top:6px}
+.etat{font-size:.85rem;color:#666}
+@media(max-width:640px){.grille{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="en-tete">
+  <h1>Gérer les produits payants — sans code</h1>
+  <p>Archive.Sujets · recueils, annales, sujets et corrigés à 200 FCFA · vente par WhatsApp</p>
+  <a class="retour" href="index.html">← Retour à l'accueil</a>
+</header>
+
+<main class="condenseur">
+
+  <section class="carte">
+    <h2>Règle d'or (monétisation)</h2>
+    <div class="alerte">
+      <strong>200 FCFA le document payant.</strong> Trois types sont vendus :
+      <em>recueil / annales</em>, <em>sujet + corrigé d'ensemble</em>, et
+      <em>corrigé d'une épreuve d'examen</em> (BAC, Probatoire, évaluations d'examen).
+      Le PDF d'un corrigé payant <strong>ne reste jamais dans le dépôt public</strong> :
+      enregistre-le sur le téléphone ou dans un Drive privé, puis envoie-le par WhatsApp
+      après paiement. Seule la fiche produit (titre, prix, vignette, pages) est publique.
+    </div>
+    <div class="alerte ok">
+      Les sujets d'examen non corrigés restent gratuits. Seul le <strong>corrigé</strong>
+      qui s'y ajoute devient payant. Les corrigés d'exercices et de TD restent gratuits.
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>1 · Produits déjà en vente</h2>
+    <p class="etat" id="etat-charge">Lecture du catalogue…</p>
+    <div style="overflow:auto">
+      <table class="tableau" id="tableau-produits">
+        <thead><tr><th>vignette</th><th>produit</th><th>prix</th><th>séries</th><th>pages</th><th>copie</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>2 · Ajouter un produit (formulaire)</h2>
+    <form id="form-produit">
+      <div class="champ">
+        <label>Titre affiché</label>
+        <input name="titre" required placeholder="Ex. Livret 54 sujets corrigés SVT BAC D — Collection Robotisateur">
+      </div>
+      <div class="grille">
+        <div class="champ">
+          <label>Matière</label>
+          <select name="matiere">
+            <option>SVT</option><option>Mathématiques</option><option>Physique</option><option>Chimie</option>
+            <option>PCT</option><option>Informatique</option><option>Français</option>
+            <option>Histoire et géographie</option><option>Philosophie</option><option>Anglais</option>
+            <option>ECM</option><option>Mécanique appliquée</option><option>Génie civil</option>
+            <option>Électrotechnique</option><option>Comptabilité</option><option>Autre matière</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label>Classe</label>
+          <select name="classe">
+            <option>Terminale</option><option>Première</option><option>Seconde</option>
+            <option>Techniques</option><option>Toutes classes</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label>Type de produit</label>
+          <select name="type">
+            <option value="recueil">Recueil / annales / livret</option>
+            <option value="sujet-corrige">Sujet + corrigé d'ensemble</option>
+            <option value="corrige-examen">Corrigé d'épreuve d'examen (200 F)</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label>Année (facultatif)</label>
+          <input name="annee" inputmode="numeric" placeholder="2026">
+        </div>
+      </div>
+
+      <h3>Séries (plusieurs choix possibles — filtres F4 / TP inclus)</h3>
+      <div class="cases" id="cases-series">
+        <label><input type="checkbox" name="serie" value="A"> A</label>
+        <label><input type="checkbox" name="serie" value="C"> C</label>
+        <label><input type="checkbox" name="serie" value="D"> D</label>
+        <label><input type="checkbox" name="serie" value="E"> E</label>
+        <label><input type="checkbox" name="serie" value="TI"> TI</label>
+        <label><input type="checkbox" name="serie" value="F4BE"> F4BE</label>
+        <label><input type="checkbox" name="serie" value="F4BA"> F4BA</label>
+        <label><input type="checkbox" name="serie" value="TP"> TP</label>
+        <label><input type="checkbox" name="serie" value="F3"> F3</label>
+        <label><input type="checkbox" name="serie" value="F1"> F1</label>
+        <label><input type="checkbox" name="serie" value="CMA"> CMA</label>
+        <label><input type="checkbox" name="serie" value="MVPL"> MVPL</label>
+        <label><input type="checkbox" name="serie" value="ACA"> ACA</label>
+        <label><input type="checkbox" name="serie" value="ACC"> ACC</label>
+        <label><input type="checkbox" name="serie" value="CG"> CG</label>
+      </div>
+
+      <h3>Examen concerné</h3>
+      <div class="cases">
+        <label><input type="checkbox" name="ex" value="Probatoire" checked> Probatoire</label>
+        <label><input type="checkbox" name="ex" value="BAC"> BAC</label>
+      </div>
+
+      <div class="grille" style="margin-top:12px">
+        <div class="champ">
+          <label>Prix actuel (FCFA) — défaut 200</label>
+          <input name="prix" inputmode="numeric" value="200">
+        </div>
+        <div class="champ">
+          <label>Ancien prix en promotion (facultatif, barre sur l'affiche)</label>
+          <input name="ancien_prix" inputmode="numeric" placeholder="Ex. 250">
+        </div>
+        <div class="champ">
+          <label>Vignette : nom de l'image dans apercus-payants/ (facultatif)</label>
+          <input name="vignette" placeholder="Ex. robotisateur-svt.jpg">
+        </div>
+        <div class="champ">
+          <label>Nombre de pages (laisser vide = « pages à vérifier »)</label>
+          <input name="pages" inputmode="numeric" placeholder="Ex. 54">
+        </div>
+      </div>
+      <div class="champ">
+        <label>Note affichée (facultatif)</label>
+        <input name="note" placeholder="Ex. pages à vérifier sur la couverture">
+      </div>
+
+      <div class="boutons">
+        <button type="submit">Générer la ligne à coller</button>
+        <button type="reset" class="ghost">Vider le formulaire</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="carte" id="sortie" hidden>
+    <h2>3 · Coller dans catalogue-payant.csv</h2>
+    <ol>
+      <li>Sur GitHub, ouvre <code>catalogue-payant.csv</code> → crayon ✏️ → colle la ligne en bas → Commit.</li>
+      <li>Dépose la vignette (si indiquée) dans le dossier <code>apercus-payants/</code>.</li>
+      <li>Garde le PDF payant hors du dépôt public (téléphone / Drive privé). Il est envoyé par WhatsApp après paiement.</li>
+      <li>Le site régénère les fiches automatiquement (Actions). Aucune modification de page n'est nécessaire.</li>
+    </ol>
+    <h3>Ligne CSV (13 colonnes, point-virgules)</h3>
+    <pre id="csv-ligne"></pre>
+    <div class="boutons">
+      <button onclick="copier('csv-ligne',this)">Copier la ligne CSV</button>
+    </div>
+    <h3>Bloc JSON (si tu préfères exceptions-catalogue.json)</h3>
+    <pre id="json-bloc"></pre>
+    <div class="boutons">
+      <button onclick="copier('json-bloc',this)">Copier le bloc JSON</button>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>Checklist par document</h2>
+    <div class="alerte">
+      ☑ fiche produit créée ci-dessus · ☑ vignette déposée dans apercus-payants/ ·
+      ☑ prix 200 F (ou promo avec ancien prix) · ☑ pages renseignées si connues, sinon « à vérifier » ·
+      ☑ PDF corrigé hors du dépôt public · ☑ ligne CSV validée par Commit sur GitHub.
+    </div>
+  </section>
+
+</main>
+
+<script>
+"use strict";
+// Lecture directe du catalogue : aucune clé, aucun code à écrire.
+function parseCSV(texte){
+  return texte.split(/\r?\n/).filter(l=>l.trim() && !l.trim().startsWith("#"))
+    .map(l=>{
+      // CSV simple point-virgule (pas de guillemets utilisés dans ce dépôt)
+      const c=l.split(";"); while(c.length<13) c.push("");
+      return {id:c[0],titre:c[1],matiere:c[2],classe:c[3],serie:c[4],ex:c[5],annee:c[6],
+              type:c[7],prix:c[8],ancien:c[9],vignette:c[10],pages:c[11],note:c[12]};
+    });
+}
+function chip(s){return s.split("-").filter(Boolean).map(x=>`<span class="puce">${x}</span>`).join("");}
+function rendu(){
+  const etat=document.getElementById("etat-charge");
+  fetch("catalogue-payant.csv").then(r=>r.text()).then(t=>{
+    const rows=parseCSV(t);
+    etat.textContent=rows.length+" produit(s) référencé(s) dans catalogue-payant.csv.";
+    const tb=document.querySelector("#tableau-produits tbody");
+    tb.innerHTML=rows.map(r=>{
+      const img=r.vignette?`<img src="apercus-payants/${encodeURI(r.vignette)}" alt="" onerror="this.remove()">`:"—";
+      const prix=r.ancien?`<strong>${r.prix} F</strong> <span class="ancien">${r.ancien} F</span>`:`<strong>${r.prix||200} F</strong>`;
+      const pages=r.pages?r.pages+" p.":`<em>${r.note||"pages à vérifier"}</em>`;
+      const csv=";"+[r.titre,r.matiere,r.classe,r.serie,r.ex,r.annee,r.type,r.prix,r.ancien,r.vignette,r.pages,r.note].join(";");
+      return `<tr><td>${img}</td><td>${r.titre}<br><small>${r.matiere} · ${r.type}</small></td>
+        <td>${prix}</td><td>${chip(r.serie)}</td><td>${pages}</td>
+        <td><button class="alt" onclick='navigator.clipboard.writeText(${JSON.stringify(csv)}).then(()=>this.textContent="Copié ✓")'>Copier</button></td></tr>`;
+    }).join("");
+  }).catch(()=>{etat.textContent="catalogue-payant.csv illisible depuis cette page (ouvre la page sur le site publié).";});
+}
+rendu();
+
+document.getElementById("form-produit").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  const f=new FormData(ev.target);
+  const serie=[...f.getAll("serie")].join("-")||"TOUTES";
+  const ex=[...f.getAll("ex")].join("+")||"Probatoire+BAC";
+  const titre=f.get("titre").trim();
+  const champ=(v)=>String(v||"").replace(/\s*;\s*/g," ").trim();
+  const ligne=[
+    "", champ(titre), champ(f.get("matiere")), champ(f.get("classe")), serie, ex,
+    champ(f.get("annee")), f.get("type"), champ(f.get("prix"))||"200",
+    champ(f.get("ancien_prix")), champ(f.get("vignette")), champ(f.get("pages")), champ(f.get("note"))
+  ].join(";");
+  const bloc={
+    titre:titre, matiere:f.get("matiere"), classe:f.get("classe"),
+    serie:[...f.getAll("serie")], ex:[...f.getAll("ex")], type:f.get("type"),
+    prix:parseInt(f.get("prix")||"200",10)||200,
+    ...(f.get("ancien_prix")?{ancien_prix:parseInt(f.get("ancien_prix"),10)}:{}),
+    ...(f.get("vignette")?{vignette:f.get("vignette")}:{}),
+    ...(f.get("pages")?{pages:parseInt(f.get("pages"),10)}:{pages_a_verifier:true}),
+    ...(f.get("note")?{note:f.get("note")}:{})
+  };
+  document.getElementById("csv-ligne").textContent=ligne;
+  document.getElementById("json-bloc").textContent=JSON.stringify(bloc,null,2);
+  document.getElementById("sortie").hidden=false;
+  document.getElementById("sortie").scrollIntoView({behavior:"smooth"});
+});
+function copier(id,btn){
+  navigator.clipboard.writeText(document.getElementById(id).textContent).then(()=>{
+    const s=btn.textContent; btn.textContent="Copié ✓"; setTimeout(()=>btn.textContent=s,1500);
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "regles": {
+    "prix_corrige_examen": 200,
+    "devise": "FCFA",
+    "type_paye": ["recueil", "sujet-corrige", "corrige-examen"],
+    "note_corrige_examen": "Le PDF d'un corrigé d'épreuve ne doit pas rester dans le dépôt public : vendu 200 FCFA via WhatsApp."
+  },
+  "cacher": [],
+  "bientot_matieres": {
+    "F3": ["Mathématiques", "Physique", "Chimie", "Électrotechnique", "Anglais", "Français"],
+    "F1": ["Mathématiques", "Physique", "Chimie", "Mécanique appliquée", "Anglais", "Français"],
+    "CMA": ["Mathématiques", "Génie civil", "Mécanique appliquée", "Physique", "Français"],
+    "MVPL": ["Génie civil", "Mathématiques", "Topographie", "Physique", "Français"],
+    "ACA": ["Mathématiques", "Génie civil", "Topographie", "Physique", "Anglais"],
+    "ACC": ["Mathématiques", "Génie civil", "Résistance des matériaux", "Physique", "Français"],
+    "CG": ["Mathématiques", "Comptabilité", "Économie", "Français", "Anglais"],
+    "F8": ["Mathématiques", "Électrotechnique", "Physique", "Électronique", "Français"],
+    "ESF": ["Sciences sociales", "Économie familiale", "Français", "Mathématiques"],
+    "IH": ["Histoire", "Géographie", "Philosophie", "Français", "Anglais"],
+    "CH-TI": ["Informatique", "Mathématiques", "Physique", "Français"]
+  },
+  "produits": [
+    {
+      "id": "smart-f4-structures-tp",
+      "titre": "Volumes Smart Corporation — Structures et travaux publics (F4BE / F4BA / TP)",
+      "matiere": "Mécanique appliquée",
+      "classe": "Techniques",
+      "serie": ["F4BE", "F4BA", "TP"],
+      "ex": ["Probatoire", "BAC"],
+      "type": "recueil",
+      "prix": 200,
+      "ancien_prix": 250,
+      "pages_a_verifier": true,
+      "vignette": "",
+      "note": "Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"
+    },
+    {
+      "id": "smart-f4-topographie",
+      "titre": "Volumes Smart Corporation — Topographie et nivellement (F4BE / F4BA / TP)",
+      "matiere": "Génie civil",
+      "classe": "Techniques",
+      "serie": ["F4BE", "F4BA", "TP"],
+      "ex": ["Probatoire", "BAC"],
+      "type": "recueil",
+      "prix": 200,
+      "ancien_prix": 250,
+      "pages_a_verifier": true,
+      "vignette": "",
+      "note": "Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"
+    }
+  ]
+}
