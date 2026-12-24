@@ -161,6 +161,7 @@ def produit_depuis_exception(p):
         "ex": ex, "type": p.get("type") or "recueil", "annee": p.get("annee"),
         "prix": int(p.get("prix") or PRIX_DEFAUT), "ancien_prix": p.get("ancien_prix") or None,
         "vignette": p.get("vignette") or None, "pages": p.get("pages"),
+        "promo_fin": p.get("promo_fin"),
         "pages_a_verifier": bool(p.get("pages_a_verifier") or not p.get("pages")),
         "note": p.get("note"), "manuel": True,
     }
