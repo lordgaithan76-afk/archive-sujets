@@ -2,31 +2,30 @@
 
 ## Verdict
 
-**96 problème(s) : 0 fichier(s) invisible(s), 96 lien(s) cassé(s).**
+**94 problème(s) : 0 fichier(s) invisible(s), 94 lien(s) cassé(s), 0 fuite(s) payante(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 279 |
+| Fichiers dans le dépôt (hors .git / .github) | 280 |
 | Documents PDF gratuits publiés | 113 |
-| Documents payants (catalogue 200 F, sans lien) | 8 |
+| Documents payants (catalogue 200 F, sans lien) | 9 |
 | Fiches (images) publiées | 103 |
-| Fichiers écartés avec raison (doublons, icônes, archives…) | 12 |
+| Fichiers écartés avec raison (doublons, captures, archives…) | 12 |
+| Anomalies de nommage / rangement signalées | 7 |
 | Fichiers techniques du site (html, js, json…) | 43 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 96 |
-| Épreuves disponibles dans l'examen blanc | 66 |
-| Épreuves avec corrigé en ligne | 1 |
-| Pages et scripts contrôlés | 19 |
+| Liens cassés | 94 |
+| Épreuves gratuites dans l'examen blanc | 68 |
+| Pages et scripts contrôlés | 11 |
 | URL dans le sitemap | 225 |
 
 ## Problèmes à corriger
 
+- LIEN CASSÉ dans examen-blanc.html : « _corrige.pdf » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p3.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p4.jpg » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans fiches.html : « corrige_3e-2nde_maths_calcul-litteral_p1.jpg » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans fiches.html : « corrige_3e-2nde_maths_calcul-litteral_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_CD_maths_espaces-vectoriels_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_CD_maths_espaces-vectoriels_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_CD_maths_nombres-complexes_p1.jpg » : fichier introuvable dans le dépôt
@@ -88,7 +87,6 @@
 - LIEN CASSÉ dans fiches.html : « epreuve_TD_physique-chimie_bac-regional-2025-cote-d-ivoire_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « epreuve_TD_physique-chimie_bac-regional-2025-cote-d-ivoire_p3.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « epreuve_TD_physique-chimie_bac-regional-2025-cote-d-ivoire_p4.jpg » : fichier introuvable dans le dépôt
-- LIEN CASSÉ dans fiches.html : « exercice_3e-2nde_maths_calcul-litteral_enonce.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « exercice_CD_maths_espaces-vectoriels_enonce.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « exercice_CD_maths_nombres-complexes_enonce.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « exercice_CD_maths_probabilites_enonce.jpg » : fichier introuvable dans le dépôt
@@ -120,40 +118,60 @@
 
 ## Avertissements
 
-- ⚠ 8 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour vraiment les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente même une fois le PDF retiré du dépôt.
+- ⚠ 9 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
+
+## Anomalies de nommage et de rangement
+
+Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le rangement futur.
+
+| Fichier | Type | Constat |
+|---|---|---|
+| `archive-sujets-v6.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
+| `lot2.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
+| `sujets.zip` | archive | archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site |
+| `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | doublon de contenu | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `Exercices — Maths, Physique, Chimie _ Skill Nova` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
+
+## Doublons (même contenu exact)
+
+| Copie masquée | Conservée |
+|---|---|
+| `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf` |
+| `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf` |
+| `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | `C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf` |
 
 ## Types de documents
 
 | Type | Nombre |
 |---|---|
-| sujet | 66 |
+| sujet | 67 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
-| recueil | 7 |
-| corrige | 5 |
-| sujet-corrige | 1 |
+| corrige | 4 |
 
 ## Documents par série (un document peut compter dans plusieurs séries)
 
 | Série | Documents |
 |---|---|
-| D | 75 |
-| C | 66 |
-| A | 32 |
-| F4BA | 31 |
-| F4BE | 31 |
-| TP | 30 |
+| D | 68 |
+| C | 60 |
+| A | 29 |
+| F4BE | 29 |
+| F4BA | 29 |
+| TP | 28 |
+| Non précisée | 9 |
 | TI | 4 |
-| E | 3 |
-| Non précisée | 11 |
+| E | 2 |
+| CG | 1 |
 
 ## Série non détectée (visibles dans TOUTES les séries et sous « Non précisée »)
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
 - `ecm-bac-blanc-2025-sujet.pdf`
-- `francais-sujets-bac-senegal.pdf`
 - `francais-tle-fascicule-cours-exercices.pdf`
 - `francais-tle-support-complet.pdf`
 - `histoire-geo-tle-cours-exercices.pdf`
@@ -162,33 +180,37 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 - `maths-178-exercices-corriges.pdf`
 - `maths-tle-se-cours.pdf`
 - `philosophie-citations-a-connaitre.pdf`
-- `philosophie-tle-sujets-corriges.pdf`
 
 ## Lectures à vérifier
 
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf` : série « AB » lue comme A : à vérifier
 
+## Pages des recueils à vérifier
+
+- Tous les recueils ont un nombre de pages renseigné.
+
 ## Fichiers écartés (aucun n'est perdu : il reste sur GitHub)
 
 | Fichier | Raison |
 |---|---|
-| `Screenshot_20261115-174914.png` | capture d'écran : à supprimer ou à renommer si c'est une fiche |
 | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
-| `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | pas d'extension : impossible à afficher |
+| `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `Screenshot_20261115-174914.png` | capture d'écran : à supprimer ou à renommer si c'est une fiche |
+| `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
 | `archive-sujets-v6.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
-| `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
-| `sujets.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `icon-192.png` | icône / image du site, pas un document |
 | `icon-512.png` | icône / image du site, pas un document |
+| `lot2.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 | `og-image.png` | icône / image du site, pas un document |
-| `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
+| `sujets.zip` | archive : non affichable sur le site (à décompresser dans le dépôt) |
 
-## Documents payants (vendus via WhatsApp)
+## Documents payants (vendus via WhatsApp, 200 FCFA)
 
-Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant, sans aperçu ni téléchargement.
+Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien de téléchargement public.
 
+- `C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf` (sujet-corrige)
@@ -198,7 +220,7 @@ Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves sans corrigé en ligne (65) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (67) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -213,6 +235,7 @@ Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
+- `C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf`
 - `C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf`
 - `C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf`
 - `C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf`
@@ -223,6 +246,7 @@ Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant
 - `C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf`
 - `C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf`
 - `C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf`
+- `Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf`
 - `D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf`
 - `D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf`
 - `D_BAC_svt_Sequence-3-Terminale-D.pdf`
@@ -267,3 +291,4 @@ Types vendus : recueil, sujet-corrige. Ils apparaissent dans le catalogue payant
 - `svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf`
 
 </details>
+

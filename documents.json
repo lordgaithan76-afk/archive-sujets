@@ -364,28 +364,6 @@
    "acces": "gratuit"
   },
   {
-   "f": "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf",
-   "t": "Devoir 01 modele 10 corrige",
-   "m": "Mathématiques",
-   "sr": [
-    "C",
-    "D"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 475652,
-   "date": 1792992210,
-   "kind": "corrige",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "detail": "Devoir 01 modele 10 corrige",
-   "corrige_de": "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
-   "acces": "gratuit"
-  },
-  {
    "f": "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
    "t": "Devoir 01 modele 10 sujet",
    "m": "Mathématiques",
@@ -404,7 +382,6 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Devoir 01 modele 10 sujet",
-   "corrige": "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf",
    "acces": "gratuit"
   },
   {
@@ -700,6 +677,27 @@
    "src": "convention A",
    "annee": 2022,
    "detail": "Sequence 1 Pharaons 2022 2023",
+   "acces": "gratuit"
+  },
+  {
+   "f": "Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf",
+   "t": "Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet",
+   "m": "Comptabilité",
+   "sr": [
+    "CG"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 984553,
+   "date": 1798025563,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2026,
+   "detail": "Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet",
    "acces": "gratuit"
   },
   {
@@ -1292,7 +1290,7 @@
   },
   {
    "f": "chimie-1ere-cd-td-01.pdf",
-   "t": "Chimie 1ère CD TD 01",
+   "t": "Chimie 1ère CD-TD 01",
    "m": "Chimie",
    "sr": [
     "C",
@@ -1308,7 +1306,7 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 01",
+   "detail": "01",
    "acces": "gratuit"
   },
   {
@@ -2257,7 +2255,7 @@
   },
   {
    "f": "physique-1ere-c-d-td-01.pdf",
-   "t": "Physique 1ère C-D TD 01",
+   "t": "Physique 1ère C-D-TD 01",
    "m": "Physique",
    "sr": [
     "C",
@@ -2273,12 +2271,12 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 01",
+   "detail": "01",
    "acces": "gratuit"
   },
   {
    "f": "physique-1ere-c-d-td-02.pdf",
-   "t": "Physique 1ère C-D TD 02",
+   "t": "Physique 1ère C-D-TD 02",
    "m": "Physique",
    "sr": [
     "C",
@@ -2294,7 +2292,7 @@
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "libre",
-   "detail": "TD 02",
+   "detail": "02",
    "acces": "gratuit"
   },
   {
@@ -3861,7 +3859,6 @@
   "C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf",
   "C-D_BAC_mathematiques_Correction-DS-01-modele-5-limites-et-derivabilite.pdf",
   "C-D_BAC_mathematiques_Derivabilite-cours.pdf",
-  "C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf",
   "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
   "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-corrige.pdf",
   "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-sujet.pdf",
@@ -3877,6 +3874,7 @@
   "C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf",
   "C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf",
   "C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf",
+  "Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf",
   "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
   "D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf",
   "D_BAC_svt_Sequence-3-Terminale-D.pdf",
@@ -4064,5 +4062,5 @@
   "svt-tle-d-cycles-sexuels-resume.pdf",
   "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf"
  ],
- "nb_payants": 8
+ "nb_payants": 9
 }
