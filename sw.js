@@ -1,8 +1,8 @@
 /* Service worker Archive.Sujets : le site s'ouvre instantanément et sans connexion.
    - pages, listes et scripts : servis tout de suite depuis la mémoire, puis mis à jour en arrière-plan
    - PDF, images et bibliothèque d'aperçu : gardés dès qu'ils ont été ouverts une fois (aperçu et téléchargement instantanés ensuite) */
-const SHELL="archive-shell-n47", FICHIERS="archive-fichiers";
-const PRE=["./","index.html","bientot.html","bientot.js","examen-blanc.html","fiches.html","moteur-demande.html","plan-revision.html","quiz.html","questions.js","mentions-legales.html","sujets.js","sujets-ajouts.js","filieres.html","filieres-data.js","pdf.min.js","pdf.worker.min.js","manifest.webmanifest","documents.json"];
+const SHELL="archive-shell-n48", FICHIERS="archive-fichiers";
+const PRE=["./","admin-produits.html","apercus-payants.js","bientot.html","bientot.js","documents.json","examen-blanc.html","exceptions-catalogue.json","fiches.html","filieres-data.js","filieres.html","index.html","manifest.webmanifest","matieres-bientot.js","mentions-legales.html","moteur-demande.html","pdf.min.js","pdf.worker.min.js","plan-revision.html","questions.js","quiz.html","sujets-ajouts.js","sujets.js"];
 const ok=r=>r&&(r.ok||r.type==="opaque");
 self.addEventListener("install",e=>{e.waitUntil(caches.open(SHELL).then(c=>Promise.allSettled(PRE.map(u=>c.add(new Request(u,{cache:"reload"}))))).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==SHELL&&x!==FICHIERS).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

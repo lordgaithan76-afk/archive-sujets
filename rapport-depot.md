@@ -17,7 +17,7 @@
 | Liens cassés | 94 |
 | Épreuves gratuites dans l'examen blanc | 68 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 225 |
+| URL dans le sitemap | 226 |
 
 ## Problèmes à corriger
 

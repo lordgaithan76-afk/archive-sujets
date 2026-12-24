@@ -1,15 +1,23 @@
 # CATALOGUE DES DOCUMENTS PAYANTS (200 FCFA, vendus via WhatsApp)
-# Une ligne par document. Les lignes sont AJOUTÉES TOUTES SEULES quand un recueil ou un sujet corrigé
-# est trouvé dans le dépôt. Tu peux ensuite SUPPRIMER le PDF du dépôt (pour qu'il ne soit plus
-# téléchargeable gratuitement) : la ligne reste, donc le produit reste en vente.
-# Pour retirer un produit de la vente : supprime sa ligne ET son PDF.
-# Colonnes : id;titre;matiere;classe;series;examens;annee;type
-pac68e4068d;Sciences de la vie et de la Terre · Livret 54 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Terminale;D;BAC;;recueil
-p071d85a7c1;Sciences de la vie et de la Terre · Livret 45 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Première;D;Probatoire;;recueil
-p91e94df292;Informatique · Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023);Informatique;Terminale;C-D;BAC;2022;sujet-corrige
-pa416a72820;Français sujets bac senegal;Français;Terminale;A-C-D-F4BE-F4BA-TP-Non précisée;BAC;;recueil
-pa8760e39fb;Mathématiques · Maths Tle C-E sujets corrigés;Mathématiques;Terminale;C-E;BAC;;recueil
-p96560f9464;Philosophie Tle A annales;Philosophie;Terminale;A;BAC;;recueil
-p15c44fe689;Philosophie Tle sujets corrigés;Philosophie;Terminale;A-C-D-F4BE-F4BA-TP-Non précisée;BAC;;recueil
-pa302969007;Informatique · Tous les sujet INFO probat CD LEADER;Informatique;Première;C-D;Probatoire;;recueil
-p3dd566b347;Mathématiques · Devoir 01 modele 10 corrige;Mathématiques;Terminale;C-D;BAC;;corrige-examen
+# Une ligne par document. Les lignes sont AJOUTÉES TOUTES SEULEMENT quand un recueil, un
+# sujet-corrigé ou un corrigé d'épreuve est trouvé dans le dépôt. Tu peux SUPPRIMER le PDF du
+# dépôt public après saisie : la ligne reste, donc le produit reste en vente.
+# Pour retirer un produit : supprime sa ligne ET son PDF.
+# Colonnes : id;titre;matiere;classe;series;examens;annee;type;prix;ancien_prix;vignette;pages;note
+#   prix          : prix actuel en FCFA (défaut 200)
+#   ancien_prix   : prix barré d'une promotion (laisser vide sinon)
+#   vignette      : nom de l'image dans apercus-payants/ (ex. robotisateur-svt.jpg ; laisser vide sinon)
+#   pages         : nombre de pages indiqué sur la couverture ; laisser vide = « à vérifier »
+#   note          : mention affichée (ex. « pages à vérifier »)
+# Saisie sans code : utilise admin-produits.html (bouton « Produits » sur l'accueil).
+p071d85a7c1;Sciences de la vie et de la Terre · Livret 45 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Première;D;Probatoire;;recueil;200;;;;
+p15c44fe689;Philosophie Tle sujets corrigés;Philosophie;Terminale;A-C-D-F4BE-F4BA-TP;BAC;;recueil;200;;;;
+p3dd566b347;Mathématiques · Devoir 01 modele 10 corrige;Mathématiques;Terminale;C-D;BAC;;corrige-examen;200;;;;
+p91e94df292;Informatique · Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023);Informatique;Terminale;C-D;BAC;2022;sujet-corrige;200;;;;
+p96560f9464;Philosophie Tle A annales;Philosophie;Terminale;A;BAC;;recueil;200;;;;
+pa302969007;Informatique · Tous les sujet INFO probat CD LEADER;Informatique;Première;C-D;Probatoire;;recueil;200;;;;
+pa416a72820;Français sujets bac senegal;Français;Terminale;A-C-D-F4BE-F4BA-TP;BAC;;recueil;200;;;;
+pa8760e39fb;Mathématiques · Maths Tle C-E sujets corrigés;Mathématiques;Terminale;C-E;BAC;;recueil;200;;;;
+pac68e4068d;Sciences de la vie et de la Terre · Livret 54 sujets corriges Collection Robotisateur;Sciences de la vie et de la Terre;Terminale;D;BAC;;recueil;200;;;;
+smart-f4-structures-tp;Volumes Smart Corporation — Structures et travaux publics (F4BE / F4BA / TP);Mécanique appliquée;Techniques;F4BE-F4BA-TP;Probatoire+BAC;;recueil;200;250;;;"Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"
+smart-f4-topographie;Volumes Smart Corporation — Topographie et nivellement (F4BE / F4BA / TP);Génie civil;Techniques;F4BE-F4BA-TP;Probatoire+BAC;;recueil;200;250;;;"Filtres élargis F4 / TP ; nombre de pages à vérifier sur la couverture avant publication"

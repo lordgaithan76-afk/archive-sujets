@@ -4062,5 +4062,42 @@
   "svt-tle-d-cycles-sexuels-resume.pdf",
   "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf"
  ],
- "nb_payants": 9
+ "nb_payants": 9,
+ "anomalies": [
+  {
+   "f": "Exercices — Maths, Physique, Chimie _ Skill Nova",
+   "type": "sans extension",
+   "raison": "aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu"
+  },
+  {
+   "f": "archive-sujets-v6.zip",
+   "type": "archive",
+   "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
+  },
+  {
+   "f": "lot2.zip",
+   "type": "archive",
+   "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
+  },
+  {
+   "f": "sujets.zip",
+   "type": "archive",
+   "raison": "archive non affichable : la décompresser dans le dépôt ou la déplacer hors du site"
+  },
+  {
+   "f": "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  }
+ ]
 }
