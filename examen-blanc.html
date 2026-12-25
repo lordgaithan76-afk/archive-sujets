@@ -7,7 +7,13 @@
 <meta name="description" content="Passe un examen blanc chronométré : un sujet tiré au hasard pour ta série, un minuteur, puis ton auto-évaluation. Gratuit.">
 <link rel="canonical" href="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html">
 <meta name="theme-color" content="#1B2559">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Examen blanc chronométré | Archive.Sujets"><meta property="og:description" content="Passe un sujet d'examen tiré au hasard, chronométré comme le jour J. Gratuit."><meta property="og:url" content="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html"><meta property="og:image" content="https://lordgaithan76-afk.github.io/archive-sujets/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Examen blanc chronométré | Archive.Sujets">
+<meta property="og:description" content="Passe un sujet d'examen tiré au hasard, chronométré comme le jour J. Gratuit.">
+<meta property="og:url" content="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html">
+<meta property="og:image" content="https://lordgaithan76-afk.github.io/archive-sujets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--navy:#1B2559;--jaune:#FFD84D;--fond:#F2F5FB;--ligne:#D5DCEB;--muted:#4A5580;--rouge:#c62828}
 *{box-sizing:border-box}
@@ -39,7 +45,6 @@ ul.h{padding-left:1.1rem;margin:6px 0}
 </head>
 <body>
 <header><a href="./">Archive<span>.</span>Sujets</a></header>
-
 <section id="ecr-depart">
 <main>
 <p><a href="./" style="color:var(--navy)">← Retour au site</a></p>
@@ -58,12 +63,10 @@ ul.h{padding-left:1.1rem;margin:6px 0}
 <div class="carte" id="histo" hidden><h2 style="margin-top:0">Mes examens blancs</h2><p id="histo-moy" class="note"></p><ul class="h" id="histo-l"></ul><button class="btn alt" id="b-effacer" type="button">Effacer l'historique</button></div>
 </main>
 </section>
-
 <section id="ecr-exam" hidden>
 <div class="barre" id="barre"><span class="t" id="chrono">--:--</span><button class="btn" id="b-pause" type="button">Pause</button><button class="btn" id="b-fin" type="button">Terminer</button><span class="titre" id="ex-titre"></span></div>
 <main><div id="pdf" aria-label="Sujet"></div></main>
 </section>
-
 <section id="ecr-fin" hidden>
 <main>
 <h1 id="fin-titre">Épreuve terminée</h1>
@@ -85,7 +88,6 @@ ul.h{padding-left:1.1rem;margin:6px 0}
 </main>
 </section>
 <div id="alerte" role="alert" hidden></div>
-
 <script src="sujets.js"></script>
 <script src="sujets-ajouts.js"></script>
 <script src="matieres-bientot.js"></script>
@@ -97,11 +99,10 @@ const encU=f=>encodeURI(f).replace(/#/g,"%23").replace(/\?/g,"%3F");
 const exOf=c=>/term|^tle/i.test(c||"")?"BAC":/premi|1[èe]re/i.test(c||"")?"Probatoire":/second|2nd/i.test(c||"")?"Seconde":(c||"");
 const fix=a=>[...new Set([].concat(a||[]))];
 let POOL=[],DOCJ=[],EXIST=null;
-/* ---- fonctions pures (testées) ---- */
 const candidats=(pool,ser,ex,mat)=>pool.filter(p=>(!ser||p.ser.includes(ser))&&(!ex||p.ex.includes(ex))&&(!mat||p.m===mat));
 const choisir=(c,faits)=>{const neufs=c.filter(p=>!faits.includes(p.f)),l=neufs.length?neufs:c;return l[Math.floor(Math.random()*l.length)]};
-const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),r=s%60;return (h?h+":":"")+String(m).padStart(h?2:2,"0")+":"+String(r).padStart(2,"0")};
-/* ---- sujets disponibles ---- */
+const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),r=s%60;return (h?h+":":"")+String(m).padStart(2,"0")+":"+String(r).padStart(2,"0")};
+
 const construire=()=>{
   POOL=[];const vus=new Set();
   const add=o=>{if(!o.f||vus.has(o.f)||/corrig/i.test(o.f)||/corrig/i.test(o.t||""))return null;vus.add(o.f);POOL.push(o);return o};
@@ -126,15 +127,14 @@ const maj=()=>{
   $("b-start").disabled=!n;
 };
 ["f-serie","f-ex"].forEach(i=>$(i).onchange=maj);$("f-mat").onchange=maj;
-/* ---- écrans ---- */
+
 const ecran=n=>["depart","exam","fin"].forEach(x=>$("ecr-"+x).hidden=x!==n);
-/* ---- sons, vibration, écran allumé ---- */
 let ctx=null,lock=null;
 const bip=()=>{try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();[0,.35,.7].forEach(d=>{const o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;g.gain.value=.2;o.start(ctx.currentTime+d);o.stop(ctx.currentTime+d+.2)})}catch(e){}try{navigator.vibrate&&navigator.vibrate([250,120,250])}catch(e){}};
 const veille=async()=>{try{if(navigator.wakeLock&&!lock){lock=await navigator.wakeLock.request("screen");lock.addEventListener("release",()=>lock=null)}}catch(e){}};
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S&&!S.pause)veille()});
 const alerter=(t,garder)=>{const a=$("alerte");a.textContent=t;a.hidden=false;a.onclick=()=>a.hidden=true;bip();if(!garder)setTimeout(()=>a.hidden=true,8000)};
-/* ---- épreuve ---- */
+
 let S=null,tick=null;
 const reste=()=>S.pause?S.pause.reste:S.fin-Date.now();
 const sauver=()=>ST.set("ex_en_cours",S);
@@ -146,11 +146,10 @@ const boucle=()=>{
     if(r<=1800000&&!S.a30){S.a30=1;sauver();alerter("Il reste 30 minutes.")}
     if(r<=600000&&!S.a10){S.a10=1;sauver();alerter("Il reste 10 minutes. Pense à relire.")}
     if(r<=0&&!S.a0){S.a0=1;sauver();alerter("Temps écoulé ! Pose ton stylo. (touche pour fermer)",1);if(navigator.vibrate)navigator.vibrate([400,200,400,200,800])}
-    if(r<=0)terminer(); /* fin automatique : l'écran de fin et le corrigé s'affichent tout seuls */
+    if(r<=0)terminer();
   }
 };
 let pdfLib=null;
-/* Bibliothèque d'affichage hébergée sur le site (lib/) : marche hors connexion ; le CDN ne sert que de secours. */
 const charger=()=>pdfLib||(pdfLib=new Promise((ok,ko)=>{if(window.pdfjsLib)return ok();const essai=(src,worker,suite)=>{const s=document.createElement("script");s.src=src;s.onload=()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=worker;ok()};s.onerror=()=>{s.remove();suite()};document.head.appendChild(s)};essai("pdf.min.js","pdf.worker.min.js",()=>essai("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js","https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js",()=>{pdfLib=null;ko()}))}));
 const lien=f=>'<a href="'+encU(f)+'" target="_blank" rel="noopener" style="color:var(--navy)">Ouvre le PDF</a>';
 const afficher=async(f,essai)=>{
@@ -158,7 +157,7 @@ const afficher=async(f,essai)=>{
   let buf;
   try{const r=await fetch(encU(f));if(!r.ok)throw {code:r.status};buf=await r.arrayBuffer()}
   catch(er){
-    if(er&&er.code){ /* fichier introuvable : on le note et on tire un autre sujet, sans toucher au minuteur */
+    if(er&&er.code){
       const bad=ST.get("ex_bad")||{};bad[f]=Date.now();ST.set("ex_bad",bad);
       const fil=S.fil||{},c=candidats(POOL,fil.ser||"",fil.ex||"",fil.mat||"").filter(p=>!mauvais().includes(p.f));
       if(c.length&&(essai||0)<5){const p=choisir(c,(ST.get("ex_histo")||[]).map(h=>h.f));S.f=p.f;S.alt=p.alt||[];S.cg=p.cg||"";S.t=p.t;S.m=p.m;S.ex=p.ex[0]||"";sauver();$("ex-titre").textContent=S.t+(S.ex?" · "+S.ex:"");return afficher(p.f,(essai||0)+1)}
@@ -183,111 +182,8 @@ const lancer=()=>{
 $("b-start").onclick=()=>{
   const fil={ser:$("f-serie").value,ex:$("f-ex").value,mat:$("f-mat").value},c=candidats(POOL,fil.ser,fil.ex,fil.mat).filter(p=>!mauvais().includes(p.f));if(!c.length)return;
   const faits=(ST.get("ex_histo")||[]).map(h=>h.f),p=choisir(c,faits),d=+$("f-duree").value;
-  bip(); /* débloque le son sur le téléphone */
+  bip();
   S={f:p.f,alt:p.alt||[],cg:p.cg||"",t:p.t,m:p.m,ex:p.ex[0]||"",fil:fil,duree:d,debut:Date.now(),fin:Date.now()+d*60000,pause:null};sauver();lancer();
 };
 $("b-pause").onclick=()=>{
-  if(S.pause){S.fin=Date.now()+S.pause.reste;S.pause=null;$("b-pause").textContent="Pause";veille();$("pdf").hidden=false}
-  else{S.pause={reste:S.fin-Date.now()};$("b-pause").textContent="Reprendre";$("pdf").hidden=true;if(lock){lock.release();lock=null}}
-  sauver();boucle();
-};
-$("b-fin").onclick=()=>{if(confirm("Terminer l'épreuve maintenant ?"))terminer()};
-const corrigeDe=f=>f.replace(/\.pdf$/i,"_corrige.pdf");
-const terminer=()=>{
-  if(!S||S.fini)return;
-  clearInterval(tick);const r=Math.max(0,reste()),used=Math.round((S.duree*60000-r)/60000);
-  S.used=used;S.fini=true;ST.del("ex_en_cours");if(lock){lock.release();lock=null}$("pdf").hidden=false;
-  $("fin-titre").textContent=r<=0?"Temps écoulé":"Épreuve terminée";
-  $("fin-info").textContent=S.t+" · "+used+" min sur "+S.duree+" min.";$("b-corr").href=encU(S.f);
-  /* Corrigé : le fichier _corrige.pdf du dépôt s'il existe, sinon une demande WhatsApp toute prête */
-  const f0=S.f,cands=[...new Set([S.cg,...[f0,...(S.alt||[])].map(corrigeDe)].filter(Boolean))],ici=()=>!!S&&S.f===f0;
-  $("b-corrige").hidden=true;$("b-corr-wa").hidden=true;
-  $("b-corr-wa").href="https://wa.me/237680498379?text="+encodeURIComponent("Bonjour, je voudrais le corrigé de : "+S.t+(S.ex?" ("+S.ex+")":"")+". Merci.");
-  $("corr-msg").textContent="Recherche du corrigé…";$("corr-msg").hidden=false;
-  const ac=typeof AbortController!=="undefined"?new AbortController():null,to=setTimeout(()=>{if(ac)ac.abort()},6000);
-  const cherche=i=>i>=cands.length?Promise.reject(0):fetch(encU(cands[i]),{method:"HEAD",cache:"no-cache",signal:ac?ac.signal:undefined}).then(r=>{if(!r.ok)throw 0;return cands[i]}).catch(()=>cherche(i+1));
-  cherche(0)
-    .then(u=>{if(!ici())return;$("b-corrige").href=encU(u);$("b-corrige").hidden=false;$("corr-msg").hidden=true})
-    .catch(()=>{if(!ici())return;$("b-corr-wa").hidden=false;$("corr-msg").textContent="Le corrigé de ce sujet n'est pas encore en ligne sur le site. Demande-le sur WhatsApp.";$("corr-msg").hidden=false})
-    .finally(()=>clearTimeout(to));
-  $("n-note").value="";$("n-diff").value="";ecran("fin");
-};
-const histo=()=>{
-  const h=ST.get("ex_histo")||[];$("histo").hidden=!h.length;if(!h.length)return;
-  const n=h.filter(x=>typeof x.note==="number");
-  $("histo-moy").textContent=h.length+" épreuve"+(h.length>1?"s":"")+(n.length?" · moyenne estimée : "+(n.reduce((a,x)=>a+x.note,0)/n.length).toFixed(1)+"/20":"");
-  $("histo-l").innerHTML=h.slice(-8).reverse().map(x=>'<li>'+x.t.replace(/</g,"&lt;")+' · '+(typeof x.note==="number"?x.note+"/20":"sans note")+' · '+new Date(x.date).toLocaleDateString("fr-FR")+'</li>').join("");
-};
-$("b-save").onclick=()=>{
-  const v=parseFloat($("n-note").value.replace(",",".")),h=ST.get("ex_histo")||[];
-  h.push({f:S.f,t:S.t,date:Date.now(),used:S.used,note:isNaN(v)?null:Math.min(20,Math.max(0,v)),diff:$("n-diff").value.slice(0,300)});
-  ST.set("ex_histo",h.slice(-50));$("b-save").textContent="Enregistré ✓";setTimeout(()=>{$("b-save").textContent="Enregistrer"},1500);histo();
-};
-$("b-partage").onclick=async()=>{
-  const v=parseFloat($("n-note").value.replace(",",".")),u="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html";
-  const x="J'ai passé un examen blanc chronométré ("+S.t+") sur Archive.Sujets en "+S.used+" min"+(isNaN(v)?"":", note estimée "+v+"/20")+". Essaie aussi : ";
-  try{if(navigator.share){await navigator.share({title:"Examen blanc",text:x,url:u});return}}catch(e){if(e&&e.name==="AbortError")return}
-  window.open("https://wa.me/?text="+encodeURIComponent(x+u),"_blank","noopener");
-};
-$("b-autre").onclick=()=>{S=null;ecran("depart");histo()};
-$("b-effacer").onclick=()=>{if(confirm("Effacer tout l'historique ?")){ST.del("ex_histo");histo()}};
-$("b-reprendre").onclick=()=>{S=ST.get("ex_en_cours");if(S)lancer()};
-$("b-abandon").onclick=()=>{if(confirm("Abandonner l'épreuve en cours ?")){ST.del("ex_en_cours");$("reprise").hidden=true}};
-/* ---- démarrage ---- */
-construire();histo();
-const Q=new URLSearchParams(location.search);
-const nz=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const ALIAS={"svt":["svteehb","svt"],"francais":["langue francaise","litterature francaise","francais"],"topographie et metre":["topographie","metre"],"mathematiques":["mathematiques","maths"],"procedes de construction":["procedes","pdc"],"exploitation des chantiers":["exploitation"],"laboratoire et essais":["laboratoire","essais"]};
-const trouveMat=(opts,q)=>{const al=ALIAS[nz(q)]||[nz(q)];return opts.find(o=>o.value&&al.some(a=>nz(o.value).includes(a)))};
-const pre=()=>{const s=Q.get("serie"),m=Q.get("mat");if(s&&[...$("f-serie").options].some(o=>o.value===s)){$("f-serie").value=s;maj()}if(m){const o=trouveMat([...$("f-mat").options],m);if(o){$("f-mat").value=o.value;maj()}}};
-pre();
-const en=ST.get("ex_en_cours");if(en){$("reprise").hidden=false;$("reprise-t").textContent=en.t}
-fetch("documents.json").then(r=>r.ok?r.json():Promise.reject()).then(j=>{DOCJ=j.docs||[];EXIST=j.existants?new Set(j.existants.map(x=>x.normalize("NFC"))):null;construire();pre()}).catch(()=>{});
-</script>
-/* Mode composition libre : quand aucun PDF ne correspond aux filtres, l'élève compose
-   sur papier avec le même chronomètre. Aucune animation (.barre.zero) ni règle existante modifiée. */
-(function(){
-  var btn=document.createElement("button");
-  btn.type="button";btn.id="b-libre";btn.className="btn alt";btn.hidden=true;
-  btn.textContent="Composer sur papier (mode libre)";
-  document.getElementById("b-start").insertAdjacentElement("afterend",btn);
-  function filtre(){return {ser:document.getElementById("f-serie").value,ex:document.getElementById("f-ex").value,mat:document.getElementById("f-mat").value}}
-  function maj(){
-    if(typeof POOL==="undefined"||typeof candidats!=="function"){btn.hidden=true;return}
-    var f=filtre(),c=candidats(POOL,f.ser,f.ex,f.mat);
-    btn.hidden=c.length>0;
-  }
-  ["f-serie","f-ex","f-mat"].forEach(function(id){var e=document.getElementById(id);if(e)e.addEventListener("change",maj)});
-  setInterval(maj,1200);
-  btn.addEventListener("click",function(){
-    var f=filtre(),d=parseInt(document.getElementById("f-duree").value,10)||60;
-    bip();
-    S={libre:true,f:"",alt:[],cg:"",t:(f.ser||"Autre série")+" · "+(f.mat||"Composition libre"),m:f.mat||"",ex:f.ex,fil:f,duree:d,debut:Date.now(),fin:Date.now()+d*60000,pause:null};
-    sauver();
-    ecran("exam");
-    document.getElementById("ex-titre").textContent=S.t+(S.ex?" · "+S.ex:"");
-    document.getElementById("b-pause").textContent="Pause";
-    clearInterval(tick);boucle();tick=setInterval(boucle,500);
-    var box=document.getElementById("pdf");box.innerHTML="";
-    var ta=document.createElement("textarea");
-    ta.id="zone-libre";ta.rows=14;
-    ta.placeholder="Composition libre : rédige ton sujet ici. Le chronomètre est lancé ; utilise Pause si besoin.";
-    ta.style.cssText="width:100%;min-height:62vh;border:1px solid rgba(0,0,0,.18);border-radius:10px;padding:10px;font:inherit;background:#fff";
-    box.appendChild(ta);box.hidden=false;
-  });
-  /* En mode libre, pas de recherche de corrigé PDF : le bilan affiche la note seulement. */
-  document.getElementById("b-fin").addEventListener("click",function(){
-    var t0=Date.now();
-    var iv=setInterval(function(){
-      if(S&&S.libre){
-        document.getElementById("b-corrige").hidden=true;
-        document.getElementById("b-corr-wa").hidden=true;
-        document.getElementById("corr-msg").hidden=true;
-      }
-      if(Date.now()-t0>7000)clearInterval(iv);
-    },200);
-  });
-})();
-</script>
-</body>
-</html>
+  if(S
