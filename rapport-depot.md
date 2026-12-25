@@ -2,26 +2,25 @@
 
 ## Verdict
 
-**96 problème(s) : 0 fichier(s) invisible(s), 96 lien(s) cassé(s), 0 fuite(s) payante(s).**
+**101 problème(s) : 0 fichier(s) invisible(s), 100 lien(s) cassé(s), 0 fuite(s) payante(s).**
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 282 |
+| Fichiers dans le dépôt (hors .git / .github) | 281 |
 | Documents PDF gratuits publiés | 113 |
 | Documents payants (catalogue 200 F, sans lien) | 9 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
 | Anomalies de nommage / rangement signalées | 5 |
-| Fichiers techniques du site (html, js, json…) | 45 |
+| Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 96 |
+| Liens cassés | 100 |
 | Épreuves gratuites dans l'examen blanc | 68 |
-| Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 228 |
+| Pages et scripts contrôlés | 10 |
+| URL dans le sitemap | 227 |
 
 ## Problèmes à corriger
 
-- LIEN CASSÉ dans examen-blanc.html : « _corrige.pdf » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p3.jpg » : fichier introuvable dans le dépôt
@@ -115,8 +114,14 @@
 - LIEN CASSÉ dans fiches.html : « fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans index.html : « apercus-payants/ » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans index.html : « apercus-payants/ » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans index.html : « examen-blanc.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans moteur-demande.html : « examen-blanc.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans plan-revision.html : « examen-blanc.html » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans quiz.html : « examen-blanc.html?mat= » : fichier introuvable dans le dépôt
+- LIEN CASSÉ dans quiz.html : « examen-blanc.html?mat= » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/cd/maths/corrige_CD_maths_nombres-complexes_p7.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans verif.html : « fiches/toutes/informatique/fiche_info_vocabulaire-laboratoire-informatique.jpg » : fichier introuvable dans le dépôt
+- PAGE MANQUANTE : examen-blanc.html
 
 ## Avertissements
 
