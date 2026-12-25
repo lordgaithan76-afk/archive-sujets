@@ -2,7 +2,7 @@
 
 ## Verdict
 
-**96 problème(s) : 0 fichier(s) invisible(s), 96 lien(s) cassé(s), 0 fuite(s) payante(s).**
+**95 problème(s) : 0 fichier(s) invisible(s), 95 lien(s) cassé(s), 0 fuite(s) payante(s).**
 
 | Contrôle | Résultat |
 |---|---|
@@ -14,14 +14,13 @@
 | Anomalies de nommage / rangement signalées | 5 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
-| Liens cassés | 96 |
+| Liens cassés | 95 |
 | Épreuves gratuites dans l'examen blanc | 68 |
 | Pages et scripts contrôlés | 11 |
 | URL dans le sitemap | 228 |
 
 ## Problèmes à corriger
 
-- LIEN CASSÉ dans examen-blanc.html : « _corrige.pdf » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p1.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p2.jpg » : fichier introuvable dans le dépôt
 - LIEN CASSÉ dans fiches.html : « corrige_2ndeC_maths_polynome-second-degre_p3.jpg » : fichier introuvable dans le dépôt
