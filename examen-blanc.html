@@ -243,7 +243,8 @@ const pre=()=>{const s=Q.get("serie"),m=Q.get("mat");if(s&&[...$("f-serie").opti
 pre();
 const en=ST.get("ex_en_cours");if(en){$("reprise").hidden=false;$("reprise-t").textContent=en.t}
 fetch("documents.json").then(r=>r.ok?r.json():Promise.reject()).then(j=>{DOCJ=j.docs||[];EXIST=j.existants?new Set(j.existants.map(x=>x.normalize("NFC"))):null;construire();pre()}).catch(()=>{});
-</script>/* Mode composition libre : quand aucun PDF ne correspond aux filtres, l'élève compose
+</script>
+  /*Mode composition libre : quand aucun PDF ne correspond aux filtres, l'élève compose
    sur papier avec le même chronomètre. Aucune animation (.barre.zero) ni règle existante modifiée. */
 (function(){
   var btn=document.createElement("button");
