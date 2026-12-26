@@ -234,30 +234,6 @@
    "acces": "gratuit"
   },
   {
-   "f": "C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-Session-2021.pdf",
-   "t": "Epreuve langue francaise Session 2021",
-   "m": "Français",
-   "sr": [
-    "C",
-    "D",
-    "E",
-    "TI"
-   ],
-   "ex": [
-    "Probatoire"
-   ],
-   "size": 695959,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "annee": 2021,
-   "detail": "Epreuve langue francaise Session 2021",
-   "acces": "gratuit"
-  },
-  {
    "f": "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
    "t": "Corrige harmonise national BAC 2021 chimie theorique",
    "m": "Chimie",
@@ -4039,7 +4015,6 @@
   "A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf",
   "A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf",
   "A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf",
-  "C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-Session-2021.pdf",
   "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
   "C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf",
   "C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf",

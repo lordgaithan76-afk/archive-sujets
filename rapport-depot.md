@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 291 |
-| Documents PDF gratuits publiés | 121 |
+| Fichiers dans le dépôt (hors .git / .github) | 290 |
+| Documents PDF gratuits publiés | 120 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 76 |
+| Épreuves gratuites dans l'examen blanc | 75 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 236 |
+| URL dans le sitemap | 235 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 75 |
+| sujet | 74 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -156,15 +156,15 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 74 |
-| C | 62 |
+| D | 73 |
+| C | 61 |
 | A | 29 |
 | F4BE | 29 |
 | F4BA | 29 |
 | TP | 28 |
 | Non précisée | 9 |
-| TI | 6 |
-| E | 3 |
+| TI | 5 |
+| E | 2 |
 | CG | 1 |
 
 ## Série non détectée (visibles dans TOUTES les séries et sous « Non précisée »)
@@ -220,7 +220,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (75) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (74) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -232,7 +232,6 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf`
 - `A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf`
 - `A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf`
-- `C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-Session-2021.pdf`
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
