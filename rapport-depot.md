@@ -6,9 +6,9 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 314 |
+| Fichiers dans le dépôt (hors .git / .github) | 329 |
 | Documents PDF gratuits publiés | 139 |
-| Documents payants (catalogue 200 F, sans lien) | 10 |
+| Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
 | Anomalies de nommage / rangement signalées | 11 |
@@ -120,7 +120,7 @@
 
 ## Avertissements
 
-- ⚠ 10 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
+- ⚠ 25 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
 
 ## Anomalies de nommage et de rangement
 
@@ -226,11 +226,26 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 
 Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien de téléchargement public.
 
+- `C-D-TI_PROBATOIRE_mathematiques_Controle-1-Les-Aiglons-1re-C-D-TI-2019-2020_corrige.pdf` (corrige-examen)
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf` (corrige-examen)
+- `D-TI_PROBATOIRE_mathematiques_Controle-1-Guider-PD-TI-2019-2020_corrige.pdf` (corrige-examen)
+- `D-TI_PROBATOIRE_mathematiques_Epreuve-Mini-Session-Retraite-Premiere-D-TI-2019-2020_corrige.pdf` (corrige-examen)
+- `D-TI_PROBATOIRE_mathematiques_Evaluation-1-Sommative-Trimestre-1-Edea-1re-D-TI-2019-2020_corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027_corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
+- `D_PROBATOIRE_mathematiques_Controle-1-Abondo-SOA-PD-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Controle-1-Buea-BGS-Molyko-1re-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Controle-1-CPBD-Fopossi-Pre-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Braunschweig-1re-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Mendong-1re-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Preliminaire-Mofole-1re-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Tcheuffa-Fils-Premiere-D-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bamenkombo-PD-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bary-Batouri-PD-2019-2020_corrige.pdf` (corrige-examen)
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bockle-Pre-D-2019-2020_corrige.pdf` (corrige-examen)
 - `D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf` (sujet-corrige)
+- `TI_PROBATOIRE_mathematiques_Controle-1-Bamendankwe-1re-TI-2019-2020_corrige.pdf` (corrige-examen)
 - `francais-sujets-bac-senegal.pdf` (recueil)
 - `maths-tle-c-e-sujets-corriges.pdf` (recueil)
 - `philosophie-tle-a-annales.pdf` (recueil)
