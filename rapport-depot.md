@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 296 |
-| Documents PDF gratuits publiés | 126 |
+| Fichiers dans le dépôt (hors .git / .github) | 292 |
+| Documents PDF gratuits publiés | 122 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 81 |
+| Épreuves gratuites dans l'examen blanc | 77 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 241 |
+| URL dans le sitemap | 237 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 80 |
+| sujet | 76 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -156,13 +156,13 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 76 |
-| C | 65 |
-| A | 32 |
-| F4BE | 30 |
-| F4BA | 30 |
-| TP | 29 |
-| Non précisée | 10 |
+| D | 74 |
+| C | 63 |
+| A | 29 |
+| F4BE | 29 |
+| F4BA | 29 |
+| TP | 28 |
+| Non précisée | 9 |
 | TI | 6 |
 | E | 3 |
 | CG | 1 |
@@ -171,7 +171,6 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
-- `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
 - `ecm-bac-blanc-2025-sujet.pdf`
 - `francais-tle-fascicule-cours-exercices.pdf`
 - `francais-tle-support-complet.pdf`
@@ -221,27 +220,23 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (80) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (76) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
 - `A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf`
 - `A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf`
 - `A_BAC_langues-nationales_Epreuve-BAC-2023-langues-nationales.pdf`
-- `A_BAC_mathematiques_Evaluation-1-Montesquieu-2026-2027.pdf`
 - `A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf`
 - `A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf`
 - `A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf`
-- `A_PROBATOIRE_mathematiques_DS-1-Adonai-PA4-2026-2027.pdf`
 - `A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf`
 - `A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf`
-- `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
 - `C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-Session-2021.pdf`
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf`
-- `C-D_BAC_mathematiques_Evaluation-1-Montesquieu-2021-2022.pdf`
 - `C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf`
 - `C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf`
 - `C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf`
