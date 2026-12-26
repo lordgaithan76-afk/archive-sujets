@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 289 |
-| Documents PDF gratuits publiés | 119 |
+| Fichiers dans le dépôt (hors .git / .github) | 288 |
+| Documents PDF gratuits publiés | 118 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 74 |
+| Épreuves gratuites dans l'examen blanc | 73 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 234 |
+| URL dans le sitemap | 233 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 73 |
+| sujet | 72 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -158,9 +158,9 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 73 |
 | C | 60 |
-| A | 29 |
 | F4BE | 29 |
 | F4BA | 29 |
+| A | 28 |
 | TP | 28 |
 | Non précisée | 9 |
 | TI | 5 |
@@ -220,7 +220,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (73) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (72) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -270,7 +270,6 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf`
 - `PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf`
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf`
-- `TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf`
 - `TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf`
 - `TI_BAC_informatique_Epreuve-zero-Programmation.pdf`
 - `anglais-1ere-cd-devoir-1-2026-sujet.pdf`
