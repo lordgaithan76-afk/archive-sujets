@@ -538,27 +538,6 @@
    "acces": "gratuit"
   },
   {
-   "f": "C_BAC_mathematiques_Devoir-harmonise-1-2026-2027.pdf",
-   "t": "Devoir harmonise 1 2026 2027",
-   "m": "Mathématiques",
-   "sr": [
-    "C"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 614281,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "annee": 2026,
-   "detail": "Devoir harmonise 1 2026 2027",
-   "acces": "gratuit"
-  },
-  {
    "f": "C_BAC_mathematiques_Nombres-complexes-serie-3.pdf",
    "t": "Nombres complexes serie 3",
    "m": "Mathématiques",
@@ -4074,7 +4053,6 @@
   "C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf",
   "C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf",
   "C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf",
-  "C_BAC_mathematiques_Devoir-harmonise-1-2026-2027.pdf",
   "C_BAC_mathematiques_Nombres-complexes-serie-3.pdf",
   "C_BAC_mathematiques_Proposition-de-corrige-BAC-2021-C-E.pdf",
   "C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf",

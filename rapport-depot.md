@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 292 |
-| Documents PDF gratuits publiés | 122 |
+| Fichiers dans le dépôt (hors .git / .github) | 291 |
+| Documents PDF gratuits publiés | 121 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 77 |
+| Épreuves gratuites dans l'examen blanc | 76 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 237 |
+| URL dans le sitemap | 236 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 76 |
+| sujet | 75 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -157,7 +157,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 | Série | Documents |
 |---|---|
 | D | 74 |
-| C | 63 |
+| C | 62 |
 | A | 29 |
 | F4BE | 29 |
 | F4BA | 29 |
@@ -220,7 +220,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (76) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (75) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -241,7 +241,6 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf`
 - `C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf`
 - `C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf`
-- `C_BAC_mathematiques_Devoir-harmonise-1-2026-2027.pdf`
 - `C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf`
 - `C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf`
 - `C_PROBATOIRE_mathematiques_DS-1-Adonai-2026-2027.pdf`
