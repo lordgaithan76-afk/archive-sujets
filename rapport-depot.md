@@ -6,18 +6,18 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 288 |
-| Documents PDF gratuits publiés | 118 |
-| Documents payants (catalogue 200 F, sans lien) | 11 |
+| Fichiers dans le dépôt (hors .git / .github) | 299 |
+| Documents PDF gratuits publiés | 124 |
+| Documents payants (catalogue 200 F, sans lien) | 10 |
 | Fiches (images) publiées | 105 |
-| Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
-| Anomalies de nommage / rangement signalées | 5 |
+| Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
+| Anomalies de nommage / rangement signalées | 11 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 73 |
+| Épreuves gratuites dans l'examen blanc | 78 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 233 |
+| URL dans le sitemap | 239 |
 
 ## Problèmes à corriger
 
@@ -120,7 +120,7 @@
 
 ## Avertissements
 
-- ⚠ 11 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
+- ⚠ 10 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
 
 ## Anomalies de nommage et de rangement
 
@@ -128,9 +128,15 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Fichier | Type | Constat |
 |---|---|---|
+| `D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf` | doublon de contenu | même contenu exact que « D_BAC_mathematiques_DS-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf` | doublon de contenu | même contenu exact que « D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf` | doublon de contenu | même contenu exact que « D_BAC_svt_Devoir-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf` | doublon de contenu | même contenu exact que « D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | doublon de contenu | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf` | doublon de contenu | même contenu exact que « TI_BAC_informatique_Epreuve-zero-Programmation.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
 | `apercus-payants/.gitkeep` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
 
@@ -138,33 +144,39 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Copie masquée | Conservée |
 |---|---|
+| `D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf` | `D_BAC_mathematiques_DS-1-2026-2027.pdf` |
+| `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf` | `D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf` |
+| `D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf` | `D_BAC_svt_Devoir-1-2026-2027.pdf` |
+| `D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf` | `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf` |
+| `D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf` | `D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf` |
 | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf` |
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf` |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | `C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf` |
+| `TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf` | `TI_BAC_informatique_Epreuve-zero-Programmation.pdf` |
 
 ## Types de documents
 
 | Type | Nombre |
 |---|---|
-| sujet | 72 |
+| sujet | 77 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
-| corrige | 4 |
+| corrige | 5 |
 
 ## Documents par série (un document peut compter dans plusieurs séries)
 
 | Série | Documents |
 |---|---|
-| D | 73 |
-| C | 60 |
+| D | 76 |
+| C | 64 |
+| A | 29 |
 | F4BE | 29 |
 | F4BA | 29 |
-| A | 28 |
 | TP | 28 |
 | Non précisée | 9 |
-| TI | 5 |
-| E | 2 |
+| TI | 6 |
+| E | 3 |
 | CG | 1 |
 
 ## Série non détectée (visibles dans TOUTES les séries et sous « Non précisée »)
@@ -193,12 +205,18 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 
 | Fichier | Raison |
 |---|---|
+| `D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf` | même contenu exact que « D_BAC_mathematiques_DS-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf` | même contenu exact que « D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf` | même contenu exact que « D_BAC_svt_Devoir-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf` | même contenu exact que « D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf` | même contenu exact que « D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf` | même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | pas d'extension : impossible à afficher |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Screenshot_20261115-174914.png` | capture d'écran : à supprimer ou à renommer si c'est une fiche |
 | `Sujet et Corrigé Détaillé - Session Intensive Mathématiques (Tle A) _ Archive.Sujets (1).pdf` | fichier vide (0 octet) |
+| `TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf` | même contenu exact que « TI_BAC_informatique_Epreuve-zero-Programmation.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `apercus-payants/.gitkeep` | pas d'extension : impossible à afficher |
 | `icon-192.png` | icône / image du site, pas un document |
 | `icon-512.png` | icône / image du site, pas un document |
@@ -209,7 +227,6 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien de téléchargement public.
 
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf` (corrige-examen)
-- `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026_corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027_corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
@@ -220,7 +237,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (72) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (77) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -230,18 +247,23 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf`
 - `A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf`
 - `A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf`
+- `A_PROBATOIRE_mathematiques_DS-1-1ere-A4-Adonai-2026-2027.pdf`
 - `A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf`
 - `A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf`
+- `C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-1ere-C-D-E-TI-Session-2021.pdf`
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf`
+- `C-D_BAC_mathematiques_Evaluation-1-Tle-C-D-Montesquieu-2021-2022.pdf`
 - `C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf`
 - `C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf`
 - `C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf`
 - `C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf`
+- `C_BAC_mathematiques_Devoir-harmonise-1-Tle-C-2026-2027.pdf`
 - `C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf`
 - `C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf`
+- `C_PROBATOIRE_mathematiques_DS-1-1ere-C-Adonai-2026-2027.pdf`
 - `C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf`
 - `C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf`
 - `C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf`
@@ -250,7 +272,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf`
 - `D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf`
 - `D_BAC_mathematiques_DS-1-2026-2027.pdf`
-- `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf`
+- `D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf`
 - `D_BAC_svt_Devoir-1-2026-2027.pdf`
 - `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf`
 - `D_BAC_svt_Sequence-3-Terminale-D.pdf`

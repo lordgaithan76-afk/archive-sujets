@@ -192,6 +192,27 @@
    "acces": "gratuit"
   },
   {
+   "f": "A_PROBATOIRE_mathematiques_DS-1-1ere-A4-Adonai-2026-2027.pdf",
+   "t": "DS 1 1ere A4 Adonai 2026 2027",
+   "m": "Mathématiques",
+   "sr": [
+    "A"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 658785,
+   "date": 1798300890,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2026,
+   "detail": "DS 1 1ere A4 Adonai 2026 2027",
+   "acces": "gratuit"
+  },
+  {
    "f": "A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf",
    "t": "Sequence 1 Log Mbei octobre 2026",
    "m": "Mathématiques",
@@ -231,6 +252,30 @@
    "src": "convention A",
    "annee": 2020,
    "detail": "Evaluation 1 Galop d essai Retraite 2020 2021",
+   "acces": "gratuit"
+  },
+  {
+   "f": "C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-1ere-C-D-E-TI-Session-2021.pdf",
+   "t": "Epreuve langue francaise 1ere C D E TI Session 2021",
+   "m": "Français",
+   "sr": [
+    "C",
+    "D",
+    "E",
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 695959,
+   "date": 1798300890,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2021,
+   "detail": "Epreuve langue francaise 1ere C D E TI Session 2021",
    "acces": "gratuit"
   },
   {
@@ -429,6 +474,28 @@
    "acces": "gratuit"
   },
   {
+   "f": "C-D_BAC_mathematiques_Evaluation-1-Tle-C-D-Montesquieu-2021-2022.pdf",
+   "t": "Evaluation 1 Tle C D Montesquieu 2021 2022",
+   "m": "Mathématiques",
+   "sr": [
+    "C",
+    "D"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 349681,
+   "date": 1798300890,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2021,
+   "detail": "Evaluation 1 Tle C D Montesquieu 2021 2022",
+   "acces": "gratuit"
+  },
+  {
    "f": "C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf",
    "t": "Bac France 2026 Metropole J2 sujet original",
    "m": "Physique",
@@ -514,6 +581,27 @@
    "acces": "gratuit"
   },
   {
+   "f": "C_BAC_mathematiques_Devoir-harmonise-1-Tle-C-2026-2027.pdf",
+   "t": "Devoir harmonise 1 Tle C 2026 2027",
+   "m": "Mathématiques",
+   "sr": [
+    "C"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 614281,
+   "date": 1798300890,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2026,
+   "detail": "Devoir harmonise 1 Tle C 2026 2027",
+   "acces": "gratuit"
+  },
+  {
    "f": "C_BAC_mathematiques_Nombres-complexes-serie-3.pdf",
    "t": "Nombres complexes serie 3",
    "m": "Mathématiques",
@@ -593,6 +681,27 @@
    "src": "convention A",
    "annee": 2024,
    "detail": "Sequence 2 Larousse novembre 2024 2025",
+   "acces": "gratuit"
+  },
+  {
+   "f": "C_PROBATOIRE_mathematiques_DS-1-1ere-C-Adonai-2026-2027.pdf",
+   "t": "DS 1 1ere C Adonai 2026 2027",
+   "m": "Mathématiques",
+   "sr": [
+    "C"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 995801,
+   "date": 1798300890,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2026,
+   "detail": "DS 1 1ere C Adonai 2026 2027",
    "acces": "gratuit"
   },
   {
@@ -764,8 +873,8 @@
    "acces": "gratuit"
   },
   {
-   "f": "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf",
-   "t": "Devoir surveille 1 Kaby 2025 2026",
+   "f": "D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf",
+   "t": "DS 1 Tle D Kaby 2025 2026",
    "m": "Mathématiques",
    "sr": [
     "D"
@@ -774,14 +883,35 @@
     "BAC"
    ],
    "size": 622716,
-   "date": 1798279637,
+   "date": 1798300890,
    "kind": "sujet",
    "exam": true,
    "sr_src": "nom",
    "ex_src": "nom",
    "src": "convention A",
    "annee": 2025,
-   "detail": "Devoir surveille 1 Kaby 2025 2026",
+   "detail": "DS 1 Tle D Kaby 2025 2026",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026_corrige.pdf",
+   "t": "Devoir surveille 1 Kaby 2025 2026 corrige",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 726657,
+   "date": 1798279637,
+   "kind": "corrige",
+   "exam": false,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2025,
+   "detail": "Devoir surveille 1 Kaby 2025 2026 corrige",
    "acces": "gratuit"
   },
   {
@@ -3951,6 +4081,31 @@
    "cat": "doublon"
   },
   {
+   "f": "D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf",
+   "raison": "même contenu exact que « D_BAC_mathematiques_DS-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
+   "f": "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf",
+   "raison": "même contenu exact que « D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
+   "f": "D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf",
+   "raison": "même contenu exact que « D_BAC_svt_Devoir-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
+   "f": "D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf",
+   "raison": "même contenu exact que « D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf",
+   "raison": "même contenu exact que « D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
    "f": "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf",
    "raison": "même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub)",
    "cat": "doublon"
@@ -3958,6 +4113,11 @@
   {
    "f": "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf",
    "raison": "même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)",
+   "cat": "doublon"
+  },
+  {
+   "f": "TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf",
+   "raison": "même contenu exact que « TI_BAC_informatique_Epreuve-zero-Programmation.pdf » (copie masquée, le fichier reste sur GitHub)",
    "cat": "doublon"
   }
  ],
@@ -3971,8 +4131,10 @@
   "A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf",
   "A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf",
   "A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf",
+  "A_PROBATOIRE_mathematiques_DS-1-1ere-A4-Adonai-2026-2027.pdf",
   "A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf",
   "A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf",
+  "C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-1ere-C-D-E-TI-Session-2021.pdf",
   "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
   "C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf",
   "C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf",
@@ -3982,14 +4144,17 @@
   "C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf",
   "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-corrige.pdf",
   "C-D_BAC_mathematiques_Etude-de-fonctions-exercices-18-et-19-sujet.pdf",
+  "C-D_BAC_mathematiques_Evaluation-1-Tle-C-D-Montesquieu-2021-2022.pdf",
   "C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf",
   "C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf",
   "C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf",
   "C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf",
+  "C_BAC_mathematiques_Devoir-harmonise-1-Tle-C-2026-2027.pdf",
   "C_BAC_mathematiques_Nombres-complexes-serie-3.pdf",
   "C_BAC_mathematiques_Proposition-de-corrige-BAC-2021-C-E.pdf",
   "C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf",
   "C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf",
+  "C_PROBATOIRE_mathematiques_DS-1-1ere-C-Adonai-2026-2027.pdf",
   "C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf",
   "C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf",
   "C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf",
@@ -3998,12 +4163,18 @@
   "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
   "D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf",
   "D_BAC_mathematiques_DS-1-2026-2027.pdf",
+  "D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf",
+  "D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf",
   "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf",
+  "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026_corrige.pdf",
   "D_BAC_svt_Devoir-1-2026-2027.pdf",
+  "D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf",
+  "D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf",
   "D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf",
   "D_BAC_svt_Sequence-3-Terminale-D.pdf",
   "D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf",
   "D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf",
+  "D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf",
   "D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf",
   "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf",
   "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf",
@@ -4025,6 +4196,7 @@
   "Portefeuille Stratégique du Maître d'Ouvrage — 30 Projets Nationaux, Internationaux et Futuristes (1) (1).pdf",
   "TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf",
   "TI_BAC_informatique_Epreuve-zero-Programmation.pdf",
+  "TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-corrige-exercices-1-et-2.pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-exercices.pdf",
   "anglais-1ere-cd-devoir-1-2026-sujet.pdf",
@@ -4189,7 +4361,7 @@
   "svt-tle-d-cycles-sexuels-resume.pdf",
   "svteehb-1ere-c-sequence-4-2025-2034-sujet.pdf"
  ],
- "nb_payants": 11,
+ "nb_payants": 10,
  "anomalies": [
   {
    "f": "Exercices — Maths, Physique, Chimie _ Skill Nova",
@@ -4207,6 +4379,31 @@
    "raison": "même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub)"
   },
   {
+   "f": "D_BAC_mathematiques_DS-1-Tle-D-2026-2027.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_BAC_mathematiques_DS-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_BAC_mathematiques_DS-1-Tle-D-Kaby-2025-2026.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_BAC_svt_Devoir-1-Tle-D-2026-2027.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_BAC_svt_Devoir-1-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_BAC_svt_Devoir-niveau-1-Tle-D-Trimestre-1-2026-2027.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
    "f": "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf",
    "type": "doublon de contenu",
    "raison": "même contenu exact que « D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf » (copie masquée, le fichier reste sur GitHub)"
@@ -4215,6 +4412,11 @@
    "f": "D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf",
    "type": "doublon de contenu",
    "raison": "même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub)"
+  },
+  {
+   "f": "TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf",
+   "type": "doublon de contenu",
+   "raison": "même contenu exact que « TI_BAC_informatique_Epreuve-zero-Programmation.pdf » (copie masquée, le fichier reste sur GitHub)"
   }
  ]
 }
