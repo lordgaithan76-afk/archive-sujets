@@ -1,33 +1,6 @@
 {
  "docs": [
   {
-   "f": "3e_svteehb_2018_sequence-2-mongo-beti.pdf",
-   "t": "3e SVTEEHB 2018 séquence 2 mongo beti",
-   "m": "SVTEEHB",
-   "sr": [
-    "A",
-    "C",
-    "D",
-    "F4BE",
-    "F4BA",
-    "TP",
-    "Non précisée"
-   ],
-   "ex": [
-    "BEPC"
-   ],
-   "size": 1340998,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "aucune",
-   "ex_src": "nom",
-   "src": "libre",
-   "annee": 2018,
-   "detail": "Séquence 2 mongo beti",
-   "acces": "gratuit"
-  },
-  {
    "f": "5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf",
    "t": "5e langues nationales 2021 évaluation 1 langue et culture mongo beti",
    "m": "Langues nationales",
@@ -4194,7 +4167,6 @@
   }
  ],
  "existants": [
-  "3e_svteehb_2018_sequence-2-mongo-beti.pdf",
   "5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf",
   "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
   "A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf",
