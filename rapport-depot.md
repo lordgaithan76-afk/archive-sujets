@@ -6,18 +6,18 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 281 |
-| Documents PDF gratuits publiés | 113 |
-| Documents payants (catalogue 200 F, sans lien) | 9 |
+| Fichiers dans le dépôt (hors .git / .github) | 300 |
+| Documents PDF gratuits publiés | 130 |
+| Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
 | Anomalies de nommage / rangement signalées | 5 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 68 |
+| Épreuves gratuites dans l'examen blanc | 85 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 228 |
+| URL dans le sitemap | 245 |
 
 ## Problèmes à corriger
 
@@ -120,7 +120,7 @@
 
 ## Avertissements
 
-- ⚠ 9 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
+- ⚠ 11 document(s) PAYANT(S) sont dans le dépôt public : le site ne les propose pas en téléchargement, mais n'importe qui peut les ouvrir avec leur adresse GitHub. Pour les vendre, déplace-les hors du dépôt (téléphone ou Drive privé) et envoie-les par WhatsApp après paiement. Leur ligne dans catalogue-payant.csv les garde en vente PDF retiré.
 
 ## Anomalies de nommage et de rangement
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 67 |
+| sujet | 84 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -156,21 +156,25 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 68 |
-| C | 60 |
-| A | 29 |
-| F4BE | 29 |
-| F4BA | 29 |
-| TP | 28 |
-| Non précisée | 9 |
-| TI | 4 |
-| E | 2 |
+| D | 79 |
+| C | 68 |
+| A | 36 |
+| F4BE | 33 |
+| F4BA | 33 |
+| TP | 32 |
+| Non précisée | 13 |
+| TI | 6 |
+| E | 3 |
 | CG | 1 |
 
 ## Série non détectée (visibles dans TOUTES les séries et sous « Non précisée »)
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
+- `3e_mathematiques_2026_evaluation-1-montesquieu.pdf`
+- `3e_svteehb_2018_sequence-2-mongo-beti.pdf`
+- `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
+- `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
 - `ecm-bac-blanc-2025-sujet.pdf`
 - `francais-tle-fascicule-cours-exercices.pdf`
 - `francais-tle-support-complet.pdf`
@@ -209,6 +213,8 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien de téléchargement public.
 
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-corrige.pdf` (corrige-examen)
+- `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026_corrige.pdf` (corrige-examen)
+- `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027_corrige.pdf` (corrige-examen)
 - `D_BAC_svt_Livret-54-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `D_PROBATOIRE_svt_Livret-45-sujets-corriges-Collection-Robotisateur.pdf` (recueil)
 - `Sujet et Corrigé - Informatique Théorique Terminale C & D (2022-2023) _ Archive.Sujets.pdf` (sujet-corrige)
@@ -218,28 +224,39 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (67) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (84) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
+- `3e_mathematiques_2026_evaluation-1-montesquieu.pdf`
+- `3e_svteehb_2018_sequence-2-mongo-beti.pdf`
+- `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
+- `A_BAC_francais_Epreuve-zero-2022.pdf`
 - `A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf`
 - `A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf`
 - `A_BAC_langues-nationales_Epreuve-BAC-2023-langues-nationales.pdf`
+- `A_BAC_mathematiques_Evaluation-1-Montesquieu-2026-2027.pdf`
 - `A_BAC_svt_Epreuve-BAC-2021-sciences-series-litteraires.pdf`
 - `A_PROBATOIRE_allemand_Sequence-3-Montesquieu-2023-2024.pdf`
 - `A_PROBATOIRE_francais_Evaluation-harmonisee-1-Archidiocese-Yaounde.pdf`
+- `A_PROBATOIRE_mathematiques_DS-1-Adonai-PA4-2026-2027.pdf`
 - `A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf`
 - `A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf`
+- `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
+- `C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-Session-2021.pdf`
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
 - `C-D_BAC_mathematiques_Devoir-01-modele-10-sujet.pdf`
+- `C-D_BAC_mathematiques_Evaluation-1-Montesquieu-2021-2022.pdf`
 - `C-D_BAC_physique_Bac-France-2026-Metropole-J2-sujet-original.pdf`
 - `C-D_BAC_physique_Bac-blanc-8-Groupe-Le-Quantique.pdf`
 - `C-D_PROBATOIRE_physique_Examen-blanc-2-Toumpe-Intellectual-Groups-mars-2021.pdf`
 - `C_BAC_mathematiques_Devoir-de-controle-01-continuite-et-limites.pdf`
+- `C_BAC_mathematiques_Devoir-harmonise-1-2026-2027.pdf`
 - `C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf`
 - `C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf`
+- `C_PROBATOIRE_mathematiques_DS-1-Adonai-2026-2027.pdf`
 - `C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf`
 - `C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf`
 - `C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf`
@@ -247,9 +264,14 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf`
 - `D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf`
 - `D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf`
+- `D_BAC_mathematiques_DS-1-2026-2027.pdf`
+- `D_BAC_mathematiques_Devoir-surveille-1-Kaby-2025-2026.pdf`
+- `D_BAC_svt_Devoir-1-2026-2027.pdf`
+- `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf`
 - `D_BAC_svt_Sequence-3-Terminale-D.pdf`
 - `D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf`
 - `D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf`
+- `D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf`
 - `D_PROBATOIRE_physique_Sequence-1-Intelexi-octobre-2026.pdf`
 - `D_PROBATOIRE_physique_Sequence-5-African-Intelligentsia-Institute-2022-2023.pdf`
 - `D_PROBATOIRE_svt_Evaluation-4-College-Shakespeare-2024-2025.pdf`
@@ -265,6 +287,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf`
 - `TIGp s_EB2_SVTEEHB_T A_Avril2022 (1) (1).pdf`
 - `TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf`
+- `TI_BAC_informatique_Epreuve-zero-Programmation.pdf`
 - `anglais-1ere-cd-devoir-1-2026-sujet.pdf`
 - `chimie-1ere-c-d-devoir-1-2022-sujet.pdf`
 - `chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf`
