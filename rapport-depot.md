@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 300 |
-| Documents PDF gratuits publiés | 130 |
+| Fichiers dans le dépôt (hors .git / .github) | 298 |
+| Documents PDF gratuits publiés | 128 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 85 |
+| Épreuves gratuites dans l'examen blanc | 83 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 245 |
+| URL dans le sitemap | 243 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 84 |
+| sujet | 82 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -156,13 +156,13 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 79 |
-| C | 68 |
-| A | 36 |
-| F4BE | 33 |
-| F4BA | 33 |
-| TP | 32 |
-| Non précisée | 13 |
+| D | 78 |
+| C | 67 |
+| A | 34 |
+| F4BE | 32 |
+| F4BA | 32 |
+| TP | 31 |
+| Non précisée | 12 |
 | TI | 6 |
 | E | 3 |
 | CG | 1 |
@@ -171,7 +171,6 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
-- `3e_mathematiques_2026_evaluation-1-montesquieu.pdf`
 - `3e_svteehb_2018_sequence-2-mongo-beti.pdf`
 - `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
 - `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
@@ -224,14 +223,12 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (84) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (82) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
-- `3e_mathematiques_2026_evaluation-1-montesquieu.pdf`
 - `3e_svteehb_2018_sequence-2-mongo-beti.pdf`
 - `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
-- `A_BAC_francais_Epreuve-zero-2022.pdf`
 - `A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf`
 - `A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf`
 - `A_BAC_langues-nationales_Epreuve-BAC-2023-langues-nationales.pdf`

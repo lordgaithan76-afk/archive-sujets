@@ -1,33 +1,6 @@
 {
  "docs": [
   {
-   "f": "3e_mathematiques_2026_evaluation-1-montesquieu.pdf",
-   "t": "3e mathématiques 2026 évaluation 1 montesquieu",
-   "m": "Mathématiques",
-   "sr": [
-    "A",
-    "C",
-    "D",
-    "F4BE",
-    "F4BA",
-    "TP",
-    "Non précisée"
-   ],
-   "ex": [
-    "BEPC"
-   ],
-   "size": 303154,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "aucune",
-   "ex_src": "nom",
-   "src": "libre",
-   "annee": 2026,
-   "detail": "Évaluation 1 montesquieu",
-   "acces": "gratuit"
-  },
-  {
    "f": "3e_svteehb_2018_sequence-2-mongo-beti.pdf",
    "t": "3e SVTEEHB 2018 séquence 2 mongo beti",
    "m": "SVTEEHB",
@@ -125,27 +98,6 @@
    "src": "convention A",
    "annee": 2025,
    "detail": "Sequence 2 Log Mbei novembre 2025",
-   "acces": "gratuit"
-  },
-  {
-   "f": "A_BAC_francais_Epreuve-zero-2022.pdf",
-   "t": "Epreuve zero 2022",
-   "m": "Français",
-   "sr": [
-    "A"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 54982,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "annee": 2022,
-   "detail": "Epreuve zero 2022",
    "acces": "gratuit"
   },
   {
@@ -4242,12 +4194,10 @@
   }
  ],
  "existants": [
-  "3e_mathematiques_2026_evaluation-1-montesquieu.pdf",
   "3e_svteehb_2018_sequence-2-mongo-beti.pdf",
   "5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf",
   "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
   "A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf",
-  "A_BAC_francais_Epreuve-zero-2022.pdf",
   "A_BAC_francais_Litterature-culture-generale-BAC-A.pdf",
   "A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf",
   "A_BAC_francais_Sequence-2-Langue-francaise-Mongo-Beti-2020-2021.pdf",
