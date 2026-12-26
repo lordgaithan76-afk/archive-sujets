@@ -279,6 +279,29 @@
    "acces": "gratuit"
   },
   {
+   "f": "C-D-TI_PROBATOIRE_mathematiques_Controle-1-Les-Aiglons-1re-C-D-TI-2019-2020.pdf",
+   "t": "Controle 1 Les Aiglons 1re C D TI 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "C",
+    "D",
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 389196,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 Les Aiglons 1re C D TI 2019 2020",
+   "acces": "gratuit"
+  },
+  {
    "f": "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
    "t": "Corrige harmonise national BAC 2021 chimie theorique",
    "m": "Chimie",
@@ -810,6 +833,72 @@
    "acces": "gratuit"
   },
   {
+   "f": "D-TI_PROBATOIRE_mathematiques_Controle-1-Guider-PD-TI-2019-2020.pdf",
+   "t": "Controle 1 Guider PD TI 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D",
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 408521,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 Guider PD TI 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D-TI_PROBATOIRE_mathematiques_Epreuve-Mini-Session-Retraite-Premiere-D-TI-2019-2020.pdf",
+   "t": "Epreuve Mini Session Retraite Premiere D TI 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D",
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 160114,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Epreuve Mini Session Retraite Premiere D TI 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D-TI_PROBATOIRE_mathematiques_Evaluation-1-Sommative-Trimestre-1-Edea-1re-D-TI-2019-2020.pdf",
+   "t": "Evaluation 1 Sommative Trimestre 1 Edea 1re D TI 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D",
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 435537,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Evaluation 1 Sommative Trimestre 1 Edea 1re D TI 2019 2020",
+   "acces": "gratuit"
+  },
+  {
    "f": "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
    "t": "Bac blanc 2026 Series D TI",
    "m": "Mathématiques",
@@ -998,6 +1087,69 @@
    "acces": "gratuit"
   },
   {
+   "f": "D_PROBATOIRE_mathematiques_Controle-1-Abondo-SOA-PD-2019-2020.pdf",
+   "t": "Controle 1 Abondo SOA PD 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 128202,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 Abondo SOA PD 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Controle-1-Buea-BGS-Molyko-1re-D-2019-2020.pdf",
+   "t": "Controle 1 Buea BGS Molyko 1re D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 690342,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 Buea BGS Molyko 1re D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Controle-1-CPBD-Fopossi-Pre-D-2019-2020.pdf",
+   "t": "Controle 1 CPBD Fopossi Pre D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 212396,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 CPBD Fopossi Pre D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
    "f": "D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf",
    "t": "Epreuve zero regionale Sequence 4 Ouest fevrier 2026",
    "m": "Mathématiques",
@@ -1016,6 +1168,153 @@
    "src": "convention A",
    "annee": 2026,
    "detail": "Epreuve zero regionale Sequence 4 Ouest fevrier 2026",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Evaluation-1-Braunschweig-1re-D-2019-2020.pdf",
+   "t": "Evaluation 1 Braunschweig 1re D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 91430,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Evaluation 1 Braunschweig 1re D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Evaluation-1-Mendong-1re-D-2019-2020.pdf",
+   "t": "Evaluation 1 Mendong 1re D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 228330,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Evaluation 1 Mendong 1re D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Evaluation-1-Preliminaire-Mofole-1re-D-2019-2020.pdf",
+   "t": "Evaluation 1 Preliminaire Mofole 1re D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 234238,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Evaluation 1 Preliminaire Mofole 1re D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Evaluation-1-Tcheuffa-Fils-Premiere-D-2019-2020.pdf",
+   "t": "Evaluation 1 Tcheuffa Fils Premiere D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 292420,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Evaluation 1 Tcheuffa Fils Premiere D 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Sequence-1-Bamenkombo-PD-2019-2020.pdf",
+   "t": "Sequence 1 Bamenkombo PD 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 204015,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Sequence 1 Bamenkombo PD 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Sequence-1-Bary-Batouri-PD-2019-2020.pdf",
+   "t": "Sequence 1 Bary Batouri PD 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 260405,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Sequence 1 Bary Batouri PD 2019 2020",
+   "acces": "gratuit"
+  },
+  {
+   "f": "D_PROBATOIRE_mathematiques_Sequence-1-Bockle-Pre-D-2019-2020.pdf",
+   "t": "Sequence 1 Bockle Pre D 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "D"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 107192,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Sequence 1 Bockle Pre D 2019 2020",
    "acces": "gratuit"
   },
   {
@@ -1403,6 +1702,27 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Epreuve zero Programmation",
+   "acces": "gratuit"
+  },
+  {
+   "f": "TI_PROBATOIRE_mathematiques_Controle-1-Bamendankwe-1re-TI-2019-2020.pdf",
+   "t": "Controle 1 Bamendankwe 1re TI 2019 2020",
+   "m": "Mathématiques",
+   "sr": [
+    "TI"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 507251,
+   "date": 1798303320,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Controle 1 Bamendankwe 1re TI 2019 2020",
    "acces": "gratuit"
   },
   {
@@ -4135,6 +4455,7 @@
   "A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf",
   "A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf",
   "C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-1ere-C-D-E-TI-Session-2021.pdf",
+  "C-D-TI_PROBATOIRE_mathematiques_Controle-1-Les-Aiglons-1re-C-D-TI-2019-2020.pdf",
   "C-D_BAC_chimie_Corrige-harmonise-national-BAC-2021-chimie-theorique.pdf",
   "C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf",
   "C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf",
@@ -4160,6 +4481,9 @@
   "C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf",
   "C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf",
   "Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf",
+  "D-TI_PROBATOIRE_mathematiques_Controle-1-Guider-PD-TI-2019-2020.pdf",
+  "D-TI_PROBATOIRE_mathematiques_Epreuve-Mini-Session-Retraite-Premiere-D-TI-2019-2020.pdf",
+  "D-TI_PROBATOIRE_mathematiques_Evaluation-1-Sommative-Trimestre-1-Edea-1re-D-TI-2019-2020.pdf",
   "D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf",
   "D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf",
   "D_BAC_mathematiques_DS-1-2026-2027.pdf",
@@ -4173,8 +4497,18 @@
   "D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf",
   "D_BAC_svt_Sequence-3-Terminale-D.pdf",
   "D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf",
+  "D_PROBATOIRE_mathematiques_Controle-1-Abondo-SOA-PD-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Controle-1-Buea-BGS-Molyko-1re-D-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Controle-1-CPBD-Fopossi-Pre-D-2019-2020.pdf",
   "D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf",
+  "D_PROBATOIRE_mathematiques_Evaluation-1-Braunschweig-1re-D-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Evaluation-1-Mendong-1re-D-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Evaluation-1-Preliminaire-Mofole-1re-D-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Evaluation-1-Tcheuffa-Fils-Premiere-D-2019-2020.pdf",
   "D_PROBATOIRE_mathematiques_Sequence-1-1ere-D-Montesquieu-2026-2027.pdf",
+  "D_PROBATOIRE_mathematiques_Sequence-1-Bamenkombo-PD-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Sequence-1-Bary-Batouri-PD-2019-2020.pdf",
+  "D_PROBATOIRE_mathematiques_Sequence-1-Bockle-Pre-D-2019-2020.pdf",
   "D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf",
   "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D-2.pdf",
   "D_PROBATOIRE_mathematiques_Trigonometrie-cours-et-exercices-corriges-Premiere-D.pdf",
@@ -4197,6 +4531,7 @@
   "TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf",
   "TI_BAC_informatique_Epreuve-zero-Programmation.pdf",
   "TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf",
+  "TI_PROBATOIRE_mathematiques_Controle-1-Bamendankwe-1re-TI-2019-2020.pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-corrige-exercices-1-et-2.pdf",
   "TOUTES_BEPC_mathematiques_Racines-carrees-exercices.pdf",
   "anglais-1ere-cd-devoir-1-2026-sujet.pdf",

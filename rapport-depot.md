@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 299 |
-| Documents PDF gratuits publiés | 124 |
+| Fichiers dans le dépôt (hors .git / .github) | 314 |
+| Documents PDF gratuits publiés | 139 |
 | Documents payants (catalogue 200 F, sans lien) | 10 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 78 |
+| Épreuves gratuites dans l'examen blanc | 93 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 239 |
+| URL dans le sitemap | 254 |
 
 ## Problèmes à corriger
 
@@ -158,7 +158,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 77 |
+| sujet | 92 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -168,14 +168,14 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 76 |
-| C | 64 |
+| D | 90 |
+| C | 65 |
 | A | 29 |
 | F4BE | 29 |
 | F4BA | 29 |
 | TP | 28 |
+| TI | 11 |
 | Non précisée | 9 |
-| TI | 6 |
 | E | 3 |
 | CG | 1 |
 
@@ -237,7 +237,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (77) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (92) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
@@ -251,6 +251,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `A_PROBATOIRE_mathematiques_Sequence-1-Log-Mbei-octobre-2026.pdf`
 - `A_PROBATOIRE_philosophie_Evaluation-1-Galop-d-essai-Retraite-2020-2021.pdf`
 - `C-D-E-TI_PROBATOIRE_francais_Epreuve-langue-francaise-1ere-C-D-E-TI-Session-2021.pdf`
+- `C-D-TI_PROBATOIRE_mathematiques_Controle-1-Les-Aiglons-1re-C-D-TI-2019-2020.pdf`
 - `C-D_BAC_chimie_Evaluation-1-Mongo-Beti-2023-2024.pdf`
 - `C-D_BAC_informatique_Bac-blanc-Nkolmesseng-2022-2023.pdf`
 - `C-D_BAC_mathematiques_Bac-blanc-1-Lycee-bilingue-Ngong-mars-2025.pdf`
@@ -269,6 +270,9 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf`
 - `C_PROBATOIRE_svt_Sequence-1-Pharaons-2022-2023.pdf`
 - `Comptabilite dentreprise-1ere-cg-sequence-2-2026-2027-sujet.pdf`
+- `D-TI_PROBATOIRE_mathematiques_Controle-1-Guider-PD-TI-2019-2020.pdf`
+- `D-TI_PROBATOIRE_mathematiques_Epreuve-Mini-Session-Retraite-Premiere-D-TI-2019-2020.pdf`
+- `D-TI_PROBATOIRE_mathematiques_Evaluation-1-Sommative-Trimestre-1-Edea-1re-D-TI-2019-2020.pdf`
 - `D_BAC_mathematiques_Bac-blanc-2026-Series-D-TI.pdf`
 - `D_BAC_mathematiques_Controle-1-Tle-D-College-Vogt-sept-2026.pdf`
 - `D_BAC_mathematiques_DS-1-2026-2027.pdf`
@@ -277,7 +281,17 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `D_BAC_svt_Devoir-niveau-1er-trimestre-2026-2027.pdf`
 - `D_BAC_svt_Sequence-3-Terminale-D.pdf`
 - `D_BAC_svt_TP-mini-session-Vogt-fevrier-2022.pdf`
+- `D_PROBATOIRE_mathematiques_Controle-1-Abondo-SOA-PD-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Controle-1-Buea-BGS-Molyko-1re-D-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Controle-1-CPBD-Fopossi-Pre-D-2019-2020.pdf`
 - `D_PROBATOIRE_mathematiques_Epreuve-zero-regionale-Sequence-4-Ouest-fevrier-2026.pdf`
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Braunschweig-1re-D-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Mendong-1re-D-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Preliminaire-Mofole-1re-D-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Evaluation-1-Tcheuffa-Fils-Premiere-D-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bamenkombo-PD-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bary-Batouri-PD-2019-2020.pdf`
+- `D_PROBATOIRE_mathematiques_Sequence-1-Bockle-Pre-D-2019-2020.pdf`
 - `D_PROBATOIRE_mathematiques_Sequence-1-Montesquieu-2026-2027.pdf`
 - `D_PROBATOIRE_physique_Sequence-1-Intelexi-octobre-2026.pdf`
 - `D_PROBATOIRE_physique_Sequence-5-African-Intelligentsia-Institute-2022-2023.pdf`
@@ -294,6 +308,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf`
 - `TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf`
 - `TI_BAC_informatique_Epreuve-zero-Programmation.pdf`
+- `TI_PROBATOIRE_mathematiques_Controle-1-Bamendankwe-1re-TI-2019-2020.pdf`
 - `anglais-1ere-cd-devoir-1-2026-sujet.pdf`
 - `chimie-1ere-c-d-devoir-1-2022-sujet.pdf`
 - `chimie-1ere-c-d-ti-sequence-1-2022-sujet.pdf`
