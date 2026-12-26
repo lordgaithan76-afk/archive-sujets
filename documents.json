@@ -596,27 +596,6 @@
    "acces": "gratuit"
   },
   {
-   "f": "C_PROBATOIRE_mathematiques_DS-1-Adonai-2026-2027.pdf",
-   "t": "DS 1 Adonai 2026 2027",
-   "m": "Mathématiques",
-   "sr": [
-    "C"
-   ],
-   "ex": [
-    "Probatoire"
-   ],
-   "size": 995801,
-   "date": 1798279637,
-   "kind": "sujet",
-   "exam": true,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "convention A",
-   "annee": 2026,
-   "detail": "DS 1 Adonai 2026 2027",
-   "acces": "gratuit"
-  },
-  {
    "f": "C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf",
    "t": "Epreuve Vogt Premiere C mai 2018",
    "m": "Mathématiques",
@@ -4032,7 +4011,6 @@
   "C_BAC_mathematiques_Proposition-de-corrige-BAC-2021-C-E.pdf",
   "C_BAC_physique_Evaluation-2-Lycee-bilingue-Dschang.pdf",
   "C_BAC_physique_Sequence-2-Larousse-novembre-2024-2025.pdf",
-  "C_PROBATOIRE_mathematiques_DS-1-Adonai-2026-2027.pdf",
   "C_PROBATOIRE_mathematiques_Epreuve-Vogt-Premiere-C-mai-2018.pdf",
   "C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf",
   "C_PROBATOIRE_physique_Sequence-5-Mongo-Beti-2021-2022.pdf",
