@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 297 |
-| Documents PDF gratuits publiés | 127 |
+| Fichiers dans le dépôt (hors .git / .github) | 296 |
+| Documents PDF gratuits publiés | 126 |
 | Documents payants (catalogue 200 F, sans lien) | 11 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 10 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 82 |
+| Épreuves gratuites dans l'examen blanc | 81 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 242 |
+| URL dans le sitemap | 241 |
 
 ## Problèmes à corriger
 
@@ -146,7 +146,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 81 |
+| sujet | 80 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -156,13 +156,13 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 77 |
-| C | 66 |
-| A | 33 |
-| F4BE | 31 |
-| F4BA | 31 |
-| TP | 30 |
-| Non précisée | 11 |
+| D | 76 |
+| C | 65 |
+| A | 32 |
+| F4BE | 30 |
+| F4BA | 30 |
+| TP | 29 |
+| Non précisée | 10 |
 | TI | 6 |
 | E | 3 |
 | CG | 1 |
@@ -171,7 +171,6 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
-- `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
 - `BAC_anglais_Evaluation-1-Mongo-Beti-2022-2023.pdf`
 - `ecm-bac-blanc-2025-sujet.pdf`
 - `francais-tle-fascicule-cours-exercices.pdf`
@@ -222,9 +221,8 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (81) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (80) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
-- `5e_langues-nationales_2021_evaluation-1-langue-et-culture-mongo-beti.pdf`
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
 - `A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf`
