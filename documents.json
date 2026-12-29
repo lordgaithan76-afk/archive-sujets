@@ -2278,32 +2278,6 @@
    "acces": "gratuit"
   },
   {
-   "f": "f4-ba-bac-exploitation-2021.pdf",
-   "t": "F4 ba bac exploitation 2021",
-   "m": "Autres matières",
-   "sr": [
-    "F4BE",
-    "F4BA",
-    "TP"
-   ],
-   "ex": [
-    "BAC"
-   ],
-   "size": 3821539,
-   "date": 1798577285,
-   "kind": "ressource",
-   "exam": false,
-   "sr_src": "nom",
-   "ex_src": "nom",
-   "src": "libre",
-   "annee": 2021,
-   "detail": "Ba exploitation",
-   "notes": [
-    "matière non reconnue"
-   ],
-   "acces": "gratuit"
-  },
-  {
    "f": "francais-tle-fascicule-cours-exercices.pdf",
    "t": "Français Tle fascicule cours exercices",
    "m": "Français",
@@ -4584,7 +4558,6 @@
   "ecm-bac-blanc-2025-sujet.pdf",
   "exercices-lecture-plan-correction.pdf",
   "exercices-metre-corriges.pdf",
-  "f4-ba-bac-exploitation-2021.pdf",
   "fiche-aires-volumes.jpg",
   "fiche-cheminement.jpg",
   "fiche-ciment.jpg",
