@@ -1572,6 +1572,30 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-BAC-EXPLOITATION-2021.pdf",
+   "t": "F4BA BAC EXPLOITATION 2021",
+   "m": "Autres matières",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3821539,
+   "date": 1798614777,
+   "kind": "ressource",
+   "exam": false,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2021,
+   "detail": "EXPLOITATION",
+   "notes": [
+    "matière non reconnue"
+   ],
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
    "t": "Epreuve F4 Travaux publics",
    "m": "Mécanique appliquée",
@@ -4523,6 +4547,7 @@
   "Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf",
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
+  "F4BA-BAC-EXPLOITATION-2021.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
