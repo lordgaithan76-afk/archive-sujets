@@ -1642,6 +1642,30 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4BE-MVPL-CMA-CH-TI-GT_BAC_mathematiques_Epreuve-2012.pdf",
+   "t": "F4BA-F4BE-MVPL-CMA CH TI GT BAC mathématiques Epreuve 2012",
+   "m": "Mathématiques",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "MVPL",
+    "CMA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 948344,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2012,
+   "detail": "CH TI GT Epreuve",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4BE-TP-CH-TI-GT_BAC_anglais_Epreuve-2011.pdf",
    "t": "F4BA-F4BE TP CH TI GT BAC anglais Epreuve 2011",
    "m": "Anglais",
@@ -2074,6 +2098,132 @@
    "src": "libre",
    "annee": 2012,
    "detail": "GT CH TI TP sciences Epreuve",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT-MVP-CMA-CH-TI_BAC_mathematiques_Epreuve-2012.pdf",
+   "t": "GT MVP CMA CH TI BAC mathématiques Epreuve 2012",
+   "m": "Mathématiques",
+   "sr": [
+    "CMA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1966276,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2012,
+   "detail": "GT MVP CH TI Epreuve",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT_BAC_arpentage-foncier_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Arpentage foncier",
+   "sr": [
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1962198,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT_BAC_cartographie_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Cartographie",
+   "sr": [
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 790437,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT_BAC_dessin-topographique_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Dessin topographique",
+   "sr": [
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1419434,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT_BAC_topographie_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Topographie",
+   "sr": [
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3180383,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT_BAC_travaux-pratiques-de-topographie_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Travaux pratiques de topographie",
+   "sr": [
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 2281873,
+   "date": 1798659149,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
    "acces": "gratuit"
   },
   {
@@ -5010,6 +5160,7 @@
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
   "F1-F4BA-F4BE-TP-MHB-CMA-MVPL-GT_BAC_science-physique_Epreuve-2011.pdf",
+  "F4BA-F4BE-MVPL-CMA-CH-TI-GT_BAC_mathematiques_Epreuve-2012.pdf",
   "F4BA-F4BE-TP-CH-TI-GT_BAC_anglais_Epreuve-2011.pdf",
   "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2011.pdf",
@@ -5030,6 +5181,12 @@
   "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf",
+  "GT-MVP-CMA-CH-TI_BAC_mathematiques_Epreuve-2012.pdf",
+  "GT_BAC_arpentage-foncier_Epreuve-2012.pdf",
+  "GT_BAC_cartographie_Epreuve-2012.pdf",
+  "GT_BAC_dessin-topographique_Epreuve-2012.pdf",
+  "GT_BAC_topographie_Epreuve-2012.pdf",
+  "GT_BAC_travaux-pratiques-de-topographie_Epreuve-2012.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
   "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
