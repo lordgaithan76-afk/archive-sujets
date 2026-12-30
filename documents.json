@@ -1616,6 +1616,29 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Reglementation",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 775555,
+   "date": 1798628749,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
    "t": "Epreuve 2017",
    "m": "ECM",
@@ -1681,6 +1704,48 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Confection dune maquette",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1872189,
+   "date": 1798628749,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf",
+   "t": "Epreuve 2021",
+   "m": "Confection dune maquette",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1488383,
+   "date": 1798628749,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2021,
+   "detail": "Epreuve 2021",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
    "t": "Epreuve 2013",
    "m": "Étude de projet",
@@ -1699,6 +1764,48 @@
    "src": "convention A",
    "annee": 2013,
    "detail": "Epreuve 2013",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Mécanique appliquée",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3417127,
+   "date": 1798628749,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 2080835,
+   "date": 1798628749,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
    "acces": "gratuit"
   },
   {
@@ -4655,10 +4762,15 @@
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
   "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
+  "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
   "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA_BAC_exploitation_Epreuve-2021.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
+  "F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf",
+  "F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf",
   "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
+  "F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf",
+  "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",

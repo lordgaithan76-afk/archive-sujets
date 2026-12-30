@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 335 |
-| Documents PDF gratuits publiés | 145 |
+| Fichiers dans le dépôt (hors .git / .github) | 340 |
+| Documents PDF gratuits publiés | 150 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 99 |
+| Épreuves gratuites dans l'examen blanc | 104 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 260 |
+| URL dans le sitemap | 265 |
 
 ## Problèmes à corriger
 
@@ -159,7 +159,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 98 |
+| sujet | 103 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -171,9 +171,9 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 90 |
 | C | 65 |
-| F4BE | 34 |
-| F4BA | 32 |
-| TP | 30 |
+| F4BE | 39 |
+| F4BA | 33 |
+| TP | 31 |
 | A | 29 |
 | TI | 11 |
 | Non précisée | 9 |
@@ -253,7 +253,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (98) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (103) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf`
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
@@ -321,10 +321,15 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf`
 - `Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf`
 - `F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf`
+- `F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf`
 - `F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf`
 - `F4BA_BAC_exploitation_Epreuve-2021.pdf`
 - `F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf`
+- `F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf`
+- `F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf`
 - `F4BE_BAC_etude-de-projet_Epreuve-2013.pdf`
+- `F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf`
+- `F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf`
 - `F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf`
 - `PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf`
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf`
