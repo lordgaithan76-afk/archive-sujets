@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 330 |
-| Documents PDF gratuits publiés | 140 |
+| Fichiers dans le dépôt (hors .git / .github) | 329 |
+| Documents PDF gratuits publiés | 139 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -17,7 +17,7 @@
 | Liens cassés | 96 |
 | Épreuves gratuites dans l'examen blanc | 93 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 255 |
+| URL dans le sitemap | 254 |
 
 ## Problèmes à corriger
 
@@ -161,7 +161,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 | sujet | 92 |
 | cours | 21 |
 | exercices | 14 |
-| ressource | 8 |
+| ressource | 7 |
 | corrige | 5 |
 
 ## Documents par série (un document peut compter dans plusieurs séries)
@@ -170,9 +170,9 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 90 |
 | C | 65 |
-| F4BA | 30 |
 | A | 29 |
 | F4BE | 29 |
+| F4BA | 29 |
 | TP | 28 |
 | TI | 11 |
 | Non précisée | 9 |
@@ -195,7 +195,6 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 
 ## Lectures à vérifier
 
-- `F4BA-BAC-EXPLOITATION-2021.pdf` : matière non reconnue
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf` : série « AB » lue comme A : à vérifier
 
 ## Pages des recueils à vérifier
