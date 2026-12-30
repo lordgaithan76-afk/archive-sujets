@@ -6,18 +6,18 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 330 |
-| Documents PDF gratuits publiés | 140 |
+| Fichiers dans le dépôt (hors .git / .github) | 335 |
+| Documents PDF gratuits publiés | 145 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
-| Anomalies de nommage / rangement signalées | 11 |
+| Anomalies de nommage / rangement signalées | 12 |
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 94 |
+| Épreuves gratuites dans l'examen blanc | 99 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 255 |
+| URL dans le sitemap | 260 |
 
 ## Problèmes à corriger
 
@@ -137,6 +137,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 | `D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027-1.pdf` | doublon de contenu | même contenu exact que « D_PROBATOIRE_svt_Sequence-1-Collection-Robotisateur-2026-2027.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf` | doublon de contenu | même contenu exact que « C_PROBATOIRE_mathematiques_Seconde-C-Sequence-1-Emergence-Ngong-octobre-2026.pdf » (copie masquée, le fichier reste sur GitHub) |
 | `TI_BAC_informatique_Epreuve-zero-Tle-TI-Programmation.pdf` | doublon de contenu | même contenu exact que « TI_BAC_informatique_Epreuve-zero-Programmation.pdf » (copie masquée, le fichier reste sur GitHub) |
+| `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf` | espaces en bord de nom | espace au début ou à la fin du nom de fichier |
 | `Exercices — Maths, Physique, Chimie _ Skill Nova` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
 | `apercus-payants/.gitkeep` | sans extension | aucune extension : le site ne peut pas l'afficher ; ajouter .pdf/.jpg selon le contenu |
 
@@ -158,7 +159,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 93 |
+| sujet | 98 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -170,10 +171,10 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 90 |
 | C | 65 |
-| F4BA | 30 |
+| F4BE | 34 |
+| F4BA | 32 |
+| TP | 30 |
 | A | 29 |
-| F4BE | 29 |
-| TP | 28 |
 | TI | 11 |
 | Non précisée | 9 |
 | E | 3 |
@@ -252,8 +253,9 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (93) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (98) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
+- `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf`
 - `A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf`
 - `A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf`
 - `A_BAC_francais_Sequence-1-Litterature-Mongo-Beti-2026.pdf`
@@ -318,8 +320,12 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf`
 - `Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf`
 - `Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf`
+- `F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf`
+- `F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf`
 - `F4BA_BAC_exploitation_Epreuve-2021.pdf`
 - `F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf`
+- `F4BE_BAC_etude-de-projet_Epreuve-2013.pdf`
+- `F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf`
 - `PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf`
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf`
 - `TIGp s_EB2_SVTEEHB_T A_Avril2022 (2) (1).pdf`

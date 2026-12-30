@@ -1,6 +1,27 @@
 {
  "docs": [
   {
+   "f": "  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf",
+   "t": "Epreuve 2019",
+   "m": "Étude dun projet",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 5620685,
+   "date": 1798628571,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Epreuve 2019",
+   "acces": "gratuit"
+  },
+  {
    "f": "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
    "t": "Evaluation 2 Bamenyam 2021 2022",
    "m": "Histoire et géographie",
@@ -1572,6 +1593,52 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
+   "t": "Epreuve 2013",
+   "m": "Exploitation",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 7225820,
+   "date": 1798628571,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2013,
+   "detail": "Epreuve 2013",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
+   "t": "Epreuve 2017",
+   "m": "ECM",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 1165650,
+   "date": 1798628571,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2017,
+   "detail": "Epreuve 2017",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA_BAC_exploitation_Epreuve-2021.pdf",
    "t": "Epreuve 2021",
    "m": "Exploitation",
@@ -1611,6 +1678,48 @@
    "ex_src": "nom",
    "src": "convention A",
    "detail": "Epreuve F4 Travaux publics",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
+   "t": "Epreuve 2013",
+   "m": "Étude de projet",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3695803,
+   "date": 1798628571,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2013,
+   "detail": "Epreuve 2013",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
+   "t": "Epreuve 2017",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 2317004,
+   "date": 1798628571,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2017,
+   "detail": "Epreuve 2017",
    "acces": "gratuit"
   },
   {
@@ -4463,6 +4572,7 @@
   }
  ],
  "existants": [
+  "  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf",
   "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
   "A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf",
   "A_BAC_francais_Litterature-culture-generale-BAC-A.pdf",
@@ -4544,8 +4654,12 @@
   "Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf",
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
+  "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
+  "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA_BAC_exploitation_Epreuve-2021.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
+  "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
+  "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
   "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
@@ -4720,6 +4834,11 @@
  ],
  "nb_payants": 25,
  "anomalies": [
+  {
+   "f": "  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf",
+   "type": "espaces en bord de nom",
+   "raison": "espace au début ou à la fin du nom de fichier"
+  },
   {
    "f": "Exercices — Maths, Physique, Chimie _ Skill Nova",
    "type": "sans extension",
