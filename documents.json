@@ -22,6 +22,27 @@
    "acces": "gratuit"
   },
   {
+   "f": " F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf",
+   "t": "Epreuve 2019",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3964359,
+   "date": 1798658858,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Epreuve 2019",
+   "acces": "gratuit"
+  },
+  {
    "f": "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
    "t": "Evaluation 2 Bamenyam 2021 2022",
    "m": "Histoire et géographie",
@@ -1593,6 +1614,56 @@
    "acces": "gratuit"
   },
   {
+   "f": "F1-F4BA-F4BE-TP-MHB-CMA-MVPL-GT_BAC_science-physique_Epreuve-2011.pdf",
+   "t": "Epreuve 2011",
+   "m": "Physique",
+   "sr": [
+    "F1",
+    "F4BA",
+    "F4BE",
+    "TP",
+    "MHB",
+    "CMA",
+    "MVPL",
+    "GT"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 5981055,
+   "date": 1798658858,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2011,
+   "detail": "Epreuve 2011",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA-F4BE-TP-CH-TI-GT_BAC_anglais_Epreuve-2011.pdf",
+   "t": "F4BA-F4BE TP CH TI GT BAC anglais Epreuve 2011",
+   "m": "Anglais",
+   "sr": [
+    "F4BA",
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 6151385,
+   "date": 1798658858,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2011,
+   "detail": "TP CH TI GT Epreuve",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
    "t": "Epreuve 2013",
    "m": "Exploitation",
@@ -1659,6 +1730,29 @@
    "src": "convention A",
    "annee": 2012,
    "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2013.pdf",
+   "t": "Epreuve 2013",
+   "m": "Reglementation",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 657963,
+   "date": 1798658858,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2013,
+   "detail": "Epreuve 2013",
    "acces": "gratuit"
   },
   {
@@ -1955,6 +2049,31 @@
    "src": "convention A",
    "annee": 2017,
    "detail": "Epreuve 2017",
+   "acces": "gratuit"
+  },
+  {
+   "f": "GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf",
+   "t": "GT MHB-CMA CH TI F1-F4BE-F4BA TP BAC sciences physique Epreuve 2012",
+   "m": "Physique",
+   "sr": [
+    "MHB",
+    "CMA",
+    "F1",
+    "F4BE",
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 6916831,
+   "date": 1798658858,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2012,
+   "detail": "GT CH TI TP sciences Epreuve",
    "acces": "gratuit"
   },
   {
@@ -4808,6 +4927,7 @@
  ],
  "existants": [
   "  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf",
+  " F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf",
   "A-C-D_BAC_geographie_Evaluation-2-Bamenyam-2021-2022.pdf",
   "A-C-D_PROBATOIRE_ecm_Sequence-2-Log-Mbei-novembre-2025.pdf",
   "A_BAC_francais_Litterature-culture-generale-BAC-A.pdf",
@@ -4889,9 +5009,12 @@
   "Epreuve-Histoire-1ere-C-D-Lycee-de-Nkolmesseng-Sequence-4-fevrier-2025 (1) (1) (1).pdf",
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
+  "F1-F4BA-F4BE-TP-MHB-CMA-MVPL-GT_BAC_science-physique_Epreuve-2011.pdf",
+  "F4BA-F4BE-TP-CH-TI-GT_BAC_anglais_Epreuve-2011.pdf",
   "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2011.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
+  "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2013.pdf",
   "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA_BAC_exploitation_Epreuve-2021.pdf",
   "F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf",
@@ -4906,6 +5029,7 @@
   "F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
+  "GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
   "PCT 1ère C-D – Devoir du 1er Trimestre – Collège Catholique Père Aupiais – Octobre 2026 (2) (1) (1).pdf",
   "Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf",
@@ -5082,6 +5206,11 @@
  "anomalies": [
   {
    "f": "  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf",
+   "type": "espaces en bord de nom",
+   "raison": "espace au début ou à la fin du nom de fichier"
+  },
+  {
+   "f": " F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf",
    "type": "espaces en bord de nom",
    "raison": "espace au début ou à la fin du nom de fichier"
   },
