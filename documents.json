@@ -1616,6 +1616,29 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2011.pdf",
+   "t": "Epreuve 2011",
+   "m": "Reglementation",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 778730,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2011,
+   "detail": "Epreuve 2011",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
    "t": "Epreuve 2012",
    "m": "Reglementation",
@@ -1680,6 +1703,48 @@
    "src": "convention A",
    "annee": 2021,
    "detail": "Epreuve 2021",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf",
+   "t": "Epreuve 2019",
+   "m": "Mécanique appliquée",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 5969677,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Epreuve 2019",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf",
+   "t": "Epreuve 2017",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1487438,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2017,
+   "detail": "Epreuve 2017",
    "acces": "gratuit"
   },
   {
@@ -1767,6 +1832,27 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BE_BAC_etude-dun-projet_Epreuve-2012.pdf",
+   "t": "Epreuve 2012",
+   "m": "Étude dun projet",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3002411,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2012,
+   "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf",
    "t": "Epreuve 2012",
    "m": "Mécanique appliquée",
@@ -1785,6 +1871,48 @@
    "src": "convention A",
    "annee": 2012,
    "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_mecanique-appliquee_Epreuve-2019.pdf",
+   "t": "Epreuve 2019",
+   "m": "Mécanique appliquée",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 4551911,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2019,
+   "detail": "Epreuve 2019",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf",
+   "t": "Epreuve 2021",
+   "m": "Mécanique appliquée",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 3858726,
+   "date": 1798630053,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2021,
+   "detail": "Epreuve 2021",
    "acces": "gratuit"
   },
   {
@@ -4762,14 +4890,20 @@
   "Epreuve-Litterature-1ere-A4-C-D-COllege-La-prevoyance-Sequence-Mars-2025 (2).pdf",
   "Epreuve-Zero-de-Maths-N2-1ere-A4-Session-2023 (1) (1) (1).pdf",
   "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
+  "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2011.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
   "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA_BAC_exploitation_Epreuve-2021.pdf",
+  "F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf",
+  "F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf",
   "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
+  "F4BE_BAC_etude-dun-projet_Epreuve-2012.pdf",
   "F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf",
+  "F4BE_BAC_mecanique-appliquee_Epreuve-2019.pdf",
+  "F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "Mathématiques 2nde C – Séquence 1 – Collège Privé Bilingue L’Émergence de Ngong – Octobre 2026 (PDF).pdf",
