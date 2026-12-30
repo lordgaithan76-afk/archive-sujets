@@ -1688,6 +1688,34 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4BE-TP-CMA-MVPL-F1-GT-MHB_BAC_sciences-physique_Epreuve-2020.pdf",
+   "t": "Epreuve 2020",
+   "m": "Physique",
+   "sr": [
+    "F4BA",
+    "F4BE",
+    "TP",
+    "CMA",
+    "MVPL",
+    "F1",
+    "GT",
+    "MHB"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 4240002,
+   "date": 1798659485,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2020,
+   "detail": "Epreuve 2020",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
    "t": "Epreuve 2013",
    "m": "Exploitation",
@@ -1845,6 +1873,27 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA_BAC_metre_Epreuve-2013.pdf",
+   "t": "Epreuve 2013",
+   "m": "Metre",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 1953746,
+   "date": 1798659485,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2013,
+   "detail": "Epreuve 2013",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf",
    "t": "Epreuve 2017",
    "m": "Procedes de construction",
@@ -1968,6 +2017,27 @@
    "src": "convention A",
    "annee": 2012,
    "detail": "Epreuve 2012",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BE_BAC_exploitation_Epreuve-2017.pdf",
+   "t": "Epreuve 2017",
+   "m": "Exploitation",
+   "sr": [
+    "F4BE"
+   ],
+   "ex": [
+    "BAC"
+   ],
+   "size": 6399279,
+   "date": 1798659485,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2017,
+   "detail": "Epreuve 2017",
    "acces": "gratuit"
   },
   {
@@ -5162,6 +5232,7 @@
   "F1-F4BA-F4BE-TP-MHB-CMA-MVPL-GT_BAC_science-physique_Epreuve-2011.pdf",
   "F4BA-F4BE-MVPL-CMA-CH-TI-GT_BAC_mathematiques_Epreuve-2012.pdf",
   "F4BA-F4BE-TP-CH-TI-GT_BAC_anglais_Epreuve-2011.pdf",
+  "F4BA-F4BE-TP-CMA-MVPL-F1-GT-MHB_BAC_sciences-physique_Epreuve-2020.pdf",
   "F4BA-F4BE-TP_BAC_Exploitation_Epreuve-2013.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2011.pdf",
   "F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf",
@@ -5169,12 +5240,14 @@
   "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA_BAC_exploitation_Epreuve-2021.pdf",
   "F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf",
+  "F4BA_BAC_metre_Epreuve-2013.pdf",
   "F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf",
   "F4BE_BAC_etude-de-projet_Epreuve-2013.pdf",
   "F4BE_BAC_etude-dun-projet_Epreuve-2012.pdf",
+  "F4BE_BAC_exploitation_Epreuve-2017.pdf",
   "F4BE_BAC_mecanique-appliquee_Epreuve-2012.pdf",
   "F4BE_BAC_mecanique-appliquee_Epreuve-2019.pdf",
   "F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf",
