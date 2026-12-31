@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 361 |
-| Documents PDF gratuits publiés | 171 |
+| Fichiers dans le dépôt (hors .git / .github) | 366 |
+| Documents PDF gratuits publiés | 176 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 125 |
+| Épreuves gratuites dans l'examen blanc | 130 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 286 |
+| URL dans le sitemap | 291 |
 
 ## Problèmes à corriger
 
@@ -160,7 +160,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 124 |
+| sujet | 129 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -170,14 +170,14 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Série | Documents |
 |---|---|
-| D | 90 |
-| C | 65 |
-| F4BE | 50 |
-| F4BA | 44 |
-| TP | 35 |
-| A | 29 |
+| D | 91 |
+| C | 66 |
+| F4BE | 51 |
+| F4BA | 49 |
+| TP | 36 |
+| A | 30 |
 | TI | 11 |
-| Non précisée | 9 |
+| Non précisée | 10 |
 | GT | 7 |
 | CMA | 5 |
 | E | 3 |
@@ -190,6 +190,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 Pour les ranger dans une série précise, renomme le fichier avec la série (ex. `C-D_BAC_maths_Titre.pdf`).
 
+- `F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf`
 - `ecm-bac-blanc-2025-sujet.pdf`
 - `francais-tle-fascicule-cours-exercices.pdf`
 - `francais-tle-support-complet.pdf`
@@ -202,6 +203,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 
 ## Lectures à vérifier
 
+- `F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf` : matière non reconnue
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf` : série « AB » lue comme A : à vérifier
 
 ## Pages des recueils à vérifier
@@ -259,7 +261,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (124) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (129) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf`
 - ` F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf`
@@ -340,6 +342,10 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf`
 - `F4BA_BAC_metre_Epreuve-2013.pdf`
 - `F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf`
+- `F4BA_PROBATOIRE_metre_Epreuve-2015.pdf`
+- `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2014.pdf`
+- `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2017.pdf`
+- `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2023.pdf`
 - `F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf`
 - `F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf`
 - `F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf`
@@ -351,6 +357,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf`
 - `F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf`
 - `F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf`
+- `F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf`
 - `GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf`
 - `GT-MVP-CMA-CH-TI_BAC_mathematiques_Epreuve-2012.pdf`
 - `GT_BAC_arpentage-foncier_Epreuve-2012.pdf`

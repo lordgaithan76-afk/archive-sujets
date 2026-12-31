@@ -1915,6 +1915,90 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA_PROBATOIRE_metre_Epreuve-2015.pdf",
+   "t": "Epreuve 2015",
+   "m": "Metre",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 1773600,
+   "date": 1798702582,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2015,
+   "detail": "Epreuve 2015",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2014.pdf",
+   "t": "Epreuve 2014",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 672322,
+   "date": 1798702582,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2014,
+   "detail": "Epreuve 2014",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2017.pdf",
+   "t": "Epreuve 2017",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 785437,
+   "date": 1798702582,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2017,
+   "detail": "Epreuve 2017",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2023.pdf",
+   "t": "Epreuve 2023",
+   "m": "Procedes de construction",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 531989,
+   "date": 1798702582,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "convention A",
+   "annee": 2023,
+   "detail": "Epreuve 2023",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
    "t": "Epreuve F4 Travaux publics",
    "m": "Mécanique appliquée",
@@ -2143,6 +2227,36 @@
    "src": "convention A",
    "annee": 2017,
    "detail": "Epreuve 2017",
+   "acces": "gratuit"
+  },
+  {
+   "f": "F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf",
+   "t": "F4TP PROBATOIRE exploitation Epreuve 2017 pdf",
+   "m": "Autres matières",
+   "sr": [
+    "A",
+    "C",
+    "D",
+    "F4BE",
+    "F4BA",
+    "TP",
+    "Non précisée"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 968787,
+   "date": 1798702582,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "aucune",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2017,
+   "detail": "F4TP exploitation Epreuve pdf",
+   "notes": [
+    "matière non reconnue"
+   ],
    "acces": "gratuit"
   },
   {
@@ -5242,6 +5356,10 @@
   "F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf",
   "F4BA_BAC_metre_Epreuve-2013.pdf",
   "F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf",
+  "F4BA_PROBATOIRE_metre_Epreuve-2015.pdf",
+  "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2014.pdf",
+  "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2017.pdf",
+  "F4BA_PROBATOIRE_procedes-de construction_Epreuve-2023.pdf",
   "F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf",
   "F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf",
@@ -5253,6 +5371,7 @@
   "F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf",
   "F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf",
+  "F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf",
   "GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf",
   "GT-MVP-CMA-CH-TI_BAC_mathematiques_Epreuve-2012.pdf",
   "GT_BAC_arpentage-foncier_Epreuve-2012.pdf",
