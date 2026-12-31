@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 366 |
-| Documents PDF gratuits publiés | 176 |
+| Fichiers dans le dépôt (hors .git / .github) | 378 |
+| Documents PDF gratuits publiés | 188 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 130 |
+| Épreuves gratuites dans l'examen blanc | 142 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 291 |
+| URL dans le sitemap | 303 |
 
 ## Problèmes à corriger
 
@@ -160,7 +160,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 129 |
+| sujet | 141 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -172,16 +172,16 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 91 |
 | C | 66 |
-| F4BE | 51 |
-| F4BA | 49 |
+| F4BA | 60 |
+| F4BE | 54 |
 | TP | 36 |
 | A | 30 |
 | TI | 11 |
 | Non précisée | 10 |
 | GT | 7 |
 | CMA | 5 |
+| F1 | 4 |
 | E | 3 |
-| F1 | 3 |
 | MHB | 3 |
 | MVPL | 3 |
 | CG | 1 |
@@ -203,6 +203,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 
 ## Lectures à vérifier
 
+- `F4BA-F4TP_PROBATOIRE_exploitation_Epreuve-2020.pdf_.pdf` : matière non reconnue
 - `F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf` : matière non reconnue
 - `Philosophie – Composition du 2ᵉ Trimestre – Classe de Terminale AB – CPEG Catholique Sainte Bakhita – Février 2026 (1) (1).pdf` : série « AB » lue comme A : à vérifier
 
@@ -261,7 +262,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (129) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (141) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf`
 - ` F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf`
@@ -338,14 +339,25 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BA-F4BE-TP_BAC_reglementation_Epreuve-2012.pdf`
 - `F4BA-F4BE-TP_BAC_reglementation_Epreuve-2013.pdf`
 - `F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf`
+- `F4BA-F4TP-F1-F5-F4BE_PROBATOIRE_mathematique_Epreuve-2024.pdf_.pdf`
+- `F4BA-F4TP-_PROBATOIRE_mecanique-appliquee_Epreuve-2003.pdf_.pdf`
+- `F4BA-F4TP-_PROBATOIRE_metre_Epreuve-2017.pdf_.pdf`
+- `F4BA-F4TP_PROBATOIRE_exploitation_Epreuve-2020.pdf_.pdf`
+- `F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2020.pdf_.pdf`
+- `F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2025.pdf_.pdf`
+- `F4BA-F4TP_PROBATOIRE_metre_Epreuve-2025.pdf_.pdf`
 - `F4BA_BAC_exploitation_Epreuve-2021.pdf`
 - `F4BA_BAC_mecanique-appliquee_Epreuve-2019.pdf`
 - `F4BA_BAC_metre_Epreuve-2013.pdf`
 - `F4BA_BAC_procedes-de-construction_Epreuve-2017.pdf`
+- `F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-sequence-2-2023.pdf`
+- `F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-sequence-2-2025.pdf`
 - `F4BA_PROBATOIRE_metre_Epreuve-2015.pdf`
+- `F4BA_PROBATOIRE_metre_Epreuve-2019.pdf`
 - `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2014.pdf`
 - `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2017.pdf`
 - `F4BA_PROBATOIRE_procedes-de construction_Epreuve-2023.pdf`
+- `F4BE-F4BA_PROBATOIRE_exploitation_Epreuve-blanc-2025.pdf`
 - `F4BE-F4BA_PROBATOIRE_mecanique-appliquee_Epreuve-F4-Travaux-publics.pdf`
 - `F4BE_BAC_confection-dune-maquette_Epreuve-2012.pdf`
 - `F4BE_BAC_confection-dune-maquette_Epreuve-2021.pdf`
@@ -357,6 +369,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BE_BAC_mecanique-appliquee_Epreuve-2021.pdf`
 - `F4BE_BAC_procedes-de-construction_Epreuve-2012.pdf`
 - `F4BE_BAC_procedes-de-construction_Epreuve-2017.pdf`
+- `F4BE_PROBATOIRE_procedes-de-construction_Epreuve-blanc-2025.pdf`
 - `F4TP_PROBATOIRE_exploitation_Epreuve-2017.pdf_.pdf`
 - `GT-MHB-CMA-CH-TI-F1-F4BE-F4BA-TP_BAC_sciences-physique_Epreuve-2012.pdf`
 - `GT-MVP-CMA-CH-TI_BAC_mathematiques_Epreuve-2012.pdf`
