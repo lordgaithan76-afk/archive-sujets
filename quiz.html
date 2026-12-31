@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Défi du jour et quiz | Archive.Sujets</title>
 <meta name="description" content="Un défi de 5 questions chaque jour, des quiz par matière, une série de jours d'affilée et des badges. Gratuit, pour réviser en t'amusant.">
-<link rel="canonical" href="https://lordgaithan76-afk.github.io/archive-sujets/quiz.html">
+<link rel="canonical" href="https://archive-sujets.vercel.app/quiz.html">
 <meta name="theme-color" content="#1B2559">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Défi du jour et quiz | Archive.Sujets"><meta property="og:description" content="5 questions par jour, des quiz par matière et des badges. Gratuit."><meta property="og:url" content="https://lordgaithan76-afk.github.io/archive-sujets/quiz.html"><meta property="og:image" content="https://lordgaithan76-afk.github.io/archive-sujets/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Défi du jour et quiz | Archive.Sujets"><meta property="og:description" content="5 questions par jour, des quiz par matière et des badges. Gratuit."><meta property="og:url" content="https://archive-sujets.vercel.app/quiz.html"><meta property="og:image" content="https://archive-sujets.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--navy:#1B2559;--jaune:#FFD84D;--fond:#F2F5FB;--ligne:#D5DCEB;--muted:#4A5580;--vert:#1f9d55;--rouge:#c62828}
 *{box-sizing:border-box}
@@ -76,7 +76,7 @@ select{width:100%;font:inherit;padding:10px;border:2px solid var(--ligne);border
 <script src="questions.js"></script>
 <script>
 const $=i=>document.getElementById(i);
-const URL_QUIZ="https://lordgaithan76-afk.github.io/archive-sujets/quiz.html",WA="237680498379";
+const URL_QUIZ="https://archive-sujets.vercel.app/quiz.html",WA="237680498379";
 const ST={get:(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 /* ---- fonctions pures (testées) ---- */
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");

@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Examen blanc chronométré | Archive.Sujets</title>
 <meta name="description" content="Passe un examen blanc chronométré : un sujet tiré au hasard pour ta série, un minuteur, puis ton auto-évaluation. Gratuit.">
-<link rel="canonical" href="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html">
+<link rel="canonical" href="https://archive-sujets.vercel.app/examen-blanc.html">
 <meta name="theme-color" content="#1B2559">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Examen blanc chronométré | Archive.Sujets"><meta property="og:description" content="Passe un sujet d'examen tiré au hasard, chronométré comme le jour J. Gratuit."><meta property="og:url" content="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html"><meta property="og:image" content="https://lordgaithan76-afk.github.io/archive-sujets/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Examen blanc chronométré | Archive.Sujets"><meta property="og:description" content="Passe un sujet d'examen tiré au hasard, chronométré comme le jour J. Gratuit."><meta property="og:url" content="https://archive-sujets.vercel.app/examen-blanc.html"><meta property="og:image" content="https://archive-sujets.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--navy:#1B2559;--jaune:#FFD84D;--fond:#F2F5FB;--ligne:#D5DCEB;--muted:#4A5580;--rouge:#c62828}
 *{box-sizing:border-box}
@@ -224,7 +224,7 @@ $("b-save").onclick=()=>{
   ST.set("ex_histo",h.slice(-50));$("b-save").textContent="Enregistré ✓";setTimeout(()=>{$("b-save").textContent="Enregistrer"},1500);histo();
 };
 $("b-partage").onclick=async()=>{
-  const v=parseFloat($("n-note").value.replace(",",".")),u="https://lordgaithan76-afk.github.io/archive-sujets/examen-blanc.html";
+  const v=parseFloat($("n-note").value.replace(",",".")),u="https://archive-sujets.vercel.app/examen-blanc.html";
   const x="J'ai passé un examen blanc chronométré ("+S.t+") sur Archive.Sujets en "+S.used+" min"+(isNaN(v)?"":", note estimée "+v+"/20")+". Essaie aussi : ";
   try{if(navigator.share){await navigator.share({title:"Examen blanc",text:x,url:u});return}}catch(e){if(e&&e.name==="AbortError")return}
   window.open("https://wa.me/?text="+encodeURIComponent(x+u),"_blank","noopener");

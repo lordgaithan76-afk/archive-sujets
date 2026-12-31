@@ -1,196 +1,291 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<title>Archive.Sujets : sujets et fiches du Probatoire et BAC</title>
+<meta name="description" content="Sujets d'examen, fiches et recueils par série (A, C, D, F4BE, F4BA, F4TP), du Probatoire au BAC. Cameroun. Paiement Orange Money ou MTN MoMo.">
+<meta name="theme-color" content="#1B2559">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://archive-sujets.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://archive-sujets.vercel.app/">
+<meta property="og:title" content="Archive.Sujets : toutes tes années d'examen au même endroit">
+<meta property="og:description" content="Cours, fiches et documents gratuits pour chaque série, du Probatoire au BAC. Recueils complets à petit prix.">
+<meta property="og:image" content="https://archive-sujets.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-mobile-web-app-title" content="Archive.Sujets">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231B2559'/%3E%3Ctext x='50' y='66' font-size='50' text-anchor='middle' fill='%23FFD84D' font-family='Georgia' font-weight='700'%3EAS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="preload" href="sujets.js" as="script">
 <link rel="preload" href="sujets-ajouts.js" as="script">
 <script>window.encU=function(f){return encodeURI(f).replace(/#/g,"%23").replace(/\?/g,"%3F")};</script>
 <script>window.__dj=fetch("documents.json",{cache:"no-cache"}).catch(function(){return null})</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Archive.Sujets","url":"https://lordgaithan76-afk.github.io/archive-sujets/","inLanguage":"fr-CM","description":"Sujets d'examen, fiches et recueils du Probatoire et du BAC au Cameroun."}</script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Archive.Sujets : sujets et fiches du Probatoire et BAC</title>
-<meta name="description" content="Sujets d'examen, fiches et recueils par série (A, C, D, F4BE, F4BA, F4TP), du Probatoire au BAC. Cameroun. Paiement Orange Money ou MTN MoMo.">
-<meta property="og:title" content="Archive.Sujets : toutes tes années d'examen au même endroit">
-<meta property="og:description" content="Cours, fiches et documents gratuits pour chaque série, du Probatoire au BAC. Recueils complets à petit prix.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#1B2559">
-<meta name="color-scheme" content="only light">
-<link rel="canonical" href="https://lordgaithan76-afk.github.io/archive-sujets/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:url" content="https://lordgaithan76-afk.github.io/archive-sujets/">
-<meta property="og:image" content="https://lordgaithan76-afk.github.io/archive-sujets/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Archive.Sujets">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231B2559'/%3E%3Ctext x='50' y='66' font-size='50' text-anchor='middle' fill='%23FFD84D' font-family='Georgia' font-weight='700'%3EAS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Archive.Sujets","url":"https://archive-sujets.vercel.app/","inLanguage":"fr-CM","description":"Sujets d'examen, fiches et recueils du Probatoire et du BAC au Cameroun."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Archive.Sujets","url":"https://archive-sujets.vercel.app/","logo":"https://archive-sujets.vercel.app/icon-512.png","areaServed":"CM","contactPoint":{"@type":"ContactPoint","telephone":"+237680498379","contactType":"customer support","availableLanguage":"fr"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment je reçois mon PDF ?","acceptedAnswer":{"@type":"Answer","text":"Quand le produit a un bouton « Payer maintenant », tu télécharges ton fichier juste après le paiement. Pour les commandes par WhatsApp, on t’envoie le fichier après avoir reçu ton paiement. Si le fichier ne s’ouvre pas, écris-nous : on t’aide."}},{"@type":"Question","name":"Les documents gratuits sont-ils vraiment gratuits ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les fiches, les cours, les exercices et les jeux sont gratuits, sans compte et sans inscription. Tu les télécharges directement."}},{"@type":"Question","name":"Quelles séries et quelles années ?","acceptedAnswer":{"@type":"Answer","text":"Surtout du Probatoire au BAC, séries A, C, D, F4BA, F4BE et TP. Le catalogue des sujets couvre aussi le BEPC, les séries GT et MHB, pour les années 2012 à 2026."}},{"@type":"Question","name":"Comment payer ?","acceptedAnswer":{"@type":"Answer","text":"Avec Orange Money ou MTN MoMo, depuis ton téléphone. Pour un produit avec le bouton « Payer maintenant », le paiement se fait sur une page dédiée. Sinon, on t’indique comment payer sur WhatsApp."}},{"@type":"Question","name":"Je ne trouve pas mon sujet.","acceptedAnswer":{"@type":"Answer","text":"Utilise le formulaire « Trouve ton sujet » : ta demande arrive sur WhatsApp et on te répond."}}]}]}</script>
 <style>
-:root{color-scheme:only light;--paper:#F2F5FA;--ink:#1B2559;--muted:#48537F;--red:#CF2E2E;--green:#0F7B4B;--hi:#FFD84D;--line:#C9D3E8;--white:#fff}
+:root{
+  color-scheme:only light;
+  --ink:#1B2559;--ink-2:#2C3A78;--paper:#F5F7FB;--white:#fff;
+  --muted:#5A6492;--line:#DDE3F0;--line-2:#EDF1F8;
+  --green:#0F7B4B;--green-bg:#E8F5EE;--red:#C22B2B;--hi:#FFD84D;
+  --r:12px;--r-s:8px;
+  --shadow:0 1px 2px rgba(27,37,89,.06);
+}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;font-weight:700}
-.wrap{max-width:960px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;min-height:56px;padding-top:6px;padding-bottom:2px}
-@media(max-width:759px){header>.wrap>.btn:not(.share){display:none}}
-header .share{background:transparent;border-color:#fff;color:#fff;min-height:38px;padding:0 14px;font-size:.9rem}
-.logo{font:700 1.15rem Georgia,serif;text-decoration:none}
+img{max-width:100%;height:auto}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+
+/* ---------- En-tête ---------- */
+header{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+header .wrap{display:flex;align-items:center;gap:10px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.1rem Georgia,serif;white-space:nowrap}
+.logo .mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--hi);color:var(--ink);font:800 .82rem/1 Georgia,serif}
+.logo .nom{white-space:nowrap}
 .logo b{color:var(--hi)}
-nav{display:flex;order:3;width:100%;overflow-x:auto;gap:18px;font-size:.95rem;padding:0 0 10px;white-space:nowrap}
-nav a{text-decoration:none;opacity:.9}
-@media(min-width:760px){nav{order:0;width:auto;padding:0;overflow:visible}}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--green);cursor:pointer;font-size:1rem}
-.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,.chip:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+nav{display:flex;gap:4px;margin-left:14px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;font-size:.92rem;opacity:.85;padding:8px 10px;border-radius:6px;white-space:nowrap}
+nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
+header .actions{display:flex;gap:8px;margin-left:auto}
 header .btn{min-height:38px;padding:0 14px;font-size:.9rem}
-.hero{padding:24px 0 8px}
-.sheet{position:relative;background:var(--white) repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px);border:1px solid var(--line);padding:30px 18px 30px 58px;box-shadow:0 1px 0 var(--line)}
-.sheet::before{content:"";position:absolute;left:40px;top:0;bottom:0;width:2px;background:var(--red);opacity:.7}
-.sheet h1{font-size:clamp(2rem,7vw,3.3rem);max-width:15em;margin-bottom:16px;background:var(--white);display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 6px 2px 0;line-height:1.3}
-.sheet p.lead{margin:18px 0;max-width:34em;background:var(--white);display:inline-block;padding:2px 0}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.stamp{position:absolute;right:14px;top:-14px;transform:rotate(6deg);border:2px solid var(--red);color:var(--red);border-radius:50%;padding:12px 10px;font:700 .8rem/1.2 Georgia,serif;text-align:center;background:var(--white)}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:16px 0 0;font-size:.95rem;color:var(--muted)}
-.facts li{padding-left:16px;position:relative}
-.facts li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--hi);border:1px solid var(--ink)}
-section{padding:36px 0 8px}
-h2{font-size:clamp(1.5rem,4.5vw,2.1rem);margin-bottom:6px}
-.intro{color:var(--muted);margin-bottom:18px;max-width:38em}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.chip{min-height:40px;padding:0 16px;border:2px solid var(--ink);border-radius:20px;background:var(--white);color:var(--ink);font:600 .95rem system-ui;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--ink);color:#fff}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-.fiche{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--red);padding:16px;display:flex;flex-direction:column;gap:6px}
-.fiche h3{font-size:1.2rem}
-.fiche .sub{color:var(--muted);font-size:.95rem;flex:1}
-.sujet .acts{display:flex;gap:.4rem;flex-wrap:wrap}.fiche .ancien{font-weight:400;font-size:.95rem;color:var(--muted)}.fiche .promo{background:var(--red);color:#fff;font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:3px;vertical-align:middle}
-.fiche .prix{font-weight:700;font-size:1.15rem;background:linear-gradient(transparent 55%,var(--hi) 55%);align-self:flex-start;padding:0 4px}
-.find{background:var(--white);border:1px solid var(--line);padding:18px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
-label{display:grid;gap:4px;font-weight:600;font-size:.92rem}
-select,input{min-height:44px;border:2px solid var(--line);border-radius:6px;padding:0 10px;font:1rem system-ui;background:var(--white);color:var(--ink)}
-.find .btn{align-self:end}
-ol.steps{list-style:none;padding:0;display:grid;gap:12px;counter-reset:s}
-ol.steps li{counter-increment:s;background:var(--white);border:1px solid var(--line);padding:14px 16px 14px 56px;position:relative}
-ol.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700}
-ol.steps strong{display:block;font-family:Georgia,serif;font-size:1.1rem}
-details{background:var(--white);border:1px solid var(--line);margin-bottom:8px}
-summary{padding:14px 16px;font-weight:600;cursor:pointer;min-height:48px}
-details p{padding:0 16px 14px;color:var(--muted)}
-footer{margin-top:40px;background:var(--ink);color:#fff;padding:26px 0 90px;font-size:.95rem}
-footer a{color:var(--hi)}
-.float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.fiche .btn{width:100%}
-.mini{display:flex;gap:18px;font-size:.9rem}
-.mini a{min-height:32px;display:inline-flex;align-items:center}
-.tarif{font-weight:700;font-size:1.15rem;background:linear-gradient(transparent 55%,var(--hi) 55%);padding:0 4px}
-.promo{background:var(--hi);color:var(--ink);text-align:center;padding:10px 18px;font-weight:600}
-.promo[hidden],.cartbtn[hidden]{display:none}
-.cartbtn{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;box-shadow:0 4px 14px rgba(0,0,0,.25);background:var(--ink);border-color:var(--ink)}
-dialog{border:2px solid var(--ink);padding:18px;max-width:92vw;width:460px;color:var(--ink);background:var(--white)}
-dialog::backdrop{background:rgba(27,37,89,.5)}
-dialog ul{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
-dialog li{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px}
-dialog li button{background:none;border:0;text-decoration:underline;color:var(--red);font:inherit;cursor:pointer;min-height:44px}
-.box{background:var(--white);border:1px solid var(--line);padding:18px;display:grid;gap:12px;justify-items:start}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.chip:disabled{cursor:default;opacity:.9}
-blockquote{background:var(--white);border-left:5px solid var(--hi);padding:14px 16px;margin-bottom:10px}
-blockquote cite{display:block;margin-top:6px;color:var(--muted);font-size:.9rem;font-style:normal}
-.sujet{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);border-left:5px solid var(--hi);padding:12px 14px;margin-bottom:8px}
-.sujet small{color:var(--muted);display:block}
-.sujet .btn{min-height:40px;padding:0 14px;font-size:.9rem;white-space:nowrap}
-.tag{background:var(--green);color:#fff;font-size:.75rem;padding:1px 8px;border-radius:10px;margin-left:6px;font-weight:600}
-.vedettes{background:var(--ink);color:#fff;padding:24px 18px;margin-top:30px;border-top:6px solid var(--hi)}
-.vedettes h2{color:#fff}
-.vedettes .intro{color:#D5DBF2}
-.vedettes .fiche{color:var(--ink)}
-.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:360px}
-.mc{aspect-ratio:1;min-height:64px;font-size:1.8rem;border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:6px;cursor:pointer}
-.mc.open{background:var(--white);color:var(--ink)}
-.mc.ok{background:#CDEFD9;color:var(--ink);border-color:var(--green)}
-.mc:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
-.gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
-.gal a{display:block;background:var(--white);border:1px solid var(--line);border-left:5px solid var(--red);padding:10px;text-decoration:none}
-.gal b{display:block;font-family:Georgia,serif}
-.gal small{display:block;color:var(--muted);margin-bottom:8px}
-.gal img{width:100%;height:auto;display:block}
-.fd summary small{display:block;font-weight:400;color:var(--muted)}
-.fd .corps{padding:0 16px 14px}
-.fd ul,.fd ol{padding-left:20px;margin:6px 0}
-.fd li{margin-bottom:5px}
-.fd code{background:#EAF0FB;padding:1px 6px;border-radius:4px;font-size:.95em}
-.fd p{padding:0;margin:6px 0;color:var(--ink)}
+header .share{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+@media(max-width:860px){
+  header .wrap{flex-wrap:wrap;padding-top:8px;padding-bottom:0}
+  nav{order:3;flex:0 0 100%;width:100%;margin:0;padding-bottom:8px}
+  header .share{display:none}
+}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--r-s);background:var(--ink);color:#fff;font-weight:650;font-size:.98rem;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer;transition:transform .06s ease,opacity .15s}
+.btn:hover{opacity:.92}
+.btn:active{transform:translateY(1px)}
+.btn.alt{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.alt:hover{border-color:var(--ink)}
+.btn.vert{background:var(--green);border-color:var(--green)}
 .btn[hidden]{display:none}
-.rep{background:#EAF0FB;padding:10px 12px;border-left:5px solid var(--green);margin:10px 0}
-#qrbox ul{padding-left:20px;margin:6px 0}
+.btn:focus-visible,.chip:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+
+/* ---------- Accueil ---------- */
+.hero{padding:40px 0 12px}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.hero .eyebrow::before{content:"";width:22px;height:3px;background:var(--hi);border-radius:2px}
+.hero h1{font-size:clamp(1.8rem,5.2vw,2.85rem);max-width:17em;margin-bottom:14px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 64%,var(--hi) 64%);padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero .lead{font-size:1.06rem;color:var(--muted);max-width:40em;margin-bottom:8px}
+.hero .compte{font-weight:650;font-size:.95rem;color:var(--ink);margin:14px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cta .btn{flex:0 0 auto;min-width:168px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:18px 0 0}
+.facts li{font-size:.86rem;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.facts li::before{content:"✓";color:var(--green);font-weight:800;margin-right:6px}
+
+/* ---------- Sections ---------- */
+section{padding:38px 0 0}
+.sec-head{margin-bottom:16px}
+.sec-head h2{font-size:clamp(1.45rem,4vw,2rem)}
+.sec-head p{color:var(--muted);margin-top:6px;max-width:46em}
+.intro{color:var(--muted);margin-bottom:16px;max-width:46em}
+h3.sous{font-size:1.15rem;margin:26px 0 10px}
+
+/* ---------- Chips, filtres ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{min-height:40px;padding:0 15px;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:600 .93rem system-ui;cursor:pointer}
+.chip:hover{border-color:var(--ink-2)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip:disabled{cursor:default;opacity:.9}
+.find{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));box-shadow:var(--shadow)}
+label{display:grid;gap:5px;font-weight:650;font-size:.85rem;color:var(--ink-2)}
+select,input{min-height:44px;border:1.5px solid var(--line);border-radius:var(--r-s);padding:0 10px;font:1rem system-ui;background:#fff;color:var(--ink);width:100%}
+.find .btn{align-self:end}
+
+/* ---------- Outils ---------- */
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+@media(min-width:720px){.tools{grid-template-columns:repeat(4,1fr)}}
+.tool{display:flex;flex-direction:column;gap:2px;justify-content:center;min-height:74px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;box-shadow:var(--shadow);transition:border-color .15s}
+.tool:hover{border-color:var(--ink-2)}
+.tool b{font-family:Georgia,serif;font-size:.98rem;line-height:1.25}
+.tool small{color:var(--muted);font-size:.8rem;line-height:1.3}
+
+/* ---------- Onglets ---------- */
+.tabs{display:flex;gap:6px;border-bottom:2px solid var(--line);margin-bottom:18px;overflow-x:auto}
+.tab{appearance:none;border:0;background:none;font:650 .95rem system-ui;color:var(--muted);padding:12px 14px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--hi)}
+.tab:hover{color:var(--ink)}
+.panneau[hidden]{display:none}
+
+/* ---------- Cartes ---------- */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(248px,1fr))}
+.fiche{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
+.fiche h3{font-size:1.06rem}
+.fiche .sub{color:var(--muted);font-size:.9rem;flex:1}
+.fiche .btn{width:100%}
+.fiche .prix{font-weight:800;font-size:1.1rem;color:var(--ink);align-self:flex-start}
+.fiche .ancien{font-weight:400;font-size:.92rem;color:var(--muted)}
+.fiche .promo{background:var(--red);color:#fff;font-size:.68rem;font-weight:700;padding:2px 7px;border-radius:4px;vertical-align:middle;letter-spacing:.02em}
+.tag{display:inline-block;background:var(--green-bg);color:var(--green);font-size:.72rem;padding:2px 8px;border-radius:999px;margin-left:6px;font-weight:700;vertical-align:middle}
+.mini{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem}
+.mini a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+.sujet{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px 15px;margin-bottom:8px;box-shadow:var(--shadow)}
+.sujet b{font-size:.98rem}
+.sujet small{color:var(--muted);display:block;font-size:.84rem}
+.sujet .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sujet .btn{min-height:40px;padding:0 14px;font-size:.88rem;white-space:nowrap}
+.sujet .mini{margin:0}
+@media(max-width:600px){
+  .sujet{flex-direction:column;align-items:stretch}
+  .sujet .acts .btn{flex:1}
+}
+
+/* ---------- Listes par série ---------- */
+details.serie{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;box-shadow:var(--shadow);overflow:hidden}
+details.serie summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;font-family:Georgia,serif;font-size:1.05rem;cursor:pointer;list-style:none}
+details.serie summary::-webkit-details-marker{display:none}
+details.serie summary::after{content:"＋";font:700 1.1rem system-ui;color:var(--muted)}
+details.serie[open] summary::after{content:"－"}
+details.serie summary small{font:600 .82rem system-ui;color:var(--muted);margin-left:auto}
+details.serie .corps{padding:0 12px 12px;border-top:1px solid var(--line-2)}
+details.serie h4{margin:14px 0 6px;font-family:Georgia,serif;color:var(--ink-2);font-size:.95rem}
+.drow{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line-2);border-radius:var(--r-s);padding:11px 12px;margin-bottom:6px}
+.drow b{display:block;font-size:.95rem}
+.drow small{display:block;color:var(--muted);font-size:.82rem}
+.dbtn{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.dbtn .btn{min-height:38px;padding:0 12px;font-size:.84rem}
+@media(max-width:560px){.drow{flex-direction:column;align-items:stretch}.dbtn{justify-content:flex-start}.dbtn .btn{flex:1}}
+
+/* ---------- Blocs utilitaires ---------- */
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;gap:12px;justify-items:start;box-shadow:var(--shadow)}
+.tarif{font-weight:800;font-size:1.05rem}
+.rep{background:var(--green-bg);padding:10px 12px;border-left:4px solid var(--green);border-radius:var(--r-s);margin:10px 0}
+ol.steps{list-style:none;padding:0;display:grid;gap:12px;counter-reset:s}
+@media(min-width:720px){ol.steps{grid-template-columns:repeat(3,1fr)}}
+ol.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 52px;position:relative;box-shadow:var(--shadow)}
+ol.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--hi);color:var(--ink);display:grid;place-items:center;font:800 .85rem system-ui}
+ol.steps strong{display:block;font-family:Georgia,serif;font-size:1.02rem;margin-bottom:2px}
+ol.steps span{color:var(--muted);font-size:.9rem}
+details.fd{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin-bottom:8px;box-shadow:var(--shadow);overflow:hidden}
+details.fd summary{padding:14px 16px;font-weight:650;cursor:pointer;min-height:48px;display:flex;flex-direction:column;gap:2px;list-style:none}
+details.fd summary::-webkit-details-marker{display:none}
+details.fd summary small{font-weight:400;color:var(--muted);font-size:.84rem}
+details.fd .corps{padding:0 16px 16px}
+details.fd ul,details.fd ol{padding-left:20px;margin:6px 0}
+details.fd li{margin-bottom:5px}
+details.fd p{margin:6px 0;color:var(--ink)}
+
+.faq{padding:0}
+blockquote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--hi);border-radius:var(--r-s);padding:14px 16px;margin-bottom:10px}
+blockquote cite{display:block;margin-top:6px;color:var(--muted);font-size:.86rem;font-style:normal}
+
+/* ---------- Galerie fiches ---------- */
+.gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.gal a{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px;text-decoration:none;box-shadow:var(--shadow)}
+.gal b{display:block;font-family:Georgia,serif;font-size:.95rem;margin-bottom:2px}
+.gal small{display:block;color:var(--muted);margin-bottom:8px;font-size:.82rem}
+.gal img{border-radius:6px}
+
+/* ---------- Nouveautés ---------- */
+#nouveau{margin-top:22px;overflow:hidden}
+#nouveau h3{font-size:1.05rem;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.rail{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:2px 2px 8px;max-width:100%}
+.rail>.fiche{flex:0 0 250px;max-width:250px;scroll-snap-align:start}
+@media(min-width:760px){.rail>.fiche{flex-basis:290px;max-width:290px}}
+.rail:empty::before{content:"Chargement des nouveautés…";color:var(--muted);align-self:center;font-size:.9rem}
+
+/* ---------- Jeux ---------- */
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:340px}
+.mc{aspect-ratio:1;min-height:60px;font-size:1.7rem;border:0;background:var(--ink);color:#fff;border-radius:var(--r-s);cursor:pointer}
+.mc.open{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.mc.ok{background:var(--green-bg);color:var(--ink);border:1.5px solid var(--green)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+
+/* ---------- Pied de page ---------- */
+footer{margin-top:56px;background:var(--ink);color:#fff;padding:32px 0 96px;font-size:.92rem}
+footer .wrap{display:grid;gap:14px}
+footer p{opacity:.88;max-width:52em}
+footer a{color:var(--hi)}
+footer .btn{background:var(--hi);border-color:var(--hi);color:var(--ink)}
+footer .bas{font-size:.8rem;opacity:.7;border-top:1px solid rgba(255,255,255,.15);padding-top:14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+/* ---------- Flottants ---------- */
+.float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--green);border-color:var(--green);box-shadow:0 6px 20px rgba(15,123,75,.32)}
+.cartbtn{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--ink);border-color:var(--ink);box-shadow:0 6px 20px rgba(27,37,89,.3)}
+.cartbtn[hidden]{display:none}
+.promo{background:var(--hi);color:var(--ink);text-align:center;padding:9px 16px;font-weight:650;font-size:.9rem}
+.promo[hidden]{display:none}
+
+/* ---------- Dialogues ---------- */
+dialog{border:1px solid var(--line);border-radius:var(--r);padding:18px;max-width:92vw;width:470px;color:var(--ink);background:#fff}
+dialog::backdrop{background:rgba(27,37,89,.55)}
+dialog h2{font-size:1.2rem;margin-bottom:6px}
+dialog ul{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+dialog li{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line-2);padding-bottom:8px;font-size:.92rem}
+dialog li button{background:none;border:0;text-decoration:underline;color:var(--red);font:inherit;cursor:pointer;min-height:44px}
 #apercu{width:min(96vw,720px);height:90vh;max-width:none;padding:0}
 #apercu[open]{display:flex;flex-direction:column}
 .aph,.apf{display:flex;align-items:center;gap:8px;padding:10px 14px}
 .aph{justify-content:space-between;border-bottom:1px solid var(--line)}
 .aph b{font-family:Georgia,serif}
-.apf{border-top:1px solid var(--line);flex-wrap:wrap}
+.apf{border-top:1px solid var(--line);flex-wrap:wrap;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
 #apv{overflow:auto;flex:1;padding:8px}
-#apv canvas{display:block;margin:0 auto 8px;border:1px solid var(--line);background:#fff}
-details.serie{margin-bottom:10px}
-details.serie summary{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:Georgia,serif;font-size:1.1rem}
-details.serie summary small{font:400 .9rem system-ui;color:var(--muted)}
-details.serie .corps{padding:0 12px 12px}
-details.serie h4{margin:14px 0 6px;font-family:Georgia,serif;color:var(--ink)}
-.drow{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-left:5px solid var(--green);padding:10px 12px;margin-bottom:6px}
-.drow b{display:block}
-.drow small{display:block;color:var(--muted)}
-.dbtn{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.dbtn .btn{min-height:40px;padding:0 12px;font-size:.88rem}
-@media(max-width:560px){.drow{flex-direction:column;align-items:stretch}.dbtn{justify-content:flex-start}}
-#as-install{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:7;background:var(--ink);color:#fff;border:2px solid var(--hi);border-radius:8px;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-#as-install span{flex:1 1 180px}
-#as-install button{min-height:44px;padding:0 16px;border:0;border-radius:6px;font:700 .95rem system-ui,sans-serif;cursor:pointer;background:var(--hi);color:var(--ink)}
-#as-install button.no{background:none;color:#fff;text-decoration:underline;font-weight:400;padding:0 10px}
-#as-install button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#nlist{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;min-height:176px;padding-bottom:6px}
-#nlist .fiche{flex:0 0 min(78vw,280px);scroll-snap-align:start}
-#nlist:empty::before{content:"Chargement des nouveautés…";color:var(--muted);align-self:center}
-#fiches,#documents,#sequences,#jeux,#vedettes,#catalogue,#packs,#sujets,#fonctionnement,#faq{content-visibility:auto;contain-intrinsic-size:auto 640px}
-#hl{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FFD84D;color:#1B2559;font-weight:700;text-align:center;padding:8px 12px;font-size:.9rem}#hl[hidden]{display:none}
-#maj{position:fixed;left:0;right:0;bottom:0;z-index:51;background:#1B2559;color:#fff;text-align:center;padding:10px 12px;font-size:.95rem}#maj[hidden]{display:none}#maj button{margin-left:8px;background:#FFD84D;color:#1B2559;border:0;border-radius:6px;padding:6px 14px;font-weight:700}
+#apv canvas{display:block;margin:0 auto 8px;border:1px solid var(--line);border-radius:4px;background:#fff}
 
-.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
-@media(min-width:760px){.tools{grid-template-columns:repeat(3,1fr)}}
-.tool{display:flex;flex-direction:column;gap:2px;justify-content:center;min-height:68px;padding:10px 14px;background:var(--white);border:1px solid var(--line);border-left:5px solid var(--green);text-decoration:none}
-.tool b{font-family:Georgia,serif;font-size:1rem;line-height:1.25}
-.tool small{color:var(--muted);font-size:.85rem;line-height:1.3}
-.tool:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
-.rub{margin-top:52px;padding:10px 14px;background:var(--white);border:1px solid var(--line);border-left:6px solid var(--ink);color:var(--muted);font-size:.95rem}
-.rub b{display:block;font:700 1.25rem Georgia,serif;color:var(--ink)}
-.rub.rg{border-left-color:var(--green)}.rub.rp{border-left-color:var(--hi)}.rub.rj{border-left-color:var(--red)}
-section{padding:30px 0 8px}
-.hero .cta .btn{flex:1 1 150px}
-.facts{gap:6px 18px;font-size:.9rem}
-#jeux .fd .box{border:0;padding:0}
+/* ---------- Bandeaux ---------- */
+#as-install{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--ink);color:#fff;border:1.5px solid var(--hi);border-radius:var(--r);padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-weight:600;font-size:.9rem;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+#as-install span{flex:1 1 180px}
+#as-install button{min-height:44px;padding:0 16px;border:0;border-radius:var(--r-s);font:700 .92rem system-ui,sans-serif;cursor:pointer;background:var(--hi);color:var(--ink)}
+#as-install button.no{background:none;color:#fff;text-decoration:underline;font-weight:400;padding:0 10px}
+#hl{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--hi);color:var(--ink);font-weight:700;text-align:center;padding:8px 12px;font-size:.88rem}
+#hl[hidden]{display:none}
+#maj{position:fixed;left:0;right:0;bottom:0;z-index:51;background:var(--ink);color:#fff;text-align:center;padding:10px 12px;font-size:.94rem}
+#maj[hidden]{display:none}
+#maj button{margin-left:8px;background:var(--hi);color:var(--ink);border:0;border-radius:6px;padding:6px 14px;font-weight:700}
+
+/* visuels et détails des cartes produits */
+.fiche>img{width:100%;height:auto;max-height:190px;object-fit:cover;border-radius:8px;margin-bottom:4px;font-size:.7rem;color:var(--muted);border:1px solid var(--line-2)}
+.fiche .prix .promo{display:block;margin-top:6px;background:#FBE9E9;color:var(--red);font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:4px;text-align:left;letter-spacing:0}
+details.fd summary{position:relative;padding-right:44px}
+details.fd summary::after{content:"＋";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--muted);font:700 1rem system-ui}
+details.fd[open] summary::after{content:"－"}
+.faqlist details summary{display:block}
+
+/* FAQ */
+.faqlist{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.faqlist details{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.faqlist summary{padding:14px 44px 14px 16px;font-weight:650;cursor:pointer;position:relative;list-style:none}
+.faqlist summary::-webkit-details-marker{display:none}
+.faqlist summary::after{content:"＋";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:700}
+.faqlist details[open] summary::after{content:"－"}
+.faqlist p{padding:0 16px 14px;color:var(--muted);margin:0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Archive.Sujets","url":"https://lordgaithan76-afk.github.io/archive-sujets/","logo":"https://lordgaithan76-afk.github.io/archive-sujets/icon-512.png","areaServed":"CM","contactPoint":{"@type":"ContactPoint","telephone":"+237680498379","contactType":"customer support","availableLanguage":"fr"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment je reçois mon PDF ?","acceptedAnswer":{"@type":"Answer","text":"Quand le produit a un bouton « Payer maintenant », tu télécharges ton fichier juste après le paiement. Pour les commandes par WhatsApp, on t’envoie le fichier après avoir reçu ton paiement. Si le fichier ne s’ouvre pas, écris-nous : on t’aide."}},{"@type":"Question","name":"Les documents gratuits sont-ils vraiment gratuits ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les fiches, les cours, les exercices et les jeux sont gratuits, sans compte et sans inscription. Tu les télécharges directement."}},{"@type":"Question","name":"Quelles séries et quelles années ?","acceptedAnswer":{"@type":"Answer","text":"Surtout du Probatoire au BAC, séries A, C, D, F4BA, F4BE et TP. Le catalogue des sujets couvre aussi le BEPC, les séries GT et MHB, pour les années 2012 à 2026."}},{"@type":"Question","name":"Comment payer ?","acceptedAnswer":{"@type":"Answer","text":"Avec Orange Money ou MTN MoMo, depuis ton téléphone. Pour un produit avec le bouton « Payer maintenant », le paiement se fait sur une page dédiée. Sinon, on t’indique comment payer sur WhatsApp."}},{"@type":"Question","name":"Je ne trouve pas mon sujet.","acceptedAnswer":{"@type":"Answer","text":"Utilise le formulaire « Trouve ton sujet » : ta demande arrive sur WhatsApp et on te répond."}}]}]}</script>
 </head>
 <body>
 <noscript><p style="padding:12px 18px;background:#FFD84D;color:#1B2559;margin:0">Ce site a besoin de JavaScript pour afficher les documents. Activez-le, ou écrivez-nous sur WhatsApp au 680 49 83 79.</p></noscript>
+
 <header>
   <div class="wrap">
-    <a class="logo" href="#">Archive<b>.</b>Sujets</a>
-    <nav aria-label="Navigation">
-      <a href="#choix">Ma série</a>
-      <a href="fiches.html">Fiches</a>
-      <a href="#documents">Gratuit</a>
-      <a href="#vedettes">Recueils</a>
-      <a href="#faq">Questions</a>
+    <a class="logo" href="#" aria-label="Archive.Sujets, accueil"><span class="mark">AS</span><span class="nom">Archive<b>.</b>Sujets</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#gratuit">Gratuit</a>
+      <a href="#unite">À l'unité</a>
+      <a href="#recueils">Recueils &amp; guides</a>
+      <a href="#outils">Outils</a>
+      <a href="#faq">Aide</a>
     </nav>
-    <button class="btn share" type="button" data-share>Partager</button>
-    <a class="btn" data-wa="Bonjour, j'ai une question sur Archive.Sujets." href="#">WhatsApp</a>
+    <div class="actions">
+      <button class="btn share" type="button" data-share>Partager</button>
+      <a class="btn" data-wa="Bonjour, j'ai une question sur Archive.Sujets." href="#">WhatsApp</a>
+    </div>
   </div>
 </header>
 <div id="promo" class="promo" hidden></div>
@@ -198,89 +293,87 @@ section{padding:30px 0 8px}
 <main class="wrap">
 
   <div class="hero">
-    <div class="sheet">
-      <h1>Toutes tes années d'examen au même endroit.</h1>
-      <p class="lead">Fiches, cours, exercices et sujets gratuits pour chaque série, du Probatoire au BAC. Des recueils complets à petit prix, payables par Mobile Money.</p>
-      <div class="cta">
-        <a class="btn" href="#choix">Choisir ma série</a>
-        <a class="btn alt" href="#vedettes" style="background:var(--white)">Guides et recueils</a>
-      </div>
+    <p class="eyebrow">Probatoire &amp; BAC · Cameroun</p>
+    <h1>Toutes tes années d'examen, au même endroit.</h1>
+    <p class="lead">Fiches, cours, exercices et sujets d'examen pour ta série, du Probatoire au BAC. Tout ce qui est gratuit le reste : sans compte, sans inscription.</p>
+    <p class="compte" id="gstat"></p>
+    <div class="cta">
+      <a class="btn" href="#choix">Choisir ma série</a>
+      <a class="btn alt" href="#recueils">Voir les recueils</a>
     </div>
     <ul class="facts">
       <li>Gratuit, sans inscription</li>
-      <li>Du Probatoire au BAC</li>
-      <li>Séries A, C, D, F4BE, F4BA et TP</li>
+      <li>Probatoire et BAC</li>
+      <li>Séries A, C, D, F4BE, F4BA, TP</li>
     </ul>
   </div>
 
   <section id="choix">
-    <h2>Quelle est ta série ?</h2>
-    <p class="intro">Choisis ta série et ton examen : on te montre d'abord ce qui te concerne.</p>
-    <p id="gstat" style="font-weight:600"></p>
+    <div class="sec-head">
+      <h2>Quelle est ta série ?</h2>
+      <p>Choisis ta série et ton examen : le site te montre d'abord ce qui te concerne.</p>
+    </div>
     <div class="chips" id="schips" role="group" aria-label="Choisir ma série"></div>
     <div class="chips" id="echips" role="group" aria-label="Choisir mon examen"></div>
-    <p id="sinfo" aria-live="polite"></p>
+    <p id="sinfo" aria-live="polite" style="font-weight:600;margin:6px 0"></p>
     <p id="bl" class="intro" style="margin-top:6px"></p>
+  </section>
+
+  <section id="outils">
+    <div class="sec-head">
+      <h2>Tes outils de révision</h2>
+      <p>Tout ce qu'il faut pour réviser, en plus des documents.</p>
+    </div>
     <div class="tools">
-      <a class="tool" href="#documents"><b>📄 Sujets gratuits</b><small>Ta série, par matière</small></a>
-      <a class="tool" href="examen-blanc.html"><b>⏱ Examen blanc</b><small>Avec chronomètre</small></a>
+      <a class="tool" href="examen-blanc.html"><b>⏱ Examen blanc</b><small>Chronométré, comme le jour J</small></a>
       <a class="tool" href="plan-revision.html"><b>📅 Plan de révision</b><small>Jour après jour</small></a>
       <a class="tool" href="quiz.html"><b>🎯 Défi du jour</b><small>Une question par jour</small></a>
       <a class="tool" href="fiches.html"><b>📚 Fiches</b><small>Classées par série</small></a>
-      <a class="tool" href="filieres.html"><b>🛠 Filières techniques</b><small>CMA, MVPL, F3, F1, ACA, ACC, CG</small></a>
+      <a class="tool" href="filieres.html"><b>🛠 Filières techniques</b><small>CMA, MVPL, F3, F1, ACA…</small></a>
       <a class="tool" href="moteur-demande.html"><b>✍️ Sujet à la demande</b><small>Dès 500 FCFA</small></a>
+      <a class="tool" href="#gratuit"><b>📄 Sujets gratuits</b><small>Ta série, par matière</small></a>
+      <a class="tool" href="#unite"><b>🔎 Sujet à l'unité</b><small>Dès 200 FCFA</small></a>
     </div>
   </section>
 
-  <p class="rub rg"><b>Gratuit</b> Fiches, cours, exercices et sujets, sans inscription.</p>
-  <section id="nouveau">
-    <h2>Nouveautés gratuites</h2>
-    <p class="intro">Les derniers fichiers ajoutés, à télécharger gratuitement.</p>
-    <div class="grid" id="nlist"></div>
+  <section id="gratuit">
+    <div class="sec-head">
+      <h2>Documents gratuits</h2>
+      <p>Cours, exercices corrigés, évaluations et sujets, rangés par série puis par matière. Ouvre ta série, feuillette avec « Aperçu », télécharge sans payer.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Type de documents gratuits">
+      <button class="tab" type="button" role="tab" data-onglet="p-docs" aria-selected="true">Cours et documents</button>
+      <button class="tab" type="button" role="tab" data-onglet="p-seq" aria-selected="false">Sujets de séquences</button>
+    </div>
+
+    <div class="panneau" id="p-docs" role="tabpanel">
+      <div id="dlist"></div>
+      <p style="margin-top:16px"><button class="btn alt" id="notif" type="button">Préviens-moi des nouveaux documents (WhatsApp)</button></p>
+    </div>
+
+    <div class="panneau" id="p-seq" role="tabpanel" hidden>
+      <div id="qlist"></div>
+      <p class="intro" style="margin-top:12px">Tu as des sujets de séquences ? <a data-wa="Bonjour, j'ai des sujets de séquences à partager sur Archive.Sujets." href="#">Envoie-les-nous sur WhatsApp</a>.</p>
+    </div>
+
+    <div id="nouveau">
+      <h3>Ajoutés récemment</h3>
+      <div class="rail" id="nlist"></div>
+    </div>
+
+    <section id="gratuits" hidden style="padding-top:24px">
+      <h3 class="sous">Recueils offerts</h3>
+      <p class="intro">Quelques recueils F4 offerts, pour juger la qualité avant d'acheter.</p>
+      <div class="grid" id="ggrid"></div>
+    </section>
   </section>
 
-  <div id="flist" hidden></div>
-
-  <section id="documents">
-    <h2>Catalogue gratuit, classé par série</h2>
-    <p class="intro">Cours, exercices corrigés, évaluations et plans, à télécharger gratuitement. Ouvre ta série pour voir ses documents, rangés par matière. Touche « Aperçu » pour feuilleter avant de télécharger.</p>
-    <div id="dlist"></div>
-    <p style="margin-top:16px"><button class="btn alt" id="notif" type="button">Préviens-moi des nouveaux documents (WhatsApp)</button></p>
-    <p class="intro" style="margin-top:16px">Envie d'aller plus loin ? <a href="#vedettes">Découvre nos guides et recueils complets</a>, à prix abordable.</p>
-  </section>
-
-  <section id="sequences">
-    <h2>Sujets de séquences, classés par série</h2>
-    <p class="intro">Des sujets d'évaluations et de séquences d'établissements, pour t'entraîner tout au long de l'année. Ouvre ta série pour les voir.</p>
-    <div id="qlist"></div>
-    <p class="intro" style="margin-top:12px">Tu as des sujets de séquences ? <a data-wa="Bonjour, j'ai des sujets de séquences à partager sur Archive.Sujets." href="#">Envoie-les-nous sur WhatsApp</a>.</p>
-  </section>
-
-  <section id="gratuits" hidden>
-    <h2>Télécharge gratuitement</h2>
-    <p class="intro">Quelques recueils F4 offerts, pour que tu juges la qualité avant d'acheter.</p>
-    <div class="grid" id="ggrid"></div>
-  </section>
-
-  <p class="rub rp"><b>À petit prix</b> Guides, recueils et sujets à l'unité, payables par Mobile Money.</p>
-  <section id="vedettes" class="vedettes">
-    <h2>Les grands recueils F4BA et F4BE</h2>
-    <p class="intro">Tous les sujets d'examen de la 1ère et de la Terminale, de 2010 à 2026, et leurs corrigés. Une préparation complète à un prix abordable.</p>
-    <div class="grid" id="vgrid"></div>
-  </section>
-
-  <section id="catalogue">
-    <h2>Guides et recueils</h2>
-    <p class="intro">Les guides du nouveau programme de l'Office du Baccalauréat du Cameroun (OBC) pour le Probatoire et le BAC, et les recueils pour la 1ère F4BE et F4BA.</p>
-    <div class="chips" id="niv" role="group" aria-label="Filtrer par niveau"></div>
-    <div class="chips" id="chips" role="group" aria-label="Filtrer par filière"></div>
-    <div class="grid" id="grid" aria-live="polite"></div>
-    <p id="bl2" class="intro" style="margin-top:10px"></p>
-  </section>
-
-  <section id="sujets">
-    <h2>Sujets à l'unité</h2>
-    <p class="intro">Tu cherches un sujet précis ? Retrouve-le par classe, série, matière et année, à partir de 200 FCFA. Les sujets gratuits apparaissent en premier.</p>
+  <section id="unite">
+    <div class="sec-head">
+      <h2>Sujets à l'unité</h2>
+      <p>Un sujet précis, une année précise ? Trouve-le par classe, série, matière et année. À partir de 200 FCFA, payé par Mobile Money, téléchargé tout de suite.</p>
+    </div>
     <div class="chips" id="acces" role="group" aria-label="Type de sujets"></div>
     <div class="find" style="margin-bottom:14px">
       <label>Classe<select id="sc"></select></label>
@@ -289,109 +382,147 @@ section{padding:30px 0 8px}
       <label>Année<select id="sy"></select></label>
     </div>
     <div id="sres" aria-live="polite"></div>
-      <details class="fd" id="trouver"><summary>Trouve ton sujet<small>Demande-le sur WhatsApp, on te répond avec le sujet et son prix</small></summary><div class="corps"><div class="find">
-      <label>Série
-        <select id="s"><option value="">Choisis</option><option>3ème (BEPC)</option><option>A</option><option>C</option><option>D</option><option>E</option><option>TI</option><option>F4BA</option><option>F4BE</option><option>TP</option><option>F1</option><option>F3</option><option>ACA</option><option>ACC</option><option>CG</option><option>CMA</option><option>MVPL</option><option>GT</option><option>MHB</option><option>ESF</option><option>IH</option><option>CH-TI</option></select>
-      </label>
-      <label>Niveau
-        <select id="n"><option value="">Choisis</option><option>Terminale</option><option>1ère</option><option>2nde</option><option>3ème</option></select>
-      </label>
-      <label>Année
-        <select id="a"></select>
-      </label>
-      <label>Matière
-        <input id="m" placeholder="Ex. Mathématiques">
-      </label>
-      <button class="btn" id="go" type="button">Demander sur WhatsApp</button>
-    </div></div></details>
+
+    <section id="packs" style="padding-top:24px">
+      <h3 class="sous">Prends-en plusieurs, paie moins cher</h3>
+      <div class="box">
+        <div class="chips" id="packchips" role="group" aria-label="Taille du pack" style="margin:0"></div>
+        <p class="tarif" id="packinfo" aria-live="polite"></p>
+        <button class="btn" id="packgo" type="button">Demander ce pack sur WhatsApp</button>
+      </div>
+    </section>
+
+    <details class="fd" id="trouver" style="margin-top:18px">
+      <summary>Tu ne trouves pas ton sujet ?<small>Demande-le sur WhatsApp, on te répond avec le sujet et son prix</small></summary>
+      <div class="corps">
+        <div class="find">
+          <label>Série
+            <select id="s"><option value="">Choisis</option><option>3ème (BEPC)</option><option>A</option><option>C</option><option>D</option><option>E</option><option>TI</option><option>F4BA</option><option>F4BE</option><option>TP</option><option>F1</option><option>F3</option><option>ACA</option><option>ACC</option><option>CG</option><option>CMA</option><option>MVPL</option><option>GT</option><option>MHB</option><option>ESF</option><option>IH</option><option>CH-TI</option></select>
+          </label>
+          <label>Niveau
+            <select id="n"><option value="">Choisis</option><option>Terminale</option><option>1ère</option><option>2nde</option><option>3ème</option></select>
+          </label>
+          <label>Année
+            <select id="a"></select>
+          </label>
+          <label>Matière
+            <input id="m" placeholder="Ex. Mathématiques">
+          </label>
+          <button class="btn" id="go" type="button">Demander sur WhatsApp</button>
+        </div>
+      </div>
+    </details>
   </section>
-  <section id="packs">
-    <h2>Packs de sujets</h2>
-    <p class="intro">Plus tu prends de sujets, moins chacun coûte. Choisis ton pack, puis dis-nous tes matières sur WhatsApp.</p>
-    <div class="box">
-      <div class="chips" id="packchips" role="group" aria-label="Taille du pack"></div>
-      <p class="tarif" id="packinfo" aria-live="polite"></p>
-      <button class="btn" id="packgo" type="button">Demander ce pack sur WhatsApp</button>
+
+  <section id="recueils">
+    <div class="sec-head">
+      <h2>Recueils et guides</h2>
+      <p>Pour réviser sur papier, ou tout au long de l'année : les grands recueils d'annales et les guides du nouveau programme OBC. Paiement Mobile Money, fichier envoyé après confirmation.</p>
     </div>
+
+    <h3 class="sous">Les grands recueils F4</h3>
+    <div class="grid" id="vgrid"></div>
+
+    <h3 class="sous">Guides et recueils par série</h3>
+    <div class="chips" id="niv" role="group" aria-label="Filtrer par niveau"></div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrer par filière"></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p id="bl2" class="intro" style="margin-top:10px"></p>
   </section>
 
   <section id="fonctionnement">
-    <h2>Trois étapes, un PDF entre les mains</h2>
+    <div class="sec-head">
+      <h2>Trois étapes, un PDF entre les mains</h2>
+    </div>
     <ol class="steps">
-      <li><strong>Choisis ta filière</strong>Parcours le catalogue ou demande ton sujet par série, matière et année.</li>
-      <li><strong>Paie en Mobile Money</strong>Orange Money ou MTN MoMo, directement depuis ton téléphone.</li>
-      <li><strong>Télécharge le PDF</strong>Le fichier est disponible tout de suite, avec le corrigé si tu l'as choisi.</li>
+      <li><strong>Choisis</strong><span>Ton document gratuit, ou le sujet précis que tu cherches.</span></li>
+      <li><strong>Paie si besoin</strong><span>Orange Money ou MTN MoMo, depuis ton téléphone, en 30 secondes.</span></li>
+      <li><strong>Télécharge</strong><span>Le PDF s'ouvre tout de suite, avec le corrigé si tu l'as choisi.</span></li>
     </ol>
   </section>
 
   <section id="avis" hidden>
-    <h2>Ce que disent les élèves</h2>
+    <div class="sec-head"><h2>Ce que disent les élèves</h2></div>
     <div id="avislist"></div>
   </section>
 
-  <p class="rub rj"><b>Jeux</b> Pour réviser autrement.</p>
   <section id="jeux">
-    <h2>Jeux et conseils</h2>
-    <p class="intro">Pour réviser en t'amusant, ou souffler entre deux séances.</p>
+    <div class="sec-head">
+      <h2>Réviser autrement</h2>
+      <p>Quatre minutes entre deux exercices, pour vérifier ce qui reste.</p>
+    </div>
     <details class="fd" id="conseils"><summary>Réviser avec les anciens sujets<small>3 conseils simples</small></summary><div class="corps"><ul><li><b>Fais un sujet en conditions réelles.</b> Chronomètre-toi, travaille sans cours ni téléphone, puis corrige seulement à la fin.</li><li><b>Classe tes erreurs par chapitre.</b> Après chaque correction, note le chapitre concerné. Tu vois vite où tu perds des points.</li><li><b>Reviens sur les chapitres qui bloquent.</b> Refais les exercices ratés une semaine plus tard, puis cherche la même notion dans d'autres années.</li></ul></div></details>
     <details class="fd" id="revision"><summary>Jeu de révision : le terrassement<small>10 questions tirées au hasard</small></summary><div class="corps">
-    <div class="box" id="qrbox"></div>
-    <p style="margin-top:12px"><a class="btn alt" href="qcm-batiments-terrassement.pdf" download>Télécharger la version PDF (questions et réponses)</a></p>
-    </div></details>
-    <details class="fd" id="detente"><summary>Jeu de mémoire<small>Retrouve les paires en un minimum de coups</small></summary><div class="corps">
-    <div class="box">
-      <div class="mem" id="mem"></div>
-      <p id="meminfo" aria-live="polite"></p>
-      <button class="btn alt" id="memreset" type="button">Rejouer</button>
-    </div>
+      <div class="box" id="qrbox"></div>
+      <p style="margin-top:12px"><a class="btn alt" href="qcm-batiments-terrassement.pdf" download>Télécharger la version PDF</a></p>
     </div></details>
     <details class="fd" id="jeu"><summary>Mini-quiz : métré et topographie<small>5 questions pour tester tes réflexes</small></summary><div class="corps">
-    <div class="box" id="qbox"></div>
+      <div class="box" id="qbox"></div>
+    </div></details>
+    <details class="fd" id="detente"><summary>Jeu de mémoire<small>Retrouve les paires en un minimum de coups</small></summary><div class="corps">
+      <div class="box">
+        <div class="mem" id="mem"></div>
+        <p id="meminfo" aria-live="polite"></p>
+        <button class="btn alt" id="memreset" type="button">Rejouer</button>
+      </div>
     </div></details>
   </section>
+
   <section id="faq">
-    <h2>Questions fréquentes</h2>
-    <details><summary>Comment je reçois mon PDF ?</summary><p>Quand le produit a un bouton « Payer maintenant », tu télécharges ton fichier juste après le paiement. Pour les commandes par WhatsApp, on t'envoie le fichier après avoir reçu ton paiement. Si le fichier ne s'ouvre pas, écris-nous : on t'aide.</p></details>
-    <details><summary>Les documents gratuits sont-ils vraiment gratuits ?</summary><p>Oui. Les fiches, les cours, les exercices et les jeux sont gratuits, sans compte et sans inscription. Tu les télécharges directement.</p></details>
-    <details><summary>Quelles séries et quelles années ?</summary><p>Surtout du Probatoire au BAC, séries A, C, D, F4BA, F4BE et TP. Le catalogue des sujets couvre aussi le BEPC, les séries GT et MHB, pour les années 2012 à 2026.</p></details>
-    <details><summary>Comment payer ?</summary><p>Avec Orange Money ou MTN MoMo, depuis ton téléphone. Pour un produit avec le bouton « Payer maintenant », le paiement se fait sur une page dédiée. Sinon, on t'indique comment payer sur WhatsApp.</p></details>
-    <details><summary>Je ne trouve pas mon sujet.</summary><p>Utilise le formulaire « Trouve ton sujet » : ta demande arrive sur WhatsApp et on te répond.</p></details>
+    <div class="sec-head">
+      <h2>Questions fréquentes</h2>
+    </div>
+    <ol class="faqlist">
+      <li><details><summary>Comment je reçois mon PDF ?</summary><p>Quand le produit a un bouton « Payer », tu télécharges ton fichier juste après le paiement. Pour les commandes par WhatsApp, on t'envoie le fichier après avoir reçu ton paiement. Si le fichier ne s'ouvre pas, écris-nous : on t'aide.</p></details></li>
+      <li><details><summary>Les documents gratuits sont-ils vraiment gratuits ?</summary><p>Oui. Les fiches, les cours, les exercices et les jeux sont gratuits, sans compte et sans inscription. Tu les télécharges directement.</p></details></li>
+      <li><details><summary>Quelles séries et quelles années ?</summary><p>Surtout du Probatoire au BAC, séries A, C, D, F4BA, F4BE et TP. Le catalogue couvre aussi le BEPC et les séries GT et MHB, pour les années 2012 à 2026.</p></details></li>
+      <li><details><summary>Comment payer ?</summary><p>Avec Orange Money ou MTN MoMo, depuis ton téléphone. Pour un produit avec le bouton « Payer », le paiement se fait sur une page dédiée, et le fichier s'ouvre tout de suite. Sinon, on t'indique comment payer sur WhatsApp.</p></details></li>
+      <li><details><summary>Je ne trouve pas mon sujet.</summary><p>Utilise le formulaire « Tu ne trouves pas ton sujet ? » plus haut : ta demande arrive sur WhatsApp et on te répond.</p></details></li>
+    </ol>
   </section>
 
+  <div id="flist" hidden></div>
 </main>
 
 <footer>
   <div class="wrap">
-    <div id="admin" hidden style="background:#fff;color:#1B2559;padding:12px;margin-bottom:14px"><b>Diagnostic du site</b><ul id="alist"></ul></div>
-    <p>Archive.Sujets, Cameroun. Notre but : aider les élèves à réussir, année après année, avec des ressources gratuites et des prix abordables.</p>
+    <p><strong>Archive.Sujets</strong> — Cameroun. Aider les élèves à réussir, année après année, avec des ressources gratuites et des prix abordables.</p>
     <p><button class="btn" type="button" data-share>Partager le site avec un camarade</button></p>
-    <p id="instp" hidden><button class="btn" type="button" id="instbtn">Installer l’application sur mon téléphone</button></p>
-    <p style="font-size:.8rem;opacity:.8">© 2026 Archive.Sujets · Cameroun</p>
-    <p style="font-size:.8rem"><a href="mentions-legales.html" style="color:inherit">Mentions légales et confidentialité</a></p>
-    <p style="font-size:.85rem">Les documents gratuits sont partagés à titre pédagogique. Vous êtes l'auteur d'un document et vous souhaitez qu'il soit retiré ou que votre nom soit cité ? <a data-wa="Bonjour, je suis l'auteur d'un document publié sur Archive.Sujets." href="#">Écrivez-nous sur WhatsApp</a>.</p>
-    <p>Une question ou un PDF à récupérer après achat ? <a data-wa="Bonjour, j'ai besoin d'aide pour mon PDF." href="#">Écris-nous sur WhatsApp</a>.</p>
+    <p id="instp" hidden><button class="btn" type="button" id="instbtn">Installer l'application sur mon téléphone</button></p>
+    <p>Les documents gratuits sont partagés à titre pédagogique. Tu es l'auteur d'un document et tu veux qu'il soit retiré ou que ton nom soit cité ? <a data-wa="Bonjour, je suis l'auteur d'un document publié sur Archive.Sujets." href="#">Écris-nous sur WhatsApp</a>.</p>
+    <p>Une question, ou un PDF à récupérer après achat ? <a data-wa="Bonjour, j'ai besoin d'aide pour mon PDF." href="#">Écris-nous sur WhatsApp</a>.</p>
+    <div id="admin" hidden style="background:#fff;color:#1B2559;padding:12px;border-radius:8px"><b>Diagnostic du site</b><ul id="alist"></ul></div>
+    <div class="bas">
+      <span>© 2026 Archive.Sujets · Cameroun</span>
+      <a href="mentions-legales.html">Mentions légales et confidentialité</a>
+    </div>
   </div>
 </footer>
+
 <button class="btn cartbtn" id="cartbtn" type="button" hidden></button>
+<a class="btn float" data-wa="Bonjour, j'ai une question sur Archive.Sujets." href="#" aria-label="Écrire sur WhatsApp">WhatsApp</a>
+
 <dialog id="apercu" aria-label="Aperçu du document">
   <div class="aph"><b id="apt"></b><button class="btn alt" type="button" onclick="document.getElementById('apercu').close()">Fermer</button></div>
   <div id="apv"></div>
   <div class="apf"><button class="btn alt" id="apmore" type="button" hidden></button><a class="btn" id="apdl" href="#" download>Télécharger le PDF</a></div>
 </dialog>
+
 <dialog id="cart" aria-label="Panier">
   <h2>Ton panier</h2>
-  <p style="font-size:.92rem;color:var(--muted)">Tu envoies ta commande sur WhatsApp. On te dit comment payer (Orange Money ou MTN MoMo), puis on t'envoie ton fichier. Pour un produit avec « Payer en ligne », tu peux aussi payer directement.</p>
+  <p style="font-size:.9rem;color:var(--muted)">Tu envoies ta commande sur WhatsApp. On te dit comment payer (Orange Money ou MTN MoMo), puis on t'envoie ton fichier. Pour un produit avec « Payer en ligne », tu peux aussi payer directement.</p>
   <ul id="items"></ul>
   <p class="tarif" id="total"></p>
   <div class="cta" style="margin-top:12px"><a class="btn" id="order" href="#" target="_blank" rel="noopener">Commander sur WhatsApp</a><button class="btn alt" type="button" onclick="document.getElementById('cart').close()">Continuer mes achats</button></div>
 </dialog>
-<a class="btn float" data-wa="Bonjour, j'ai une question sur Archive.Sujets." href="#" aria-label="Écrire sur WhatsApp">WhatsApp</a>
 
 <script src="bientot.js"></script>
-<script src="sujets.js"></script><script src="sujets-ajouts.js"></script>
+<script src="sujets.js"></script>
+<script src="sujets-ajouts.js"></script>
 <script src="filieres-data.js"></script>
 <script src="matieres-bientot.js"></script>
 <script src="apercus-payants.js"></script>
+
 <script>
 /* Pour ajouter un lien de paiement à un produit, remplis son champ pay avec l'adresse de paiement. */
 const WA="237680498379";
@@ -504,7 +635,7 @@ function drawS(){
   if(!L.length){sres.innerHTML='<p class="intro">Aucun sujet pour cette sélection. Écris-nous sur WhatsApp, on te répond.</p>';return}
   sres.innerHTML=L.slice(0,lim).map(x=>{
     const g=x.acces==="gratuit",nom=x.titre||(x.matiere+" "+(x.annee||"")),t=nom+", "+x.classe+(x.serie?" "+SERS(x):"");
-    return '<div class="sujet"><div><b>'+nom+'</b>'+(g?'<span class="tag">Gratuit</span>':'<span class="tag" style="background:var(--ink)">'+fcfa(PRIX_SUJET)+' par sujet</span>')+'<small>'+x.classe+(x.serie?', série '+SERS(x):'')+(x.detail&&!x.titre?' · '+x.detail:'')+'</small></div>'+(g?'<span class="acts"><button class="btn alt" type="button" data-ap="'+x.lien.replace(/"/g,"&quot;")+'" data-t="'+t.replace(/"/g,"&quot;")+'">Aperçu</button><a class="btn" href="'+encU(x.lien)+'" download>Télécharger</a></span>':'<a class="btn alt" href="'+wa("Bonjour, je veux le sujet : "+t)+'" target="_blank" rel="noopener">Obtenir</a>')+'</div>';
+    return '<div class="sujet"><div><b>'+nom+'</b>'+(g?'<span class="tag">Gratuit</span>':'<span class="tag" style="background:var(--ink)">'+fcfa(x.prix||PRIX_SUJET)+' par sujet</span>')+'<small>'+x.classe+(x.serie?', série '+SERS(x):'')+(x.detail&&!x.titre?' · '+x.detail:'')+'</small></div>'+(g?'<span class="acts"><button class="btn alt" type="button" data-ap="'+x.lien.replace(/"/g,"&quot;")+'" data-t="'+t.replace(/"/g,"&quot;")+'">Aperçu</button><a class="btn" href="'+encU(x.lien)+'" download>Télécharger</a></span>':'<span class="acts">'+(x.id?'<a class="btn" href="achat.html?id='+encodeURIComponent(x.id)+'">Payer '+fcfa(x.prix||PRIX_SUJET)+'</a>':'<a class="btn alt" href="'+wa("Bonjour, je veux le sujet : "+t)+'" target="_blank" rel="noopener">Demander</a>')+'<a class="mini" href="'+wa("Bonjour, je veux le sujet : "+t)+'" target="_blank" rel="noopener">Une question ?</a></span>')+'</div>';
   }).join("")+(L.length>lim?'<button class="btn alt" type="button" onclick="lim+=10;drawS()">Voir plus ('+(L.length-lim)+')</button>':'');
 }
 setAc(AC[0]);
@@ -923,7 +1054,7 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
 <script>(function(){var b=document.getElementById("hl"),m=function(){b.hidden=navigator.onLine};addEventListener("online",m);addEventListener("offline",m);m()})()</script>
 <div id="maj" role="status" hidden>Nouvelle version disponible.<button type="button" id="majb">Actualiser</button></div>
 <script>(function(){
-  var LOCAL=45,b=document.getElementById("maj");
+  var LOCAL=52,b=document.getElementById("maj");
   var verifier=function(){if(!navigator.onLine)return;
     fetch("version.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.v>LOCAL)b.hidden=false}).catch(function(){})};
   document.getElementById("majb").onclick=function(){
@@ -967,13 +1098,15 @@ window.addEventListener("DOMContentLoaded",function(){
         if(p.ancien_prix)msg+=" au lieu de "+Number(p.ancien_prix).toLocaleString("fr-FR")+" FCFA";
         if(p.pages)msg+=", "+p.pages+" pages";
         msg+=". Les corrigés détaillés sont disponibles sur commande dès 2 mois avant l'examen.";
-        var cmd=document.createElement("a");cmd.className="btn alt";cmd.href=waTexte(msg);
-        cmd.target="_blank";cmd.rel="noopener";cmd.textContent="Commander sur WhatsApp";art.appendChild(cmd);
+        var cmd=document.createElement("a");cmd.className="btn";cmd.href="achat.html?id="+encodeURIComponent(p.id);
+        cmd.textContent="Payer "+Number(p.prix).toLocaleString("fr-FR")+" FCFA";art.appendChild(cmd);
+        var aide=document.createElement("a");aide.className="mini";aide.href=waTexte(msg);
+        aide.target="_blank";aide.rel="noopener";aide.textContent="Une question ? WhatsApp";art.appendChild(aide);
         grille.insertBefore(art,grille.firstChild);
         function tick(){
           var rest=new Date(p.promo_fin).getTime()-Date.now();
           compte.textContent=duree(rest);
-          if(rest<=0){badge.hidden=true;cmd.textContent="Demander le prix actuel";cmd.style.opacity=".65"}
+          if(rest<=0){badge.hidden=true;cmd.href=waTexte(msg);cmd.textContent="Demander le prix actuel";cmd.style.opacity=".65"}
         }
         tick();setInterval(tick,1000);
       });
@@ -987,6 +1120,15 @@ window.addEventListener("DOMContentLoaded",function(){
   }
   var v=document.getElementById("vgrid");
   if(v&&v.parentNode){var a=document.createElement("a");a.href="admin-produits.html";a.textContent="Gérer les produits payants (sans code)";a.className="btn alt";a.style.cssText="margin:10px 0;display:inline-block";v.parentNode.insertBefore(a,v.nextSibling)}
+});
+</script>
+
+<script>
+document.querySelectorAll("[data-onglet]").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("[data-onglet]").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});
+    document.querySelectorAll(".panneau").forEach(function(p){p.hidden=p.id!==b.dataset.onglet});
+  });
 });
 </script>
 </body>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr-CM">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acheter un sujet — Archive.Sujets</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--fond:#f2f1ee;--encre:#23231f;--rouge:#7a1f1a;--rouge2:#a8322b;--carte:#fff;--bord:#ddd7cf;--ok:#1f6b3a;--warn:#8a5a00;--muted:#6b675f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+header{background:var(--rouge);color:#fff;padding:16px}
+header .marque{font-weight:800;letter-spacing:.2px;font-size:1.05rem}
+header a{color:#fff;opacity:.85;font-size:.85rem;text-decoration:none}
+main{max-width:560px;margin:0 auto;padding:16px 14px 48px}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:16px;margin:0 0 14px}
+h1{font-size:1.2rem;margin:0 0 6px;line-height:1.35}
+.meta{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+.prix{font-size:1.7rem;font-weight:800;color:var(--rouge);margin:6px 0 2px}
+.prix small{font-size:.8rem;font-weight:600;color:var(--muted)}
+label{display:block;font-size:.85rem;font-weight:700;margin:14px 0 6px}
+input{width:100%;padding:13px 12px;border:1.5px solid var(--bord);border-radius:10px;font:inherit;background:#fff}
+input:focus{outline:2px solid var(--rouge2);border-color:var(--rouge2)}
+button,.btn{display:inline-block;width:100%;border:0;border-radius:10px;background:var(--rouge);color:#fff;padding:14px 16px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;text-align:center;margin-top:12px}
+button:disabled{opacity:.55;cursor:not-allowed}
+.btn.alt{background:#fff;color:var(--rouge);border:1.5px solid var(--rouge)}
+.btn.wa{background:#1f6b3a}
+.aide{font-size:.83rem;color:var(--muted);margin:8px 0 0}
+.etape{display:none}
+.etape.on{display:block}
+.spinner{width:26px;height:26px;border:3px solid #e6e0d6;border-top-color:var(--rouge);border-radius:50%;animation:t 1s linear infinite;margin:10px auto}
+@keyframes t{to{transform:rotate(360deg)}}
+.centre{text-align:center}
+.ok{color:var(--ok);font-weight:800;font-size:1.05rem}
+.erreur{background:#fdecea;border-left:4px solid var(--rouge2);padding:10px 12px;border-radius:8px;font-size:.9rem;margin-top:12px;display:none}
+.erreur.on{display:block}
+.puce{display:inline-block;font-size:.75rem;background:#f0e6e3;color:var(--rouge2);border-radius:999px;padding:3px 9px;margin:0 4px 4px 0}
+footer{max-width:560px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:var(--muted)}
+ul{font-size:.87rem;color:var(--muted);padding-left:18px;margin:8px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="marque">Archive.Sujets</div>
+  <a href="index.html">← Retour au site</a>
+</header>
+
+<main>
+  <section class="carte" id="fiche">
+    <h1 id="titre">Chargement…</h1>
+    <p class="meta" id="meta"></p>
+    <p class="prix" id="prix"></p>
+    <p class="aide">Paiement par MTN Mobile Money ou Orange Money. Aucun compte à créer : ton fichier s'ouvre juste après le paiement.</p>
+
+    <!-- Étape 1 : numéro -->
+    <div class="etape on" id="e1">
+      <label for="tel">Ton numéro Mobile Money</label>
+      <input id="tel" type="tel" inputmode="numeric" autocomplete="tel" placeholder="6XX XX XX XX" maxlength="17">
+      <button id="payer" type="button">Payer <span id="montant"></span></button>
+      <p class="aide">Tu recevras une demande de paiement sur ton téléphone : saisis ton code secret pour confirmer.</p>
+    </div>
+
+    <!-- Étape 2 : attente -->
+    <div class="etape" id="e2">
+      <div class="spinner" aria-hidden="true"></div>
+      <p class="centre" style="margin:4px 0 0"><strong>Valide la demande sur ton téléphone</strong></p>
+      <p class="aide centre" id="attente">On attend la confirmation…</p>
+      <button class="btn alt" type="button" id="annuler">Annuler</button>
+    </div>
+
+    <!-- Étape 3 : livré -->
+    <div class="etape" id="e3">
+      <p class="centre ok">Paiement reçu ✓</p>
+      <p class="centre" style="font-size:.9rem;margin:6px 0 0">Ton fichier est prêt.</p>
+      <a class="btn" id="telecharger" href="#" download>📄 Télécharger mon fichier</a>
+      <a class="btn wa" id="secours" href="#" target="_blank" rel="noopener">Recevoir aussi sur WhatsApp</a>
+      <p class="aide">Ce lien reste valable 3 jours, depuis cet appareil. Note ta référence : <strong id="ref">—</strong></p>
+    </div>
+
+    <div class="erreur" id="erreur"></div>
+  </section>
+
+  <section class="carte">
+    <strong style="font-size:.92rem">Ce que tu reçois</strong>
+    <ul>
+      <li>Le fichier PDF complet, sans filigrane sur le contenu.</li>
+      <li>Téléchargement immédiat, 24 h/24, sans attendre une réponse sur WhatsApp.</li>
+      <li>En cas de souci : le bouton WhatsApp ci-dessus, on règle ça.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Paiement traité par CamPay (MTN MoMo · Orange Money). Prix en FCFA, TVA incluse.
+  En payant, tu acceptes l'usage personnel du document.
+</footer>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const id = new URLSearchParams(location.search).get("id") || "";
+const WA = "237680498379";
+const fcfa = (n) => Number(n).toLocaleString("fr-FR") + " FCFA";
+let produit = null, ref = "", minuteur = null, essais = 0;
+
+function erreur(msg) {
+  $("erreur").textContent = msg;
+  $("erreur").classList.add("on");
+}
+function etape(n) {
+  ["e1", "e2", "e3"].forEach((e, i) => $(e).classList.toggle("on", i === n - 1));
+}
+
+async function charger() {
+  if (!id) { erreur("Produit manquant. Reviens à la liste et clique sur « Payer »."); return; }
+  try {
+    const r = await fetch("/api/article?id=" + encodeURIComponent(id));
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.erreur || "Produit introuvable");
+    produit = j;
+    document.title = "Acheter — " + j.titre;
+    $("titre").textContent = j.titre;
+    $("meta").textContent = [j.matiere, j.classe, j.type].filter(Boolean).join(" · ");
+    $("prix").innerHTML = fcfa(j.prix) + " <small>paiement unique</small>";
+    $("montant").textContent = fcfa(j.prix);
+    if (!j.disponible) erreur("Ce fichier est en préparation. Écris-nous sur WhatsApp, on te l'envoie à la main.");
+  } catch (e) {
+    erreur(String(e.message || e));
+  }
+}
+
+async function payer() {
+  $("erreur").classList.remove("on");
+  const tel = $("tel").value.replace(/[^\d+]/g, "");
+  if (!/^(\+?237)?6\d{8}$/.test(tel.replace(/\s/g, ""))) {
+    erreur("Numéro invalide : entre les 9 chiffres, par exemple 6 7X XX XX XX.");
+    return;
+  }
+  $("payer").disabled = true;
+  $("payer").textContent = "Envoi de la demande…";
+  try {
+    const r = await fetch("/api/payer", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, tel }),
+    });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.erreur + (j.detail ? " (" + j.detail + ")" : ""));
+    ref = j.ref;
+    etape(2);
+    $("attente").textContent = "Demande envoyée. Saisis ton code secret sur ton téléphone.";
+    essais = 0;
+    minuteur = setInterval(suivre, 3000);
+  } catch (e) {
+    erreur("Le paiement n'a pas démarré : " + String(e.message || e));
+    $("payer").disabled = false;
+    $("payer").innerHTML = 'Payer <span id="montant">' + (produit ? fcfa(produit.prix) : "") + "</span>";
+  }
+}
+
+async function suivre() {
+  essais++;
+  if (essais > 60) {
+    clearInterval(minuteur);
+    etape(1);
+    $("payer").disabled = false;
+    $("payer").innerHTML = 'Payer <span id="montant">' + (produit ? fcfa(produit.prix) : "") + "</span>";
+    erreur("Pas de confirmation après 3 minutes. Vérifie ton solde, puis réessaie ou écris-nous sur WhatsApp.");
+    return;
+  }
+  $("attente").textContent = "On attend la confirmation… (" + essais * 3 + " s)";
+  try {
+    const r = await fetch("/api/verifier?ref=" + encodeURIComponent(ref) + "&id=" + encodeURIComponent(id));
+    const j = await r.json();
+    if (j.paye && j.lien) {
+      clearInterval(minuteur);
+      $("telecharger").href = j.lien;
+      $("ref").textContent = ref;
+      $("secours").href =
+        "https://wa.me/" + WA + "?text=" +
+        encodeURIComponent("Bonjour, je viens de payer " + fcfa(produit.prix) + " — référence " + ref + " — " + produit.titre);
+      etape(3);
+      return;
+    }
+    if (j.statut === "FAILED" || j.statut === "CANCELLED") {
+      clearInterval(minuteur);
+      etape(1);
+      $("payer").disabled = false;
+      erreur("Paiement refusé ou annulé. Vérifie ton solde ou ton code, puis réessaie.");
+    }
+  } catch (_) { /* on réessaie au prochain tour */ }
+}
+
+$("payer").addEventListener("click", payer);
+$("tel").addEventListener("keydown", (e) => { if (e.key === "Enter") payer(); });
+$("annuler").addEventListener("click", () => {
+  clearInterval(minuteur);
+  etape(1);
+  $("payer").disabled = false;
+  $("payer").innerHTML = 'Payer <span id="montant">' + (produit ? fcfa(produit.prix) : "") + "</span>";
+});
+charger();
+</script>
+</body>
+</html>

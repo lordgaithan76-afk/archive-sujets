@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://lordgaithan76-afk.github.io/archive-sujets/sitemap.xml
+Sitemap: https://archive-sujets.vercel.app/sitemap.xml
