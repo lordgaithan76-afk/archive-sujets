@@ -1878,6 +1878,27 @@
    "acces": "gratuit"
   },
   {
+   "f": "F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2003.pdf_.pdf",
+   "t": "F4BA F4TP PROBATOIRE mecanique appliquee Epreuve 2003 pdf",
+   "m": "Mécanique appliquée",
+   "sr": [
+    "F4BA"
+   ],
+   "ex": [
+    "Probatoire"
+   ],
+   "size": 605555,
+   "date": 1798704610,
+   "kind": "sujet",
+   "exam": true,
+   "sr_src": "nom",
+   "ex_src": "nom",
+   "src": "libre",
+   "annee": 2003,
+   "detail": "F4TP mecanique appliquee Epreuve pdf",
+   "acces": "gratuit"
+  },
+  {
    "f": "F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2020.pdf_.pdf",
    "t": "F4BA F4TP PROBATOIRE mecanique appliquee Epreuve 2020 pdf",
    "m": "Mécanique appliquée",
@@ -5570,6 +5591,7 @@
   "F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf",
   "F4BA-F4TP-F1-F5-F4BE_PROBATOIRE_mathematique_Epreuve-2024.pdf_.pdf",
   "F4BA-F4TP_PROBATOIRE_exploitation_Epreuve-2020.pdf_.pdf",
+  "F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2003.pdf_.pdf",
   "F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2020.pdf_.pdf",
   "F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2025.pdf_.pdf",
   "F4BA-F4TP_PROBATOIRE_metre_Epreuve-2025.pdf_.pdf",

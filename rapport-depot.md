@@ -6,8 +6,8 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 376 |
-| Documents PDF gratuits publiés | 186 |
+| Fichiers dans le dépôt (hors .git / .github) | 377 |
+| Documents PDF gratuits publiés | 187 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
 | Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
@@ -15,9 +15,9 @@
 | Fichiers techniques du site (html, js, json…) | 44 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
-| Épreuves gratuites dans l'examen blanc | 140 |
+| Épreuves gratuites dans l'examen blanc | 141 |
 | Pages et scripts contrôlés | 11 |
-| URL dans le sitemap | 301 |
+| URL dans le sitemap | 302 |
 
 ## Problèmes à corriger
 
@@ -160,7 +160,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 
 | Type | Nombre |
 |---|---|
-| sujet | 139 |
+| sujet | 140 |
 | cours | 21 |
 | exercices | 14 |
 | ressource | 7 |
@@ -172,7 +172,7 @@ Ces fichiers sont quand même classés et visibles ; les anomalies facilitent le
 |---|---|
 | D | 91 |
 | C | 66 |
-| F4BA | 58 |
+| F4BA | 59 |
 | F4BE | 54 |
 | TP | 36 |
 | A | 30 |
@@ -262,7 +262,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `philosophie-tle-sujets-corriges.pdf` (recueil)
 - `tous les sujet INFO probat CD  LEADER  (1) (1).pdf` (recueil)
 
-<details><summary>Épreuves gratuites sans corrigé en ligne (139) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
+<details><summary>Épreuves gratuites sans corrigé en ligne (140) : l'examen propose « Voir le corrigé sur WhatsApp »</summary>
 
 - `  F4BE_BAC_etude-dun-projet_Epreuve-2019.pdf`
 - ` F4BA_BAC_procedes-de-construction_Epreuve-2019.pdf`
@@ -341,6 +341,7 @@ Types vendus : recueil, sujet-corrige, corrige-examen. Aucun aperçu PDF ni lien
 - `F4BA-F4BE-TP_PROBATOIRE_ecm_Epreuve-2017.pdf`
 - `F4BA-F4TP-F1-F5-F4BE_PROBATOIRE_mathematique_Epreuve-2024.pdf_.pdf`
 - `F4BA-F4TP_PROBATOIRE_exploitation_Epreuve-2020.pdf_.pdf`
+- `F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2003.pdf_.pdf`
 - `F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2020.pdf_.pdf`
 - `F4BA-F4TP_PROBATOIRE_mecanique-appliquee_Epreuve-2025.pdf_.pdf`
 - `F4BA-F4TP_PROBATOIRE_metre_Epreuve-2025.pdf_.pdf`
