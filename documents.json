@@ -5441,6 +5441,11 @@
    "cat": "ressource du site"
   },
   {
+   "f": "logo.png",
+   "raison": "icône / image du site, pas un document",
+   "cat": "ressource du site"
+  },
+  {
    "f": "og-image.png",
    "raison": "icône / image du site, pas un document",
    "cat": "ressource du site"

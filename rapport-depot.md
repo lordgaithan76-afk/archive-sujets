@@ -6,13 +6,13 @@
 
 | Contrôle | Résultat |
 |---|---|
-| Fichiers dans le dépôt (hors .git / .github) | 377 |
+| Fichiers dans le dépôt (hors .git / .github) | 381 |
 | Documents PDF gratuits publiés | 187 |
 | Documents payants (catalogue 200 F, sans lien) | 25 |
 | Fiches (images) publiées | 105 |
-| Fichiers écartés avec raison (doublons, captures, archives…) | 16 |
+| Fichiers écartés avec raison (doublons, captures, archives…) | 17 |
 | Anomalies de nommage / rangement signalées | 13 |
-| Fichiers techniques du site (html, js, json…) | 44 |
+| Fichiers techniques du site (html, js, json…) | 47 |
 | Fichiers invisibles sur le site | 0 |
 | Liens cassés | 96 |
 | Épreuves gratuites dans l'examen blanc | 141 |
@@ -230,6 +230,7 @@ Pour les ranger dans une série précise, renomme le fichier avec la série (ex.
 | `apercus-payants/.gitkeep` | pas d'extension : impossible à afficher |
 | `icon-192.png` | icône / image du site, pas un document |
 | `icon-512.png` | icône / image du site, pas un document |
+| `logo.png` | icône / image du site, pas un document |
 | `og-image.png` | icône / image du site, pas un document |
 
 ## Documents payants (vendus via WhatsApp, 200 FCFA)
